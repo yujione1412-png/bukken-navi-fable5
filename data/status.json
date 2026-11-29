@@ -15,14 +15,14 @@
   "sumaiida": {
    "label": "すまいーだ",
    "level": "ok",
-   "ranAt": "2026-11-24T01:02:18.370Z",
-   "date": "2026-11-24",
-   "count": 83,
-   "prevCount": 84,
+   "ranAt": "2026-11-29T01:02:07.998Z",
+   "date": "2026-11-29",
+   "count": 81,
+   "prevCount": 83,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-11-24",
-   "lastOkCount": 83
+   "lastOkDate": "2026-11-29",
+   "lastOkCount": 81
   },
   "yokatown": {
    "label": "よかタウン",
@@ -51,8 +51,8 @@
   "nakajitsu": {
    "label": "ナカジツ",
    "level": "error",
-   "ranAt": "2026-11-24T01:02:54.138Z",
-   "date": "2026-11-24",
+   "ranAt": "2026-11-29T01:02:35.163Z",
+   "date": "2026-11-29",
    "count": 0,
    "prevCount": 0,
    "notFound": 0,
@@ -112,5 +112,5 @@
    "lastOkCount": 30
   }
  },
- "updatedAt": "2026-11-28T08:51:53.924Z"
+ "updatedAt": "2026-11-29T01:02:35.163Z"
 }
