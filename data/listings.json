@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:35:26.467Z",
+ "updatedAt": "2026-12-01T17:08:35.066Z",
  "count": 671,
  "listings": [
   {
@@ -61,9 +61,9 @@
    "photos": [
     {
      "id": "p1",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F792130%2Ff84b2f51-b43c-4c88-b664-d2b2f87d18c1%2Ff84b2f51-b43c-4c88-b664-d2b2f87d18c1.jpg?format=webp",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F792130%2Ffc48ac16-d816-4c76-97af-b1b445e7df7e%2Ffc48ac16-d816-4c76-97af-b1b445e7df7e.jpg?format=webp",
      "main": true,
-     "local": "data/img/a84bd4ddd9b9762a7f76.jpg"
+     "local": "data/img/e178ef4a8374c5ff94e5.jpg"
     },
     {
      "id": "p2",
@@ -97,7 +97,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -212,7 +212,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -326,7 +326,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -361,9 +361,9 @@
    "parking": "2台",
    "units": "",
    "elementary": "飽田東小学校",
-   "elementaryMin": "",
+   "elementaryMin": "11",
    "junior": "飽田中学校",
-   "juniorMin": "",
+   "juniorMin": "7",
    "facilities": [
     {
      "name": "西熊本駅",
@@ -426,7 +426,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -530,7 +530,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-06T01:56:16.110Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -615,7 +615,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -634,7 +634,7 @@
    "detailUrl": "https://santa-estate.jp/estates/952135/",
    "layout": "4LDK+S",
    "stories": "平屋",
-   "builtAt": "2026年10月",
+   "builtAt": "",
    "buildingArea": "88.6㎡（26.8坪）",
    "landArea": "201.29㎡（60.89坪）",
    "parking": "3台",
@@ -710,7 +710,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -814,7 +814,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -909,7 +909,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -999,7 +999,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1094,7 +1094,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1204,7 +1204,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -1333,7 +1333,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1442,7 +1442,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1536,7 +1536,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1609,15 +1609,15 @@
    "photos": [
     {
      "id": "p1",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2F3c311aac-4520-49ac-ac8f-913ac3faa5f0%2F3c311aac-4520-49ac-ac8f-913ac3faa5f0.jpg?format=webp",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2F668c4031-b793-40de-8606-165c04290cc9%2F668c4031-b793-40de-8606-165c04290cc9.jpg?format=webp",
      "main": true,
-     "local": "data/img/23a393ee485a2b3c030f.jpg"
+     "local": "data/img/fee9235c94186d23f648.jpg"
     },
     {
      "id": "p2",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2F720d3e60-e7a5-4c16-9725-e7eec292aa24%2F720d3e60-e7a5-4c16-9725-e7eec292aa24.jpg?format=webp",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2Fdfdf5675-7f7f-445a-8f23-0b8cecb8f760%2Fdfdf5675-7f7f-445a-8f23-0b8cecb8f760.jpg?format=webp",
      "main": false,
-     "local": "data/img/02cc62b4abf04d48339c.jpg"
+     "local": "data/img/5149471be3b1e192a52f.jpg"
     },
     {
      "id": "p3",
@@ -1627,15 +1627,15 @@
     },
     {
      "id": "p4",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2F4b918c9c-4de5-49d5-999b-a0a7479ee9d6%2F4b918c9c-4de5-49d5-999b-a0a7479ee9d6.gif?format=webp",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2Fc919f289-30f8-402a-91e2-ef3830107e0d%2Fc919f289-30f8-402a-91e2-ef3830107e0d.jpg?format=webp",
      "main": false,
-     "local": "data/img/d96df7252f171d716475.jpg"
+     "local": "data/img/41d2fc86695040f42917.jpg"
     },
     {
      "id": "p5",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2Fc6265741-65be-417f-9965-2a875b7b9d5a%2Fc6265741-65be-417f-9965-2a875b7b9d5a.jpg?format=webp",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1098016%2Fb4efc7f0-0d63-4fe5-9ff1-c8480e59e1c0%2Fb4efc7f0-0d63-4fe5-9ff1-c8480e59e1c0.jpg?format=webp",
      "main": false,
-     "local": "data/img/88df9219712e482d0ff4.jpg"
+     "local": "data/img/edc55cad6f8c96f53b48.jpg"
     }
    ],
    "locText": "32.8382914, 130.7636967",
@@ -1645,7 +1645,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-14",
@@ -1764,7 +1764,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1868,7 +1868,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1963,7 +1963,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2057,7 +2057,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-16T05:43:53.820Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2172,7 +2172,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-09T07:52:49.884Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2262,7 +2262,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-20",
@@ -2372,7 +2372,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-20",
@@ -2491,7 +2491,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-23T05:59:56.865Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2516,9 +2516,9 @@
    "parking": "2台",
    "units": "",
    "elementary": "南ヶ丘小学校",
-   "elementaryMin": "",
+   "elementaryMin": "10",
    "junior": "合志中学校",
-   "juniorMin": "",
+   "juniorMin": "39",
    "facilities": [
     {
      "name": "JR豊肥本線 三里木駅",
@@ -2529,6 +2529,36 @@
      "name": "熊本電鉄バス「永江団地バス停」バス停",
      "min": "2",
      "cat": "bus"
+    },
+    {
+     "name": "播磨医院",
+     "min": "2",
+     "cat": "hospital"
+    },
+    {
+     "name": "小羊保育園",
+     "min": "4",
+     "cat": "other"
+    },
+    {
+     "name": "永江西公園",
+     "min": "4",
+     "cat": "park"
+    },
+    {
+     "name": "ローソン菊陽中迎原店",
+     "min": "6",
+     "cat": "conbini"
+    },
+    {
+     "name": "鮮ど市場 菊陽店",
+     "min": "6",
+     "cat": "super"
+    },
+    {
+     "name": "ドラッグストアコスモス合志店",
+     "min": "7",
+     "cat": "drug"
     }
    ],
    "photos": [
@@ -2570,7 +2600,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-17T05:34:35.893Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2679,7 +2709,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-27T06:12:56.510Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2786,7 +2816,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-08T04:12:57.854Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-20",
@@ -2906,7 +2936,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-28T06:51:43.110Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -3016,7 +3046,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-17T09:00:17.098Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -3090,27 +3120,32 @@
     {
      "id": "p1",
      "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1335160%2Fb25630d6-e399-41f0-a22f-1fc1779c1e81%2Fb25630d6-e399-41f0-a22f-1fc1779c1e81.jpg?format=webp",
-     "main": true
+     "main": true,
+     "local": "data/img/e8b5f4d3879a667d15c2.jpg"
     },
     {
      "id": "p2",
      "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1335160%2F3f036c7a-1f89-42d5-9d14-ad7021b479df%2F3f036c7a-1f89-42d5-9d14-ad7021b479df.jpg?format=webp",
-     "main": false
+     "main": false,
+     "local": "data/img/25298bef066313f9666a.jpg"
     },
     {
      "id": "p3",
      "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1335160%2F06d247a7-4ac2-450d-82c1-1c6f279416a1%2F06d247a7-4ac2-450d-82c1-1c6f279416a1.jpg?format=webp",
-     "main": false
+     "main": false,
+     "local": "data/img/41de0607dba802518a68.jpg"
     },
     {
      "id": "p4",
      "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1335160%2F5268fec2-23dd-4eb9-91fc-3e9312ddf979%2F5268fec2-23dd-4eb9-91fc-3e9312ddf979.jpg?format=webp",
-     "main": false
+     "main": false,
+     "local": "data/img/aabf0b1c865f6ddb7db1.jpg"
     },
     {
      "id": "p5",
      "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1335160%2Fa826a705-f247-4489-a765-cea95bb04404%2Fa826a705-f247-4489-a765-cea95bb04404.jpg?format=webp",
-     "main": false
+     "main": false,
+     "local": "data/img/54a0f4ec390a1c8a1479.jpg"
     }
    ],
    "locText": "32.7605711, 130.6787998",
@@ -3120,7 +3155,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-26T09:21:47.755Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -4997,7 +5032,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5067,7 +5102,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5137,7 +5172,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5207,7 +5242,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5277,7 +5312,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5347,7 +5382,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5417,7 +5452,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5487,7 +5522,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5557,7 +5592,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-03T06:06:42.481Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5627,7 +5662,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-11T07:02:23.004Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5697,7 +5732,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.770Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5743,7 +5778,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5789,7 +5824,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5835,7 +5870,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5905,7 +5940,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T12:04:37.963Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5975,7 +6010,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6045,7 +6080,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-23T05:58:19.141Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6115,7 +6150,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-31T06:20:11.029Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6185,7 +6220,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-03T07:44:26.275Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6255,7 +6290,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-07T07:00:17.336Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6325,7 +6360,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-29T08:28:12.757Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6395,7 +6430,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-29T08:28:12.757Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6748,7 +6783,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -6848,7 +6883,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-19",
@@ -6972,7 +7007,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-19",
@@ -7081,7 +7116,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7171,7 +7206,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7271,7 +7306,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7371,7 +7406,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7470,7 +7505,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-02",
@@ -7569,7 +7604,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -7668,7 +7703,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -7767,7 +7802,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-09",
@@ -7871,7 +7906,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -7975,7 +8010,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -8089,7 +8124,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-19",
@@ -8198,7 +8233,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8293,7 +8328,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-12",
@@ -8378,7 +8413,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-09",
@@ -8478,7 +8513,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8568,7 +8603,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8668,7 +8703,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8752,7 +8787,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8842,7 +8877,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8926,7 +8961,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9016,7 +9051,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-26",
@@ -9116,7 +9151,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9205,7 +9240,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9304,7 +9339,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9403,7 +9438,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9497,7 +9532,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9592,7 +9627,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9701,7 +9736,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9791,7 +9826,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9885,7 +9920,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9990,7 +10025,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10094,7 +10129,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-18T05:38:55.126Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10203,7 +10238,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-02T07:22:40.879Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10312,7 +10347,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-24T12:22:44.714Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10421,7 +10456,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-02T07:22:40.879Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10520,7 +10555,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-15T07:42:37.749Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10619,7 +10654,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-15T07:42:37.749Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10723,7 +10758,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-20T08:13:40.927Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10832,7 +10867,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-23T08:44:20.784Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10941,7 +10976,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-23T08:44:20.784Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11050,7 +11085,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-23T08:44:20.784Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11159,7 +11194,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-28T02:01:08.657Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11268,7 +11303,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-28T08:49:12.640Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -13287,7 +13322,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.024Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13372,7 +13407,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13462,7 +13497,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13547,7 +13582,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13637,7 +13672,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13722,7 +13757,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -13796,7 +13831,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -13871,7 +13906,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -13890,7 +13925,7 @@
    "detailUrl": "https://www.kaeruhome.jp/search/detail/kumamoto/?p=1952",
    "layout": "4LDK",
    "stories": "平屋",
-   "builtAt": "2026年11月",
+   "builtAt": "2026年12月",
    "buildingArea": "92.74㎡",
    "landArea": "220.33㎡（66.64坪）",
    "parking": "2台",
@@ -13950,7 +13985,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14025,7 +14060,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14100,7 +14135,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14175,7 +14210,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14250,7 +14285,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14330,7 +14365,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14405,7 +14440,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14484,7 +14519,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14559,7 +14594,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-20T08:12:31.359Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14634,7 +14669,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-24T10:48:09.021Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14898,7 +14933,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-16",
@@ -15017,7 +15052,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T06:41:38.383Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-13",
@@ -15131,7 +15166,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-13",
@@ -15250,7 +15285,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15359,7 +15394,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-16",
@@ -15478,7 +15513,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15587,7 +15622,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15696,7 +15731,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15805,7 +15840,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T04:47:58.981Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15914,7 +15949,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16023,7 +16058,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16132,121 +16167,12 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-09-27",
      "price": "3,699万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "daiei-1577-1",
-   "source": "daiei",
-   "name": "サンコート 熊本市南区平田2丁目1号地",
-   "price": "4,199万円",
-   "address": "熊本県熊本市南区平田２丁目20-8東側",
-   "detailUrl": "https://daiei-codate.com/detail/?id=1577-1",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年1月",
-   "buildingArea": "104.33㎡（31.55坪）",
-   "landArea": "137.18㎡（41.49坪）",
-   "parking": "2台",
-   "units": "",
-   "elementary": "日吉東小学校",
-   "elementaryMin": "12",
-   "junior": "日吉中学校",
-   "juniorMin": "15",
-   "facilities": [
-    {
-     "name": "豊肥本線「平成」駅",
-     "min": "23",
-     "cat": "station"
-    },
-    {
-     "name": "産交バス 平田町停",
-     "min": "3",
-     "cat": "bus"
-    },
-    {
-     "name": "ルンビニー幼稚園",
-     "min": "14",
-     "cat": "other"
-    },
-    {
-     "name": "愛保育園",
-     "min": "7",
-     "cat": "other"
-    },
-    {
-     "name": "ゆめマート 近見店",
-     "min": "6",
-     "cat": "super"
-    },
-    {
-     "name": "セブンイレブン 熊本上近見店",
-     "min": "5",
-     "cat": "conbini"
-    },
-    {
-     "name": "熊本平田郵便局",
-     "min": "5",
-     "cat": "other"
-    },
-    {
-     "name": "ふれあい広場",
-     "min": "6",
-     "cat": "park"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_1.jpg",
-     "main": true,
-     "local": "data/img/6de89a3b003cebb65feb.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_2.jpg",
-     "main": false,
-     "local": "data/img/8f4ba8c63ace92fe8354.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_3.jpg",
-     "main": false,
-     "local": "data/img/7966dd33047432afae21.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_5.jpg",
-     "main": false,
-     "local": "data/img/fb3776e7a44220e24f95.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_6.jpg",
-     "main": false,
-     "local": "data/img/ee4b6a18900854b2ffdb.jpg"
-    }
-   ],
-   "locText": "32.77117309848263, 130.69511353969574",
-   "locPrec": "",
-   "hpText": "旬の食材が豊富に揃う「ゆめマート 近見店」は徒歩6分",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-09-27",
-     "price": "4,199万円"
     }
    ],
    "relistedAt": ""
@@ -16350,7 +16276,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16459,7 +16385,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16568,7 +16494,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16677,7 +16603,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16786,7 +16712,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16895,7 +16821,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17004,7 +16930,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-08T01:02:08.056Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17113,7 +17039,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-31T06:16:18.592Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17222,7 +17148,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-31T06:16:18.592Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17331,7 +17257,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-06T01:51:04.302Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17440,7 +17366,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T04:47:58.981Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17549,12 +17475,121 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T04:47:58.981Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-10-09",
      "price": "4,399万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "daiei-1577-1",
+   "source": "daiei",
+   "name": "サンコート 熊本市南区平田2丁目1号地",
+   "price": "4,199万円",
+   "address": "熊本県熊本市南区平田２丁目20-8東側",
+   "detailUrl": "https://daiei-codate.com/detail/?id=1577-1",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年1月",
+   "buildingArea": "104.33㎡（31.55坪）",
+   "landArea": "137.18㎡（41.49坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "日吉東小学校",
+   "elementaryMin": "12",
+   "junior": "日吉中学校",
+   "juniorMin": "15",
+   "facilities": [
+    {
+     "name": "豊肥本線「平成」駅",
+     "min": "23",
+     "cat": "station"
+    },
+    {
+     "name": "産交バス 平田町停",
+     "min": "3",
+     "cat": "bus"
+    },
+    {
+     "name": "ルンビニー幼稚園",
+     "min": "14",
+     "cat": "other"
+    },
+    {
+     "name": "愛保育園",
+     "min": "7",
+     "cat": "other"
+    },
+    {
+     "name": "ゆめマート 近見店",
+     "min": "6",
+     "cat": "super"
+    },
+    {
+     "name": "セブンイレブン 熊本上近見店",
+     "min": "5",
+     "cat": "conbini"
+    },
+    {
+     "name": "熊本平田郵便局",
+     "min": "5",
+     "cat": "other"
+    },
+    {
+     "name": "ふれあい広場",
+     "min": "6",
+     "cat": "park"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_1.jpg",
+     "main": true,
+     "local": "data/img/6de89a3b003cebb65feb.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_2.jpg",
+     "main": false,
+     "local": "data/img/8f4ba8c63ace92fe8354.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_3.jpg",
+     "main": false,
+     "local": "data/img/7966dd33047432afae21.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_5.jpg",
+     "main": false,
+     "local": "data/img/fb3776e7a44220e24f95.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133568859_6.jpg",
+     "main": false,
+     "local": "data/img/ee4b6a18900854b2ffdb.jpg"
+    }
+   ],
+   "locText": "32.77117309848263, 130.69511353969574",
+   "locPrec": "",
+   "hpText": "旬の食材が豊富に揃う「ゆめマート 近見店」は徒歩6分",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-02",
+   "createdAt": "2026-09-27T12:14:00.003Z",
+   "lastSeen": "2026-11-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-09-27",
+     "price": "4,199万円"
     }
    ],
    "relistedAt": ""
@@ -38988,7 +39023,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39081,7 +39116,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39150,7 +39185,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-04",
@@ -39252,7 +39287,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-03",
@@ -39339,7 +39374,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-31",
@@ -39432,7 +39467,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39501,7 +39536,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39588,7 +39623,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39681,7 +39716,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39774,7 +39809,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-10-24",
@@ -39876,7 +39911,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39945,7 +39980,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40004,7 +40039,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40087,7 +40122,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -40156,7 +40191,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40239,7 +40274,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40322,7 +40357,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40399,7 +40434,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-25",
@@ -40486,7 +40521,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -40573,7 +40608,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -40660,7 +40695,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -40693,7 +40728,7 @@
    "buildingArea": "86.95㎡(26.3坪)",
    "landArea": "156.68㎡(47.4坪)",
    "parking": "4台以上",
-   "elementary": "川上小学校",
+   "elementary": "西里小学校",
    "elementaryMin": "",
    "junior": "北部中学校",
    "juniorMin": "",
@@ -40729,7 +40764,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [
     {
      "date": "2026-08-15",
@@ -40835,7 +40870,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40912,7 +40947,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -44385,7 +44420,8 @@
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130064661_11.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/fa819a857c343f81d9be.jpg"
     }
    ],
    "locText": "32.75843, 130.68442",
@@ -44629,12 +44665,14 @@
     {
      "id": "p4",
      "url": "https://sumaiida.com/bukken/image/H00130068062_6.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/6b1a345a635300c82085.jpg"
     },
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130068062_10.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/4ce380fcba2563eb7cd4.jpg"
     }
    ],
    "locText": "32.781368354714964, 130.72389898706638",
@@ -44990,7 +45028,8 @@
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130069229_4.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/ecff84df1f24fee3770d.jpg"
     },
     {
      "id": "p3",
@@ -45275,27 +45314,32 @@
     {
      "id": "p1",
      "url": "https://sumaiida.com/bukken/image/H00130072555_3.jpg",
-     "main": true
+     "main": true,
+     "local": "data/img/e8b2587b8a5500a7014c.jpg"
     },
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130072555_19.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/b0cf32c1a4dc087af3f6.jpg"
     },
     {
      "id": "p3",
      "url": "https://sumaiida.com/bukken/image/H00130072555_20.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/4dcb88c7bc9b27b7fc9c.jpg"
     },
     {
      "id": "p4",
      "url": "https://sumaiida.com/bukken/image/H00130072555_21.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/4d22481afeb0992dcc96.jpg"
     },
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130072555_22.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/7d1f4d06bb9b734b1d20.jpg"
     }
    ],
    "locText": "32.815196420787, 130.795303374126",
@@ -45449,12 +45493,14 @@
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130060155_21.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/40564ccfb24fc9216d2a.jpg"
     },
     {
      "id": "p3",
      "url": "https://sumaiida.com/bukken/image/H00130060155_22.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/3125d3f8a682029e065c.jpg"
     }
    ],
    "locText": "32.7834031, 130.7735681",
@@ -47589,12 +47635,14 @@
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130069236_4.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/0fd91d76d3be00415bb8.jpg"
     },
     {
      "id": "p3",
      "url": "https://sumaiida.com/bukken/image/H00130069236_5.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/94fa9723a37ac245abc4.jpg"
     },
     {
      "id": "p4",
@@ -47727,27 +47775,32 @@
     {
      "id": "p1",
      "url": "https://sumaiida.com/bukken/image/H00130072407_3.jpg",
-     "main": true
+     "main": true,
+     "local": "data/img/0efd9f0dd522fde020b8.jpg"
     },
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130072407_4.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/4035600d0a6ab00f0ee9.jpg"
     },
     {
      "id": "p3",
      "url": "https://sumaiida.com/bukken/image/H00130072407_5.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/bc084766db3afc087750.jpg"
     },
     {
      "id": "p4",
      "url": "https://sumaiida.com/bukken/image/H00130072407_6.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/65224f886a83eeb70fa8.jpg"
     },
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130072407_10.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/862e820809728349c6d5.jpg"
     }
    ],
    "locText": "32.7759864, 130.7703757",
@@ -50744,7 +50797,8 @@
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130070875_21.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/378e2774122c36e117a2.jpg"
     }
    ],
    "locText": "32.826333, 130.781705",
