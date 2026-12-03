@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T22:38:17.097Z",
+ "updatedAt": "2026-12-03T01:02:32.084Z",
  "count": 672,
  "listings": [
   {
@@ -5117,74 +5117,6 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-2012701004557297768-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市中央区本荘 第2",
-   "price": "3,680万円",
-   "address": "熊本県熊本市 中央区本荘６丁目592番2（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557297768-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年2月",
-   "buildingArea": "95.58m²",
-   "landArea": "108.97m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「南熊本」駅まで徒歩13分",
-     "min": "13",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130070993_3.jpg",
-     "main": true
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130070993_4.jpg",
-     "main": false
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130070993_5.jpg",
-     "main": false
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130070993_6.jpg",
-     "main": false
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130070993_10.jpg",
-     "main": false
-    }
-   ],
-   "locText": "32.792001, 130.7087314",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市中央区本荘 第2の物件詳細ページです。飯田グループホールディングスが熊本県熊本市中央区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-10-28T06:40:58.733Z",
-   "lastSeen": "2026-12-03",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-10-28",
-     "price": "3,680万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
    "id": "sumaiida-2012701004557298724-2",
    "source": "sumaiida",
    "name": "クレイドルガーデン熊本市東区沼山津 第4",
@@ -5634,7 +5566,7 @@
    "source": "sumaiida",
    "name": "リーブルガーデン南区浜口町第三",
    "price": "2,498万円",
-   "address": "熊本県熊本市 南区浜口町字堀上339番2（地番）",
+   "address": "熊本県熊本市 南区浜口町字堀上339番1（地番）",
    "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515591008-2/",
    "layout": "4LDK",
    "stories": "2階建て",
@@ -6661,7 +6593,7 @@
    "source": "sumaiida",
    "name": "リーブルガーデン菊陽町久保田第二",
    "price": "3,298万円",
-   "address": "熊本県菊池郡 菊陽町大字久保田字前田1365番9（地番）",
+   "address": "熊本県菊池郡 菊陽町大字久保田字前田1365番6（地番）",
    "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515595816-2/",
    "layout": "4LDK",
    "stories": "2階建て",
@@ -7625,7 +7557,8 @@
      "date": "2026-12-03",
      "price": "3,780万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "sumaiida-801270100266284576006-2",
@@ -8350,6 +8283,74 @@
     {
      "date": "2026-11-20",
      "price": "3,690万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557297768-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市中央区本荘 第2",
+   "price": "3,680万円",
+   "address": "熊本県熊本市 中央区本荘６丁目592番2（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557297768-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年2月",
+   "buildingArea": "95.58m²",
+   "landArea": "108.97m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「南熊本」駅まで徒歩13分",
+     "min": "13",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130070993_3.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130070993_4.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130070993_5.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130070993_6.jpg",
+     "main": false
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130070993_10.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.792001, 130.7087314",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市中央区本荘 第2の物件詳細ページです。飯田グループホールディングスが熊本県熊本市中央区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-03",
+   "createdAt": "2026-10-28T06:40:58.733Z",
+   "lastSeen": "2026-12-03",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-10-28",
+     "price": "3,680万円"
     }
    ],
    "relistedAt": ""
@@ -13051,38 +13052,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130059017_3.jpg",
-     "main": true,
-     "local": "data/img/2edafc4742375a01a3fb.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130059017_4.jpg",
-     "main": false,
-     "local": "data/img/a686145fc1acf6460237.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130059017_5.jpg",
-     "main": false,
-     "local": "data/img/579cc6aee3048c229a77.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130059017_6.jpg",
-     "main": false,
-     "local": "data/img/f346f08b4a8a8f62e3b1.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130059017_10.jpg",
-     "main": false,
-     "local": "data/img/b7e656842df9321686ec.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.778913, 130.779389",
    "hpText": "株式会社飯田産業のハートフルタウン東区桜木1丁目20番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
@@ -13134,38 +13104,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130061244_3.jpg",
-     "main": true,
-     "local": "data/img/2dbe1e4c658b88fb0fe2.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130061244_4.jpg",
-     "main": false,
-     "local": "data/img/a1bd4dfdb3f6a126ce24.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130061244_5.jpg",
-     "main": false,
-     "local": "data/img/828c2c991218728a5e89.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130061244_6.jpg",
-     "main": false,
-     "local": "data/img/6c27e1fa6dd16e2514cc.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130061244_10.jpg",
-     "main": false,
-     "local": "data/img/d9ac05e84b46d313c259.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.778723, 130.780325",
    "hpText": "株式会社飯田産業のハートフルタウン東区桜木1丁目17番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
@@ -13226,38 +13165,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130057579_3.jpg",
-     "main": true,
-     "local": "data/img/c351670b2b542095a893.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130057579_4.jpg",
-     "main": false,
-     "local": "data/img/25a08d9a6c942b1fd491.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130057579_5.jpg",
-     "main": false,
-     "local": "data/img/06052fee0a1302bbefb0.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130057579_6.jpg",
-     "main": false,
-     "local": "data/img/5a1a94485481432a622a.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130057579_10.jpg",
-     "main": false,
-     "local": "data/img/6b73ac4ab600ff6b280e.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.80691, 130.73766",
    "hpText": "一建設株式会社のリーブルガーデン中央区渡鹿第二の物件詳細ページです。飯田グループホールディングスが熊本県熊本市中央区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
@@ -13318,32 +13226,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130057551_17.jpg",
-     "main": true,
-     "local": "data/img/241d3ba332fbf8ead3a8.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130057551_18.jpg",
-     "main": false,
-     "local": "data/img/b9372c792eac3fcc62aa.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130057551_21.jpg",
-     "main": false,
-     "local": "data/img/7c87f527002086b6f8f1.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130057551_22.jpg",
-     "main": false,
-     "local": "data/img/01d4ad85d00528ca3638.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.879168, 130.708755",
    "hpText": "一建設株式会社のリーブルガーデン北区楠野町第二の物件詳細ページです。飯田グループホールディングスが熊本県熊本市北区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
@@ -13395,38 +13278,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130062991_3.jpg",
-     "main": true,
-     "local": "data/img/301189113964e5b6e299.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130062991_4.jpg",
-     "main": false,
-     "local": "data/img/9ff3bca7e159c1584f72.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130062991_5.jpg",
-     "main": false,
-     "local": "data/img/6d79cb36f575de497839.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130062991_6.jpg",
-     "main": false,
-     "local": "data/img/783ec459a55187417854.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130062991_10.jpg",
-     "main": false,
-     "local": "data/img/a974578272692554bb2c.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.68865967901157, 130.65189764998186",
    "hpText": "株式会社東栄住宅のブルーミングガーデン宇土市高柳町１棟の物件詳細ページです。飯田グループホールディングスが熊本県宇土市のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
@@ -51539,38 +51391,7 @@
      "cat": "bus"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/101271920_1_652_555_3.jpg?t=01788051332",
-     "main": true,
-     "local": "data/img/937437c0f5eaa166f1a0.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/101271920_2_652_555_3.jpg?t=01788051332",
-     "main": false,
-     "local": "data/img/92a769434e129e050b79.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/101271920_3_652_555_3.jpg?t=01788051332",
-     "main": false,
-     "local": "data/img/92e4b5ff5cbd34ef6ed0.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://cdn.img-asp.jp/bkn/101271920_4_652_555_3.jpg?t=01788051332",
-     "main": false,
-     "local": "data/img/c82ed7261307e791b4fa.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://cdn.img-asp.jp/bkn/101271920_5_652_555_3.jpg?t=01788051332",
-     "main": false,
-     "local": "data/img/1489fda8c37e69dc1856.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.87627300, 130.74634900",
    "hpText": "こちらは、熊本県合志市須屋8期1号棟の物件詳細ページとなっております。よかタウンおすすめの熊本県合志市須屋8期1号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
@@ -51623,26 +51444,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/101546174_1_652_555_3.jpg?t=01786935479",
-     "main": true,
-     "local": "data/img/e5cf719cf9e029096cbc.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/101546174_2_652_555_3.jpg?t=01786935479",
-     "main": false,
-     "local": "data/img/cc06f2dbd7b428906674.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/101546174_3_652_555_3.jpg?t=01786935479",
-     "main": false,
-     "local": "data/img/75fae0ac46ba3cff9752.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.87086600, 130.82141500",
    "hpText": "こちらは、熊本県菊池郡菊陽町大字原水4期2号棟の物件詳細ページとなっております。よかタウンおすすめの熊本県菊池郡菊陽町大字原水4期2号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
@@ -51700,38 +51502,7 @@
      "cat": "bus"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/102168777_1_652_555_3.jpg?t=01788051349",
-     "main": true,
-     "local": "data/img/8294660cb6c4a6534239.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/102168777_2_652_555_3.jpg?t=01788051349",
-     "main": false,
-     "local": "data/img/fb3386fdfe3cd7e87b3d.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/102168777_3_652_555_3.jpg?t=01788051349",
-     "main": false,
-     "local": "data/img/3314693ac618991c75a7.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://cdn.img-asp.jp/bkn/102168777_4_652_555_3.jpg?t=01788051349",
-     "main": false,
-     "local": "data/img/58782d09957ce45b6662.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://cdn.img-asp.jp/bkn/102168777_5_652_555_3.jpg?t=01788051349",
-     "main": false,
-     "local": "data/img/742cd1406259e191e1d9.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.72335700, 130.67184800",
    "hpText": "こちらは、熊本市南区富合町小岩瀬2期8号棟の物件詳細ページとなっております。よかタウンおすすめの熊本市南区富合町小岩瀬2期8号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
@@ -51784,26 +51555,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/102835646_1_652_555_3.jpg?t=01786936526",
-     "main": true,
-     "local": "data/img/ac88e446592130c90f80.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/102835646_2_652_555_3.jpg?t=01786936526",
-     "main": false,
-     "local": "data/img/f41b33260fb971e9f868.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/102835646_3_652_555_3.jpg?t=01786936526",
-     "main": false,
-     "local": "data/img/56cda627cc5cab4b1864.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.88448500, 130.87382700",
    "hpText": "こちらは、熊本県菊池郡大津町大字大津6期7号棟の物件詳細ページとなっております。よかタウンおすすめの熊本県菊池郡大津町大字大津6期7号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
@@ -51861,38 +51613,7 @@
      "cat": "bus"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/103738153_1_652_555_3.jpg?t=01788051333",
-     "main": true,
-     "local": "data/img/abdd2ffbc506ab7959a0.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/103738153_2_652_555_3.jpg?t=01788051333",
-     "main": false,
-     "local": "data/img/3d7d1d782d4067e77693.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/103738153_3_652_555_3.jpg?t=01788051333",
-     "main": false,
-     "local": "data/img/d9722bbc7fe882c497e2.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://cdn.img-asp.jp/bkn/103738153_4_652_555_3.jpg?t=01788051333",
-     "main": false,
-     "local": "data/img/90d1636a8a04e609a454.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://cdn.img-asp.jp/bkn/103738153_5_652_555_3.jpg?t=01788051333",
-     "main": false,
-     "local": "data/img/3b385cf04ec7310fd328.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.88058500, 130.69778100",
    "hpText": "こちらは、熊本市北区明徳町4期7号棟の物件詳細ページとなっております。よかタウンおすすめの熊本市北区明徳町4期7号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
@@ -51945,26 +51666,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/98591876_1_652_555_3.jpg?t=01786936068",
-     "main": true,
-     "local": "data/img/5f879889cea0e1e23a5f.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/98591876_2_652_555_3.jpg?t=01786936068",
-     "main": false,
-     "local": "data/img/5239cd4330d2da185506.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/98591876_3_652_555_3.jpg?t=01786936068",
-     "main": false,
-     "local": "data/img/a22f86e87a320a58a9fb.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.86223800, 130.74882200",
    "hpText": "こちらは、熊本県合志市須屋９期１号棟の物件詳細ページとなっております。よかタウンおすすめの熊本県合志市須屋９期１号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
@@ -52026,26 +51728,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/98692364_1_652_555_3.jpg?t=01786935466",
-     "main": true,
-     "local": "data/img/d6d263f429dfb202d09c.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/98692364_2_652_555_3.jpg?t=01786935466",
-     "main": false,
-     "local": "data/img/bd87a877e2dd23f9049e.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/98692364_3_652_555_3.jpg?t=01786935466",
-     "main": false,
-     "local": "data/img/9d007b07694f1d5f763a.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.93004500, 130.77584000",
    "hpText": "こちらは、熊本県菊池市泗水町吉富4期2号棟の物件詳細ページとなっております。よかタウンおすすめの熊本県菊池市泗水町吉富4期2号棟は、間取りが4LDKタイプの新築一戸建となっております。",
    "tags": [],
