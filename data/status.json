@@ -3,13 +3,13 @@
   "maemura": {
    "label": "マエムラ",
    "level": "ok",
-   "ranAt": "2026-12-05T08:48:02.830Z",
-   "date": "2026-12-05",
+   "ranAt": "2026-12-06T08:32:59.239Z",
+   "date": "2026-12-06",
    "count": 24,
    "prevCount": 24,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-05",
+   "lastOkDate": "2026-12-06",
    "lastOkCount": 24
   },
   "sumaiida": {
@@ -27,8 +27,8 @@
   "yokatown": {
    "label": "よかタウン",
    "level": "error",
-   "ranAt": "2026-12-05T08:48:23.823Z",
-   "date": "2026-12-05",
+   "ranAt": "2026-12-06T08:33:20.753Z",
+   "date": "2026-12-06",
    "count": 0,
    "prevCount": 0,
    "notFound": 0,
@@ -42,13 +42,13 @@
   "daiei": {
    "label": "大英産業",
    "level": "ok",
-   "ranAt": "2026-12-05T08:49:25.669Z",
-   "date": "2026-12-05",
+   "ranAt": "2026-12-06T08:34:23.553Z",
+   "date": "2026-12-06",
    "count": 24,
    "prevCount": 24,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-05",
+   "lastOkDate": "2026-12-06",
    "lastOkCount": 24
   },
   "nakajitsu": {
@@ -69,51 +69,51 @@
   "kokubu": {
    "label": "国分ハウジング",
    "level": "ok",
-   "ranAt": "2026-12-05T08:50:34.276Z",
-   "date": "2026-12-05",
+   "ranAt": "2026-12-06T08:35:35.957Z",
+   "date": "2026-12-06",
    "count": 18,
    "prevCount": 18,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-05",
+   "lastOkDate": "2026-12-06",
    "lastOkCount": 18
   },
   "takasugi": {
    "label": "タカスギ",
    "level": "ok",
-   "ranAt": "2026-12-05T08:51:40.632Z",
-   "date": "2026-12-05",
-   "count": 46,
+   "ranAt": "2026-12-06T08:36:40.929Z",
+   "date": "2026-12-06",
+   "count": 45,
    "prevCount": 46,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-05",
-   "lastOkCount": 46
+   "lastOkDate": "2026-12-06",
+   "lastOkCount": 45
   },
   "kyuken": {
    "label": "九建ホーム",
    "level": "ok",
-   "ranAt": "2026-12-05T08:53:11.963Z",
-   "date": "2026-12-05",
+   "ranAt": "2026-12-06T08:38:07.617Z",
+   "date": "2026-12-06",
    "count": 22,
    "prevCount": 22,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-05",
+   "lastOkDate": "2026-12-06",
    "lastOkCount": 22
   },
   "santa": {
    "label": "サンタ不動産",
    "level": "ok",
-   "ranAt": "2026-12-05T08:54:27.968Z",
-   "date": "2026-12-05",
+   "ranAt": "2026-12-06T08:39:26.821Z",
+   "date": "2026-12-06",
    "count": 30,
    "prevCount": 30,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-05",
+   "lastOkDate": "2026-12-06",
    "lastOkCount": 30
   }
  },
- "updatedAt": "2026-12-05T08:54:27.968Z"
+ "updatedAt": "2026-12-06T08:39:26.821Z"
 }
