@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T23:38:27.106Z",
+ "updatedAt": "2026-12-07T01:02:26.647Z",
  "count": 674,
  "listings": [
   {
@@ -3725,102 +3725,6 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-2012701004557279848-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市北区楠野町 第2",
-   "price": "1,880万円",
-   "address": "熊本県熊本市 北区楠野町字中原531番7（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557279848-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年4月",
-   "buildingArea": "98.82m²",
-   "landArea": "199.89m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「植木」駅まで徒歩48分",
-     "min": "48",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130061446_3.jpg",
-     "main": true
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130061446_4.jpg",
-     "main": false
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130061446_5.jpg",
-     "main": false
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130061446_6.jpg",
-     "main": false
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130061446_10.jpg",
-     "main": false
-    }
-   ],
-   "locText": "32.87869817420601, 130.7081590966918",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市北区楠野町 第2の物件詳細ページです。飯田グループホールディングスが熊本県熊本市北区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-07",
-   "priceChanges": [
-    {
-     "date": "2026-08-19",
-     "from": "2,280万円",
-     "to": "2,180万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "2,180万円",
-     "to": "2,080万円"
-    },
-    {
-     "date": "2026-11-17",
-     "from": "2,080万円",
-     "to": "1,880万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,280万円"
-    },
-    {
-     "date": "2026-08-19",
-     "price": "2,180万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "2,080万円"
-    },
-    {
-     "date": "2026-11-17",
-     "price": "1,880万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
    "id": "sumaiida-2012701004557279971-2",
    "source": "sumaiida",
    "name": "クレイドルガーデン熊本市南区野田 第2",
@@ -5853,7 +5757,7 @@
    "id": "sumaiida-5011601000515592146-2",
    "source": "sumaiida",
    "name": "リーブルガーデン南区良町第十一",
-   "price": "3,198万円～3,398万円",
+   "price": "3,098万円～3,298万円",
    "address": "熊本県熊本市 南区良町５丁目1356番1の一部（地番）",
    "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515592146-2/",
    "layout": "4LDK",
@@ -5908,11 +5812,21 @@
    "endedAt": "",
    "createdAt": "2026-11-14T01:02:08.106Z",
    "lastSeen": "2026-12-07",
-   "priceChanges": [],
+   "priceChanges": [
+    {
+     "date": "2026-12-07",
+     "from": "3,198万円～3,398万円",
+     "to": "3,098万円～3,298万円"
+    }
+   ],
    "priceSnapshots": [
     {
      "date": "2026-11-14",
      "price": "3,198万円～3,398万円"
+    },
+    {
+     "date": "2026-12-07",
+     "price": "3,098万円～3,298万円"
     }
    ],
    "relistedAt": ""
@@ -6549,7 +6463,7 @@
    "source": "sumaiida",
    "name": "リーブルガーデン合志市合生第二",
    "price": "2,898万円～3,198万円",
-   "address": "熊本県合志市合生字小合志原3815番3（地番）",
+   "address": "熊本県合志市合生字小合志原3815番1（地番）",
    "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515594918-2/",
    "layout": "4LDK",
    "stories": "2階建て",
@@ -6978,7 +6892,8 @@
      "date": "2026-12-07",
      "price": "3,298万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "sumaiida-5011601000515601140-2",
@@ -7045,7 +6960,8 @@
      "date": "2026-12-07",
      "price": "3,598万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "sumaiida-801270100266284575020-2",
@@ -8568,6 +8484,102 @@
     {
      "date": "2026-11-20",
      "price": "3,690万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557279848-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市北区楠野町 第2",
+   "price": "1,880万円",
+   "address": "熊本県熊本市 北区楠野町字中原531番7（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557279848-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年4月",
+   "buildingArea": "98.82m²",
+   "landArea": "199.89m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「植木」駅まで徒歩48分",
+     "min": "48",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130061446_3.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130061446_4.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130061446_5.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130061446_6.jpg",
+     "main": false
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130061446_10.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.87869817420601, 130.7081590966918",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市北区楠野町 第2の物件詳細ページです。飯田グループホールディングスが熊本県熊本市北区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-07",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-07",
+   "priceChanges": [
+    {
+     "date": "2026-08-19",
+     "from": "2,280万円",
+     "to": "2,180万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "2,180万円",
+     "to": "2,080万円"
+    },
+    {
+     "date": "2026-11-17",
+     "from": "2,080万円",
+     "to": "1,880万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,280万円"
+    },
+    {
+     "date": "2026-08-19",
+     "price": "2,180万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "2,080万円"
+    },
+    {
+     "date": "2026-11-17",
+     "price": "1,880万円"
     }
    ],
    "relistedAt": ""
