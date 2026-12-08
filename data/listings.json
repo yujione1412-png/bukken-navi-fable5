@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T09:35:00.162Z",
- "count": 679,
+ "updatedAt": "2026-12-08T11:47:13.025Z",
+ "count": 686,
  "listings": [
   {
    "id": "santa-792130",
@@ -97,7 +97,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -212,7 +212,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -326,7 +326,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -426,7 +426,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -530,7 +530,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-06T01:56:16.110Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -615,7 +615,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -710,116 +710,12 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.366Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-09-29",
      "price": "3,099万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "santa-965585",
-   "source": "santa",
-   "name": "阿蘇市一の宮町宮地5号地",
-   "price": "2,969万円",
-   "address": "熊本県阿蘇市一の宮町宮地1485-1",
-   "detailUrl": "https://santa-estate.jp/estates/965585/",
-   "layout": "5LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年10月",
-   "buildingArea": "105.98㎡（32.05坪）",
-   "landArea": "270.73㎡（81.89坪）",
-   "parking": "2台",
-   "units": "",
-   "elementary": "一の宮小学校",
-   "elementaryMin": "17",
-   "junior": "一の宮中学校",
-   "juniorMin": "17",
-   "facilities": [
-    {
-     "name": "JR豊肥本線 宮地駅",
-     "min": "9",
-     "cat": "station"
-    },
-    {
-     "name": "産交バス「裁判町」バス停",
-     "min": "4",
-     "cat": "bus"
-    },
-    {
-     "name": "ホームプラザナフコ阿蘇店",
-     "min": "5",
-     "cat": "other"
-    },
-    {
-     "name": "ローソン阿蘇一の宮店",
-     "min": "6",
-     "cat": "conbini"
-    },
-    {
-     "name": "スーパーはらぐち",
-     "min": "8",
-     "cat": "super"
-    },
-    {
-     "name": "宮地保育園",
-     "min": "12",
-     "cat": "other"
-    },
-    {
-     "name": "マツモトキヨシ一の宮店",
-     "min": "12",
-     "cat": "drug"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2F8e3d35e9-b07c-4080-90f3-f965cd0abee1%2F8e3d35e9-b07c-4080-90f3-f965cd0abee1.jpg?format=webp",
-     "main": true,
-     "local": "data/img/77cee5162bf9bd173737.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2Fa4428161-86ac-448b-8f7b-4878b737f583%2Fa4428161-86ac-448b-8f7b-4878b737f583.png?format=webp",
-     "main": false,
-     "local": "data/img/dc69c95addfc9c750f80.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2Fa9b1e0d0-8773-4c05-99d3-76c08bc37189%2Fa9b1e0d0-8773-4c05-99d3-76c08bc37189.gif?format=webp",
-     "main": false,
-     "local": "data/img/65cb373941e0881156d3.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2F95775dd7-fc04-481c-b83f-a8ceee8bddb9%2F95775dd7-fc04-481c-b83f-a8ceee8bddb9.png?format=webp",
-     "main": false,
-     "local": "data/img/44d86d05bca2197857fa.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2F4e356428-8470-4403-b8e8-c7d72c5091a6%2F4e356428-8470-4403-b8e8-c7d72c5091a6.jpg?format=webp",
-     "main": false,
-     "local": "data/img/e0a238605d312780baf4.jpg"
-    }
-   ],
-   "locText": "32.9399575, 131.1226702",
-   "locPrec": "",
-   "hpText": "JR宮地駅徒歩9分！",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-09-29",
-     "price": "2,969万円"
     }
    ],
    "relistedAt": ""
@@ -909,7 +805,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -999,7 +895,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1094,7 +990,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1204,7 +1100,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-10",
@@ -1333,7 +1229,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1442,7 +1338,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1469,7 +1365,7 @@
    "elementary": "飽田南小学校",
    "elementaryMin": "6",
    "junior": "飽田中学校",
-   "juniorMin": "",
+   "juniorMin": "30",
    "facilities": [
     {
      "name": "JR鹿児島本線 川尻駅",
@@ -1500,9 +1396,9 @@
    "photos": [
     {
      "id": "p1",
-     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1059759%2Fe8a9bace-d409-4565-b9d1-126174e27523%2Fe8a9bace-d409-4565-b9d1-126174e27523.jpg?format=webp",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1059759%2F25ccfa62-f2f8-4f93-a3cd-5ebb6c3ab64a%2F25ccfa62-f2f8-4f93-a3cd-5ebb6c3ab64a.jpg?format=webp",
      "main": true,
-     "local": "data/img/f5637f6534878c9cea3f.jpg"
+     "local": "data/img/20a207b0c98dc57daaac.jpg"
     },
     {
      "id": "p2",
@@ -1536,7 +1432,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1645,7 +1541,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-14",
@@ -1764,7 +1660,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1868,7 +1764,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -1963,7 +1859,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2057,7 +1953,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-16T05:43:53.820Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2172,7 +2068,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-09T07:52:49.884Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2262,7 +2158,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-20",
@@ -2372,7 +2268,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T13:54:46.367Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-20",
@@ -2491,7 +2387,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-23T05:59:56.865Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2600,7 +2496,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-17T05:34:35.893Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2709,7 +2605,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-27T06:12:56.510Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -2816,7 +2712,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-08T04:12:57.854Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-20",
@@ -2936,7 +2832,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-28T06:51:43.110Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -3046,7 +2942,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-17T09:00:17.098Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -3155,12 +3051,219 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-26T09:21:47.755Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-11-26",
      "price": "4,299万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "santa-1370501",
+   "source": "santa",
+   "name": "阿蘇市一の宮町宮地5号地",
+   "price": "3,580万円",
+   "address": "熊本県阿蘇市一の宮町宮地1485-1",
+   "detailUrl": "https://santa-estate.jp/estates/1370501/",
+   "layout": "4LDK+S",
+   "stories": "2階建て",
+   "builtAt": "2027年4月",
+   "buildingArea": "106.81㎡（32.31坪）",
+   "landArea": "270.25㎡（81.75坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "一の宮小学校",
+   "elementaryMin": "17",
+   "junior": "一の宮中学校",
+   "juniorMin": "17",
+   "facilities": [
+    {
+     "name": "JR豊肥本線 宮地駅",
+     "min": "9",
+     "cat": "station"
+    },
+    {
+     "name": "産交バス「裁判町」バス停",
+     "min": "4",
+     "cat": "bus"
+    },
+    {
+     "name": "ホームプラザナフコ阿蘇店",
+     "min": "5",
+     "cat": "other"
+    },
+    {
+     "name": "ローソン阿蘇一の宮店",
+     "min": "6",
+     "cat": "conbini"
+    },
+    {
+     "name": "スーパーはらぐち",
+     "min": "8",
+     "cat": "super"
+    },
+    {
+     "name": "宮地保育園",
+     "min": "12",
+     "cat": "other"
+    },
+    {
+     "name": "マツモトキヨシ一の宮店",
+     "min": "12",
+     "cat": "drug"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1370501%2F350ff353-85ec-4686-b3db-0f1fb1dc6121%2F350ff353-85ec-4686-b3db-0f1fb1dc6121.jpg?format=webp",
+     "main": true,
+     "local": "data/img/fbf6df2396d20c81cd2a.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1370501%2F890b7f9d-7469-4c3b-b5a9-b7d8f5ed8cf5%2F890b7f9d-7469-4c3b-b5a9-b7d8f5ed8cf5.jpg?format=webp",
+     "main": false,
+     "local": "data/img/5b100ce442e7faa9a388.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1370501%2F1d8366d2-ea55-4148-8f49-aa87c630b95f%2F1d8366d2-ea55-4148-8f49-aa87c630b95f.jpg?format=webp",
+     "main": false,
+     "local": "data/img/7f160974adae81417d59.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1370501%2F6ef704f7-978f-4295-a88c-61e3fbe862a3%2F6ef704f7-978f-4295-a88c-61e3fbe862a3.jpg?format=webp",
+     "main": false,
+     "local": "data/img/f1aee8554c632cac7446.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F1370501%2F9a7daa25-4ada-4641-8c55-aca2f74fde57%2F9a7daa25-4ada-4641-8c55-aca2f74fde57.jpg?format=webp",
+     "main": false,
+     "local": "data/img/bb947b7f838b588e59b0.jpg"
+    }
+   ],
+   "locText": "32.9399575, 131.1226702",
+   "locPrec": "",
+   "hpText": "JR宮地駅徒歩9分！",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:47:13.024Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,580万円"
+    }
+   ]
+  },
+  {
+   "id": "santa-965585",
+   "source": "santa",
+   "name": "阿蘇市一の宮町宮地5号地",
+   "price": "2,969万円",
+   "address": "熊本県阿蘇市一の宮町宮地1485-1",
+   "detailUrl": "https://santa-estate.jp/estates/965585/",
+   "layout": "5LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年10月",
+   "buildingArea": "105.98㎡（32.05坪）",
+   "landArea": "270.73㎡（81.89坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "一の宮小学校",
+   "elementaryMin": "17",
+   "junior": "一の宮中学校",
+   "juniorMin": "17",
+   "facilities": [
+    {
+     "name": "JR豊肥本線 宮地駅",
+     "min": "9",
+     "cat": "station"
+    },
+    {
+     "name": "産交バス「裁判町」バス停",
+     "min": "4",
+     "cat": "bus"
+    },
+    {
+     "name": "ホームプラザナフコ阿蘇店",
+     "min": "5",
+     "cat": "other"
+    },
+    {
+     "name": "ローソン阿蘇一の宮店",
+     "min": "6",
+     "cat": "conbini"
+    },
+    {
+     "name": "スーパーはらぐち",
+     "min": "8",
+     "cat": "super"
+    },
+    {
+     "name": "宮地保育園",
+     "min": "12",
+     "cat": "other"
+    },
+    {
+     "name": "マツモトキヨシ一の宮店",
+     "min": "12",
+     "cat": "drug"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2F8e3d35e9-b07c-4080-90f3-f965cd0abee1%2F8e3d35e9-b07c-4080-90f3-f965cd0abee1.jpg?format=webp",
+     "main": true,
+     "local": "data/img/77cee5162bf9bd173737.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2Fa4428161-86ac-448b-8f7b-4878b737f583%2Fa4428161-86ac-448b-8f7b-4878b737f583.png?format=webp",
+     "main": false,
+     "local": "data/img/dc69c95addfc9c750f80.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2Fa9b1e0d0-8773-4c05-99d3-76c08bc37189%2Fa9b1e0d0-8773-4c05-99d3-76c08bc37189.gif?format=webp",
+     "main": false,
+     "local": "data/img/65cb373941e0881156d3.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2F95775dd7-fc04-481c-b83f-a8ceee8bddb9%2F95775dd7-fc04-481c-b83f-a8ceee8bddb9.png?format=webp",
+     "main": false,
+     "local": "data/img/44d86d05bca2197857fa.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://storage.neos-ws.jp/thumbnail-images/searshome/estate%2Fimages%2F965585%2F4e356428-8470-4403-b8e8-c7d72c5091a6%2F4e356428-8470-4403-b8e8-c7d72c5091a6.jpg?format=webp",
+     "main": false,
+     "local": "data/img/e0a238605d312780baf4.jpg"
+    }
+   ],
+   "locText": "32.9399575, 131.1226702",
+   "locPrec": "",
+   "hpText": "JR宮地駅徒歩9分！",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-08",
+   "createdAt": "2026-09-29T13:54:46.367Z",
+   "lastSeen": "2026-12-07",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-09-29",
+     "price": "2,969万円"
     }
    ],
    "relistedAt": ""
@@ -5032,7 +5135,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5102,7 +5205,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5172,7 +5275,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5242,7 +5345,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5312,7 +5415,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5382,7 +5485,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5452,7 +5555,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5522,7 +5625,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T10:11:04.196Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5592,7 +5695,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-03T06:06:42.481Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5662,7 +5765,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-11T07:02:23.004Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5732,7 +5835,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.770Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5778,7 +5881,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5824,7 +5927,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5870,7 +5973,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -5940,7 +6043,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T12:04:37.963Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6010,7 +6113,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-13T07:36:45.771Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6080,7 +6183,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-23T05:58:19.141Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6150,7 +6253,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-31T06:20:11.029Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6220,7 +6323,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-03T07:44:26.275Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6290,7 +6393,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-07T07:00:17.336Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6360,7 +6463,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-29T08:28:12.757Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6430,7 +6533,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-29T08:28:12.757Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [],
    "relistedAt": ""
@@ -6783,7 +6886,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -6883,7 +6986,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-19",
@@ -7007,7 +7110,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-19",
@@ -7116,7 +7219,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7206,7 +7309,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7306,7 +7409,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -7406,7 +7509,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-12-07",
@@ -7505,7 +7608,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -7604,7 +7707,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -7703,7 +7806,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-09",
@@ -7816,7 +7919,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -7929,7 +8032,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-30",
@@ -8043,7 +8146,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-19",
@@ -8152,7 +8255,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8247,7 +8350,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-12",
@@ -8332,7 +8435,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-09",
@@ -8432,7 +8535,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8522,7 +8625,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8622,7 +8725,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8706,7 +8809,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8796,7 +8899,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8880,7 +8983,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -8970,7 +9073,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-26",
@@ -9079,7 +9182,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9174,7 +9277,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9273,7 +9376,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9372,7 +9475,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9466,7 +9569,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9561,7 +9664,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9670,7 +9773,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9760,7 +9863,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9854,7 +9957,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -9959,7 +10062,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-29T08:10:00.721Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10063,7 +10166,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-18T05:38:55.126Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10172,7 +10275,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-02T07:22:40.879Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10281,7 +10384,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-24T12:22:44.714Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10290,6 +10393,114 @@
     }
    ],
    "relistedAt": ""
+  },
+  {
+   "id": "takasugi-5744",
+   "source": "takasugi",
+   "name": "熊本市北区清水新地 1号棟",
+   "price": "3,698万円",
+   "address": "熊本県熊本市北区清水新地1丁目747番1の一部",
+   "detailUrl": "https://home.takasugi.co.jp/house/5744/",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年2月",
+   "buildingArea": "105.37㎡（31.87坪）",
+   "landArea": "161.02㎡（48.70坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "城北小学校",
+   "elementaryMin": "2",
+   "junior": "清水中学校",
+   "juniorMin": "9",
+   "facilities": [
+    {
+     "name": "熊本電鉄菊池線「堀川」駅",
+     "min": "7",
+     "cat": "station"
+    },
+    {
+     "name": "熊本電鉄バス「城北校前」バス停",
+     "min": "2",
+     "cat": "bus"
+    },
+    {
+     "name": "グリーンコープしみず店",
+     "min": "18",
+     "cat": "other"
+    },
+    {
+     "name": "業務スーパー麻生田店",
+     "min": "18",
+     "cat": "super"
+    },
+    {
+     "name": "サンリブしみず",
+     "min": "19",
+     "cat": "super"
+    },
+    {
+     "name": "ファミリーマート八景水谷店",
+     "min": "9",
+     "cat": "conbini"
+    },
+    {
+     "name": "新地デンタルクリニック",
+     "min": "5",
+     "cat": "hospital"
+    },
+    {
+     "name": "千場内科クリニック",
+     "min": "5",
+     "cat": "hospital"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97_%EF%BC%91%E5%8F%B7%E6%A3%9F%EF%BC%91%EF%BC%BF010.jpg",
+     "main": true,
+     "local": "data/img/3fa769443ae1a4f473b7.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%A4%96%E8%A6%B3_001.jpg",
+     "main": false,
+     "local": "data/img/8edfa1147aac0d9b4d34.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%86%85%E8%A6%B3_013.jpg",
+     "main": false,
+     "local": "data/img/b12f04cf7244838e267a.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E5%AE%B6%E6%97%8F%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E9%A3%9F%E5%8D%93%E3%81%AE%E6%BA%96%E5%82%99.jpg",
+     "main": false,
+     "local": "data/img/1c8b4de940b2ea6cec23.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%86%85%E8%A6%B3_011.jpg",
+     "main": false,
+     "local": "data/img/307b1b77f4c96b5e974e.jpg"
+    }
+   ],
+   "locText": "32.8502170, 130.7297190",
+   "locPrec": "",
+   "hpText": "城北小学校徒歩2分、清水中学校徒歩9分。バス停や駅、医療施設、公園も徒歩圏内に揃う全6区画の子育て世代に嬉しい立地です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:44:14.434Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,698万円"
+    }
+   ]
   },
   {
    "id": "takasugi-5748",
@@ -10390,7 +10601,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-02T07:22:40.879Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10489,7 +10700,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-15T07:42:37.749Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10588,7 +10799,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-15T07:42:37.749Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10692,7 +10903,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-20T08:13:40.927Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10801,7 +11012,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-23T08:44:20.784Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -10910,7 +11121,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-23T08:44:20.784Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11019,7 +11230,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-23T08:44:20.784Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11128,7 +11339,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-28T02:01:08.657Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11237,7 +11448,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-28T08:49:12.640Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -11346,14 +11557,15 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-12-07T09:31:51.327Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-12-07",
      "price": "3,859万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "takasugi-6408",
@@ -11454,14 +11666,15 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-12-07T09:31:51.327Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-12-07",
      "price": "3,899万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "takasugi-6422",
@@ -11562,12 +11775,553 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-12-07T09:31:51.327Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-12-07",
      "price": "3,859万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "takasugi-6459",
+   "source": "takasugi",
+   "name": "熊本市北区清水新地 2号棟",
+   "price": "3,698万円",
+   "address": "熊本県熊本市北区清水新地1丁目747-1の一部・747-8の一部",
+   "detailUrl": "https://home.takasugi.co.jp/house/6459/",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年3月",
+   "buildingArea": "105.58㎡（31.93坪）",
+   "landArea": "160.97㎡（48.69坪）",
+   "parking": "3台",
+   "units": "",
+   "elementary": "城北小学校",
+   "elementaryMin": "2",
+   "junior": "清水中学校",
+   "juniorMin": "9",
+   "facilities": [
+    {
+     "name": "熊本電鉄菊池線「堀川」駅",
+     "min": "7",
+     "cat": "station"
+    },
+    {
+     "name": "熊本電鉄バス「城北校前」バス停",
+     "min": "2",
+     "cat": "bus"
+    },
+    {
+     "name": "グリーンコープしみず店",
+     "min": "18",
+     "cat": "other"
+    },
+    {
+     "name": "業務スーパー麻生田店",
+     "min": "18",
+     "cat": "super"
+    },
+    {
+     "name": "サンリブしみず",
+     "min": "19",
+     "cat": "super"
+    },
+    {
+     "name": "ファミリーマート八景水谷店",
+     "min": "9",
+     "cat": "conbini"
+    },
+    {
+     "name": "新地デンタルクリニック",
+     "min": "5",
+     "cat": "hospital"
+    },
+    {
+     "name": "千場内科クリニック",
+     "min": "5",
+     "cat": "hospital"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97_%EF%BC%92%E5%8F%B7%E6%A3%9F%EF%BC%91%EF%BC%BF007.jpg",
+     "main": true,
+     "local": "data/img/c24feb432136d2c4fb9a.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/2%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%91.jpeg",
+     "main": false,
+     "local": "data/img/d28a549a45cc191c1d34.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/2%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%92.jpeg",
+     "main": false,
+     "local": "data/img/85652753dd056762ee1d.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%A4%96%E8%A6%B3_002.jpg",
+     "main": false,
+     "local": "data/img/c7ac9783366b1c0cff9c.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E8%A1%97%E4%B8%A6%E3%81%BF%E5%BC%B7%E5%8C%96%EF%BC%BF015.jpg",
+     "main": false,
+     "local": "data/img/ec8fc35f65459460b9ba.jpg"
+    }
+   ],
+   "locText": "32.8502170, 130.7297190",
+   "locPrec": "",
+   "hpText": "19帖LDKとただいまロッカー・LDKを繋ぐ回遊動線、駐車3台分が叶う住まい。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:44:14.435Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,698万円"
+    }
+   ]
+  },
+  {
+   "id": "takasugi-6473",
+   "source": "takasugi",
+   "name": "熊本市北区清水新地 3号棟",
+   "price": "3,698万円",
+   "address": "熊本県熊本市北区清水新地1丁目747-8の一部",
+   "detailUrl": "https://home.takasugi.co.jp/house/6473/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年3月",
+   "buildingArea": "103.30㎡（31.24坪）",
+   "landArea": "160.92㎡（48.67坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "城北小学校",
+   "elementaryMin": "2",
+   "junior": "清水中学校",
+   "juniorMin": "9",
+   "facilities": [
+    {
+     "name": "熊本電鉄菊池線「堀川」駅",
+     "min": "7",
+     "cat": "station"
+    },
+    {
+     "name": "熊本電鉄バス「城北校前」バス停",
+     "min": "2",
+     "cat": "bus"
+    },
+    {
+     "name": "グリーンコープしみず店",
+     "min": "18",
+     "cat": "other"
+    },
+    {
+     "name": "業務スーパー麻生田店",
+     "min": "18",
+     "cat": "super"
+    },
+    {
+     "name": "サンリブしみず",
+     "min": "19",
+     "cat": "super"
+    },
+    {
+     "name": "ファミリーマート八景水谷店",
+     "min": "9",
+     "cat": "conbini"
+    },
+    {
+     "name": "新地デンタルクリニック",
+     "min": "5",
+     "cat": "hospital"
+    },
+    {
+     "name": "千場内科クリニック",
+     "min": "5",
+     "cat": "hospital"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97_%EF%BC%93%E5%8F%B7%E6%A3%9F%EF%BC%91%EF%BC%BF008.jpg",
+     "main": true,
+     "local": "data/img/651f88a0065bbb994a83.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-3%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%92.jpg",
+     "main": false,
+     "local": "data/img/28c4368afa9d3a824815.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-3%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%91.jpg",
+     "main": false,
+     "local": "data/img/ebac9472ca3e46d9b1b6.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%A4%96%E8%A6%B3_002.jpg",
+     "main": false,
+     "local": "data/img/c7ac9783366b1c0cff9c.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E8%A1%97%E4%B8%A6%E3%81%BF%E5%BC%B7%E5%8C%96%EF%BC%BF015.jpg",
+     "main": false,
+     "local": "data/img/ec8fc35f65459460b9ba.jpg"
+    }
+   ],
+   "locText": "32.8502170, 130.7297190",
+   "locPrec": "",
+   "hpText": "18帖LDKと1階ファミリークローゼットを備え、全居室5帖以上の4LDK",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:44:14.435Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,698万円"
+    }
+   ]
+  },
+  {
+   "id": "takasugi-6489",
+   "source": "takasugi",
+   "name": "熊本市北区清水新地 4号棟",
+   "price": "3,798万円",
+   "address": "熊本県熊本市北区清水新地1丁目747-8の一部",
+   "detailUrl": "https://home.takasugi.co.jp/house/6489/",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年3月",
+   "buildingArea": "105.78㎡（31.99坪）",
+   "landArea": "201.66㎡（61.00坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "城北小学校",
+   "elementaryMin": "2",
+   "junior": "清水中学校",
+   "juniorMin": "9",
+   "facilities": [
+    {
+     "name": "熊本電鉄菊池線「堀川」駅",
+     "min": "7",
+     "cat": "station"
+    },
+    {
+     "name": "熊本電鉄バス「城北校前」バス停",
+     "min": "2",
+     "cat": "bus"
+    },
+    {
+     "name": "グリーンコープしみず店",
+     "min": "18",
+     "cat": "other"
+    },
+    {
+     "name": "業務スーパー麻生田店",
+     "min": "18",
+     "cat": "super"
+    },
+    {
+     "name": "サンリブしみず",
+     "min": "19",
+     "cat": "super"
+    },
+    {
+     "name": "ファミリーマート八景水谷店",
+     "min": "9",
+     "cat": "conbini"
+    },
+    {
+     "name": "新地デンタルクリニック",
+     "min": "5",
+     "cat": "hospital"
+    },
+    {
+     "name": "千場内科クリニック",
+     "min": "5",
+     "cat": "hospital"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97_%EF%BC%94%E5%8F%B7%E6%A3%9F%EF%BC%92%EF%BC%BF005.jpg",
+     "main": true,
+     "local": "data/img/3c50b41f4e3129437f3b.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-4%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%92.jpg",
+     "main": false,
+     "local": "data/img/1b3c9e4bb709ec98ad4c.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-4%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%91.jpg",
+     "main": false,
+     "local": "data/img/000a789894e49047ea5c.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%A4%96%E8%A6%B3_002.jpg",
+     "main": false,
+     "local": "data/img/c7ac9783366b1c0cff9c.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E8%A1%97%E4%B8%A6%E3%81%BF%E5%BC%B7%E5%8C%96%EF%BC%BF015.jpg",
+     "main": false,
+     "local": "data/img/ec8fc35f65459460b9ba.jpg"
+    }
+   ],
+   "locText": "32.8502170, 130.7297190",
+   "locPrec": "",
+   "hpText": "城北小学校徒歩2分・敷地61坪のゆとり。明るい19帖LDKが家族の毎日に笑顔を届ける3LDKです。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:44:14.435Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,798万円"
+    }
+   ]
+  },
+  {
+   "id": "takasugi-6493",
+   "source": "takasugi",
+   "name": "熊本市北区清水新地 5号棟",
+   "price": "3,848万円",
+   "address": "熊本県熊本市北区清水新地1丁目747-8の一部",
+   "detailUrl": "https://home.takasugi.co.jp/house/6493/",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年3月",
+   "buildingArea": "104.33㎡（31.55坪）",
+   "landArea": "209.96㎡（63.51坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "城北小学校",
+   "elementaryMin": "2",
+   "junior": "清水中学校",
+   "juniorMin": "9",
+   "facilities": [
+    {
+     "name": "熊本電鉄菊池線「堀川」駅",
+     "min": "7",
+     "cat": "station"
+    },
+    {
+     "name": "熊本電鉄バス「城北校前」バス停",
+     "min": "2",
+     "cat": "bus"
+    },
+    {
+     "name": "グリーンコープしみず店",
+     "min": "18",
+     "cat": "other"
+    },
+    {
+     "name": "業務スーパー麻生田店",
+     "min": "18",
+     "cat": "super"
+    },
+    {
+     "name": "サンリブしみず",
+     "min": "19",
+     "cat": "super"
+    },
+    {
+     "name": "ファミリーマート八景水谷店",
+     "min": "9",
+     "cat": "conbini"
+    },
+    {
+     "name": "新地デンタルクリニック",
+     "min": "5",
+     "cat": "hospital"
+    },
+    {
+     "name": "千場内科クリニック",
+     "min": "5",
+     "cat": "hospital"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97_%EF%BC%95%E5%8F%B7%E6%A3%9F%EF%BC%BF003.jpg",
+     "main": true,
+     "local": "data/img/69cdf76478814987f6f9.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-5%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%91.jpg",
+     "main": false,
+     "local": "data/img/660af8f82d6a9983d47c.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-5%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%92.jpg",
+     "main": false,
+     "local": "data/img/61830b78874e31ba9a46.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%A4%96%E8%A6%B3_002.jpg",
+     "main": false,
+     "local": "data/img/c7ac9783366b1c0cff9c.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E8%A1%97%E4%B8%A6%E3%81%BF%E5%BC%B7%E5%8C%96%EF%BC%BF015.jpg",
+     "main": false,
+     "local": "data/img/ec8fc35f65459460b9ba.jpg"
+    }
+   ],
+   "locText": "32.8502170, 130.7297190",
+   "locPrec": "",
+   "hpText": "敷地63坪超のゆとりと19帖LDK。1階ランドリー・パントリー直結動線と2階2つの大型収納を備えた3LDKです。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:44:14.435Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,848万円"
+    }
+   ]
+  },
+  {
+   "id": "takasugi-6497",
+   "source": "takasugi",
+   "name": "熊本市北区清水新地 6号棟",
+   "price": "3,898万円",
+   "address": "熊本県熊本市北区清水新地1丁目747-8の一部",
+   "detailUrl": "https://home.takasugi.co.jp/house/6497/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年3月",
+   "buildingArea": "105.13㎡（31.80坪）",
+   "landArea": "235.18㎡（71.14坪）",
+   "parking": "2台",
+   "units": "",
+   "elementary": "城北小学校",
+   "elementaryMin": "2",
+   "junior": "清水中学校",
+   "juniorMin": "9",
+   "facilities": [
+    {
+     "name": "熊本電鉄菊池線「堀川」駅",
+     "min": "7",
+     "cat": "station"
+    },
+    {
+     "name": "熊本電鉄バス「城北校前」バス停",
+     "min": "2",
+     "cat": "bus"
+    },
+    {
+     "name": "グリーンコープしみず店",
+     "min": "18",
+     "cat": "other"
+    },
+    {
+     "name": "業務スーパー麻生田店",
+     "min": "18",
+     "cat": "super"
+    },
+    {
+     "name": "サンリブしみず",
+     "min": "19",
+     "cat": "super"
+    },
+    {
+     "name": "ファミリーマート八景水谷店",
+     "min": "9",
+     "cat": "conbini"
+    },
+    {
+     "name": "新地デンタルクリニック",
+     "min": "5",
+     "cat": "hospital"
+    },
+    {
+     "name": "千場内科クリニック",
+     "min": "5",
+     "cat": "hospital"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97_%EF%BC%96%E5%8F%B7%E6%A3%9F%EF%BC%BF004.jpg",
+     "main": true,
+     "local": "data/img/abdd9237a221256bf904.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-6%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B3%EF%BC%91.jpg",
+     "main": false,
+     "local": "data/img/cb3dfc826ce23e819a3c.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/s-6%E5%8F%B7%E6%A3%9F%E5%86%85%E8%A6%B32.jpg",
+     "main": false,
+     "local": "data/img/c8621c5062ad0a4f5629.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/11/s-%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E5%A4%96%E8%A6%B3_002.jpg",
+     "main": false,
+     "local": "data/img/c7ac9783366b1c0cff9c.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://home.takasugi.co.jp/wp/wp-content/uploads/2026/12/%E6%B8%85%E6%B0%B4%E5%9F%8E%E5%8C%97%E8%A1%97%E4%B8%A6%E3%81%BF%E5%BC%B7%E5%8C%96%EF%BC%BF015.jpg",
+     "main": false,
+     "local": "data/img/ec8fc35f65459460b9ba.jpg"
+    }
+   ],
+   "locText": "32.8502170, 130.7297190",
+   "locPrec": "",
+   "hpText": "敷地71坪超のゆとりと南面2つの掃き出し窓がある19帖LDK。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-08T11:44:14.435Z",
+   "lastSeen": "2026-12-08",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-08",
+     "price": "3,898万円"
     }
    ]
   },
@@ -13689,7 +14443,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.024Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13774,7 +14528,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13864,7 +14618,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -13949,7 +14703,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -14039,7 +14793,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-17",
@@ -14124,7 +14878,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14198,7 +14952,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14273,7 +15027,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14352,7 +15106,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14371,7 +15125,7 @@
    "detailUrl": "https://www.kaeruhome.jp/search/detail/kumamoto/?p=2095",
    "layout": "4LDK",
    "stories": "平屋",
-   "builtAt": "2026年12月",
+   "builtAt": "2027年1月",
    "buildingArea": "95.23㎡",
    "landArea": "216.06㎡（65.35坪）",
    "parking": "2台",
@@ -14427,7 +15181,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14502,7 +15256,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14577,7 +15331,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14652,7 +15406,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14732,7 +15486,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14807,7 +15561,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14886,7 +15640,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T12:08:30.025Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14961,7 +15715,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-20T08:12:31.359Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -14980,7 +15734,7 @@
    "detailUrl": "https://www.kaeruhome.jp/search/detail/kumamoto/?p=2512",
    "layout": "4LDK",
    "stories": "平屋",
-   "builtAt": "2027年3月",
+   "builtAt": "2027年4月",
    "buildingArea": "86.95㎡",
    "landArea": "215.53㎡（65.19坪）",
    "parking": "3台",
@@ -15036,7 +15790,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-11-24T10:48:09.021Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15110,14 +15864,15 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-12-07T09:30:35.885Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-12-07",
      "price": "4,350万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "kokubu-2552",
@@ -15189,14 +15944,15 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-12-07T09:30:35.885Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
      "date": "2026-12-07",
      "price": "3,620万円"
     }
-   ]
+   ],
+   "relistedAt": ""
   },
   {
    "id": "kokubu-1955",
@@ -15452,7 +16208,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-16",
@@ -15571,7 +16327,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-28T06:41:38.383Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-13",
@@ -15595,7 +16351,7 @@
    "id": "daiei-1483-1",
    "source": "daiei",
    "name": "アーキデイズ 八代市松崎町1号地",
-   "price": "2,798万円",
+   "price": "2,598万円",
    "address": "熊本県八代市松崎町182-6",
    "detailUrl": "https://daiei-codate.com/detail/?id=1483-1",
    "layout": "4LDK",
@@ -15685,12 +16441,17 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-13",
      "from": "2,999万円",
      "to": "2,798万円"
+    },
+    {
+     "date": "2026-12-08",
+     "from": "2,798万円",
+     "to": "2,598万円"
     }
    ],
    "priceSnapshots": [
@@ -15701,6 +16462,10 @@
     {
      "date": "2026-11-13",
      "price": "2,798万円"
+    },
+    {
+     "date": "2026-12-08",
+     "price": "2,598万円"
     }
    ],
    "relistedAt": ""
@@ -15804,7 +16569,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -15913,7 +16678,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-16",
@@ -16032,7 +16797,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16141,7 +16906,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16250,7 +17015,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16359,7 +17124,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T04:47:58.981Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16468,7 +17233,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16577,7 +17342,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16686,7 +17451,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16795,7 +17560,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -16904,7 +17669,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17013,7 +17778,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17122,7 +17887,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17231,7 +17996,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17340,7 +18105,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-09-27T12:14:00.003Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17449,7 +18214,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-08T01:02:08.056Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17558,7 +18323,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-31T06:16:18.592Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17667,7 +18432,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-31T06:16:18.592Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17776,7 +18541,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-06T01:51:04.302Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17885,7 +18650,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T04:47:58.981Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -17994,7 +18759,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-10-09T04:47:58.981Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -39348,7 +40113,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39441,7 +40206,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39510,7 +40275,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-04",
@@ -39612,7 +40377,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-03",
@@ -39699,7 +40464,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-31",
@@ -39792,7 +40557,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39861,7 +40626,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -39948,7 +40713,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -40041,7 +40806,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -40134,7 +40899,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-10-24",
@@ -40236,7 +41001,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-06",
@@ -40305,7 +41070,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40364,7 +41129,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40447,7 +41212,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -40516,7 +41281,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40599,7 +41364,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40682,7 +41447,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -40759,7 +41524,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-25",
@@ -40846,7 +41611,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -40933,7 +41698,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -41020,7 +41785,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-11-19",
@@ -41089,7 +41854,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [
     {
      "date": "2026-08-15",
@@ -41195,7 +41960,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -41272,7 +42037,7 @@
    "status": "active",
    "endedAt": "",
    "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "priceChanges": [],
    "priceSnapshots": [
     {
@@ -47484,7 +48249,8 @@
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130071310_11.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/a5999588529a45795a83.jpg"
     }
    ],
    "locText": "32.8224833, 130.7825597",
@@ -49599,22 +50365,26 @@
     {
      "id": "p1",
      "url": "https://sumaiida.com/bukken/image/H00130072949_3.jpg",
-     "main": true
+     "main": true,
+     "local": "data/img/bb6a47bc0c781bf97d0b.jpg"
     },
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130072949_4.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/76ded3a36f3e8f249f20.jpg"
     },
     {
      "id": "p3",
      "url": "https://sumaiida.com/bukken/image/H00130072949_19.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/2612350192bef1627235.jpg"
     },
     {
      "id": "p4",
      "url": "https://sumaiida.com/bukken/image/H00130072949_20.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/ff8aeb6b748f4b214c13.jpg"
     }
    ],
    "locText": "32.74645981289509, 130.663898123527",
@@ -49662,27 +50432,32 @@
     {
      "id": "p1",
      "url": "https://sumaiida.com/bukken/image/H00130072950_3.jpg",
-     "main": true
+     "main": true,
+     "local": "data/img/a63928d57994ab5a4a93.jpg"
     },
     {
      "id": "p2",
      "url": "https://sumaiida.com/bukken/image/H00130072950_4.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/cb6f714e0cffb931dc2b.jpg"
     },
     {
      "id": "p3",
      "url": "https://sumaiida.com/bukken/image/H00130072950_5.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/86940d99e160214ce106.jpg"
     },
     {
      "id": "p4",
      "url": "https://sumaiida.com/bukken/image/H00130072950_19.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/2178e0830b64831c11ff.jpg"
     },
     {
      "id": "p5",
      "url": "https://sumaiida.com/bukken/image/H00130072950_20.jpg",
-     "main": false
+     "main": false,
+     "local": "data/img/6fed6cf4dea92fc5046f.jpg"
     }
    ],
    "locText": "32.818578, 130.759211",
