@@ -26,18 +26,15 @@
   },
   "yokatown": {
    "label": "よかタウン",
-   "level": "error",
-   "ranAt": "2026-12-12T15:22:22.945Z",
+   "level": "ok",
+   "ranAt": "2026-12-13T06:37:46.783Z",
    "date": "2026-12-13",
-   "count": 0,
+   "count": 191,
    "prevCount": 0,
    "notFound": 0,
-   "reasons": [
-    "取得できた件数が前回(185件)から0件に大きく減ったため、今回は前回の内容をそのまま表示しています",
-    "物件が1件も取れませんでした"
-   ],
-   "lastOkDate": "2026-11-29",
-   "lastOkCount": 185
+   "reasons": [],
+   "lastOkDate": "2026-12-13",
+   "lastOkCount": 191
   },
   "daiei": {
    "label": "大英産業",
@@ -115,5 +112,5 @@
    "lastOkCount": 32
   }
  },
- "updatedAt": "2026-12-13T01:02:30.579Z"
+ "updatedAt": "2026-12-13T06:37:46.783Z"
 }

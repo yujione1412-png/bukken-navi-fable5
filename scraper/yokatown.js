@@ -3,11 +3,14 @@
    data/listings.json のよかタウン分を更新する。
    実行: node scraper/yokatown.js
    ─────────────────────────────────
-   構造(実ページを解析して確認済み):
-   ・検索結果ページに roomXXXXXXXX.html 形式の詳細リンク。ページ送りは pg=2 リンクを辿る
-   ・詳細ページは th/td の項目名/値ペア(物件名・価格・所在地・階建・築年月・設備条件など)
+   構造(実ページを解析して確認済み。2026年11月末のサイト再リニューアル後の形):
+   ・市区町ページ /area1b2/city_cr{コード}/ に物件一覧が載る(1ページ30件まで、
+     ?pg=2 以降のページ送りを辿る。詳細リンクは /bkndetail/{物件ID}/room{物件番号}/ 形式)
+   ・詳細ページは dt/dd の項目名/値ペア(価格・所在地・間取り・建物構造・築年月・設備条件など)
    ・写真は「物件番号_連番_横_縦_3.jpg」形式。自物件の番号で始まるものだけが物件写真
-   ・学校は紹介文の「◯◯小学校で徒歩12分」形式から抽出
+   ・学校の徒歩時間は新しい詳細ページに載っていないため、前回データから引き継ぐ
+     (紹介文に「◯◯小学校で徒歩12分」形式が戻れば、そちらを優先する)
+   ・HPの埋め込み地図は無くなったため、位置情報は前回値の引き継ぎと住所からの推定で補う
    ・1ページ=1棟なので棟数の問題はない
    ・実行のたびに robots.txt を確認し、禁止されていれば収集せずに終了する
 */
@@ -20,10 +23,9 @@ const BASE = "https://bukken.yoka-town.com";
 const DATA_FILE = __dirname + "/../data/listings.json";
 const SOURCE = "yokatown";
 const MAX_PHOTOS = 5;
-const MAX_PAGES = 20;   // 検索結果のページ送り上限(暴走防止)
 
-// 2026年7月のサイトリニューアルで旧検索(/search/index/)は廃止され、
-// 市区町ごとの固定ページ /area_b2/bknshiku_yo{コード}/ に変わった。
+// 2026年7月のサイトリニューアルで市区町ごとの固定ページに変わり、
+// 2026年11月末の再リニューアルで /area1b2/city_cr{コード}/ になった。
 // コードは新ページの「近くの市区町村」一覧に合わせて14市区町(宇城市・御船町を追加)。
 const CITIES = [
   ["43101","熊本市中央区"],["43102","熊本市東区"],["43103","熊本市西区"],
@@ -32,18 +34,20 @@ const CITIES = [
   ["43403","菊池郡大津町"],["43404","菊池郡菊陽町"],
   ["43441","上益城郡御船町"],["43442","上益城郡嘉島町"],["43443","上益城郡益城町"],
 ];
-const cityUrl = (code) => `${BASE}/area_b2/bknshiku_yo${code}/`;
+const cityUrl = (code) => `${BASE}/area1b2/city_cr${code}/`;
 
 const absUrl = (u) => { try { return new URL(String(u).replace(/&amp;/g, "&"), BASE).href; } catch (e) { return ""; } };
 
 function pickRoomLinks(html) {
-  const out = new Map(); // url → roomId
-  const re = /href="([^"]*\/room(\d+)\.html)[^"]*"/g;
+  const out = new Map(); // url → roomId(物件番号)
+  // 新形式 /bkndetail/{物件ID}/room{物件番号}/ と、旧形式 /room{物件番号}.html の両方に対応
+  const re = /href="([^"]*(?:\/bkndetail\/\d+\/room(\d+)\/|\/room(\d+)\.html))[^"]*"/g;
   let m;
-  while ((m = re.exec(html))) out.set(absUrl(m[1]), m[2]);
+  while ((m = re.exec(html))) out.set(absUrl(m[1]), m[2] || m[3]);
   return out;
 }
-/* 同じ市区町ページ内のページ送りリンク(pg=2以降)を拾う */
+
+/* 同じ市区町ページ内のページ送りリンク(?pg=2以降)を拾う。1ページ30件まで */
 function pickPageLinks(html, basePath) {
   const out = new Set();
   const re = /href="([^"]*[?&](?:amp;)?pg=\d+[^"]*)"/g;
@@ -57,21 +61,36 @@ function pickPageLinks(html, basePath) {
   return out;
 }
 
+/* 詳細ページの dt/dd 項目名/値ペアを拾う(同じ項目名は最初の値を採用) */
+function dtDdPairs($) {
+  const kv = {};
+  $("dt").each((_, el) => {
+    const k = $(el).text().replace(/\s+/g, " ").trim();
+    const v = $(el).next("dd").text().replace(/\s+/g, " ").trim();
+    if (k && v && !(k in kv)) kv[k] = v;
+  });
+  return kv;
+}
+
 /* 詳細ページ1件を解析 */
 function parseDetail(html, url, warnings) {
   const $ = cheerio.load(html);
   const warn = (msg) => warnings.push(`${url}\n    → ${msg}`);
-  const kv = tablePairs($);
+  // 新形式は dt/dd、旧形式は th/td。両方拾って dt/dd を優先する
+  const kv = { ...tablePairs($), ...dtDdPairs($) };
   const kvGet = (prefix) => {
     for (const k of Object.keys(kv)) if (k.startsWith(prefix)) return kv[k];
     return "";
   };
-  const roomId = (url.match(/room(\d+)\.html/) || [])[1] || "";
+  const roomId = (url.match(/room(\d+)(?:\.html|\/)/) || [])[1] || "";
 
   const name = ($("h1").first().text() || kv["物件名"] || "").replace(/\s+/g, " ").trim();
   if (!name) { warn("物件名が取れませんでした → スキップ"); return null; }
 
-  const address = (kv["所在地"] || "").replace(/\s+/g, " ").trim();
+  // 住所の全角数字・全角ハイフンを半角にそろえる(例: 黒髪６丁目 → 黒髪6丁目)
+  const address = (kv["所在地"] || "").replace(/\s+/g, " ").trim()
+    .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+    .replace(/[－―ー]/g, "-");
   if (address && !address.includes("熊本")) {
     warn(`熊本県外の物件のためスキップ(${address})`);
     return null;
@@ -85,8 +104,8 @@ function parseDetail(html, url, warnings) {
   const lm = layout.match(/\d[SLDK]{1,5}/i);
   layout = lm ? lm[0].toUpperCase() : "";
 
-  // 階建「2階建」
-  const kai = kvGet("階建") || kvGet("種別/構造") || "";
+  // 階建「2階建」(新形式では 建物構造「木造 / 2階建」に入っている)
+  const kai = kvGet("階建") || kvGet("種別/構造") || kvGet("建物構造") || "";
   const stories = /平屋|平家/.test(kai) ? "平屋"
     : /3階/.test(kai) ? "3階建て" : /2階/.test(kai) ? "2階建て" : "";
 
@@ -95,13 +114,15 @@ function parseDetail(html, url, warnings) {
   const bm = kvGet("築年月").match(/(\d{4})年\s*0?(\d{1,2})月/);
   if (bm) builtAt = `${bm[1]}年${bm[2]}月`;
 
-  // 駐車場: 設備条件の「駐車3台可」を優先、なければ 駐車場/料金 の「有」
+  // 駐車場: 設備条件の「駐車3台可」を優先、なければ 駐車場/月額 の「有(2台)」から台数を取る
   let parking = "";
   const pm = (kv["設備条件"] || "").match(/駐車\s*(\d+)\s*台/);
   if (pm) parking = pm[1] + "台";
   else {
     const p0 = (kvGet("駐車場") || "").split("/")[0].trim();
-    if (p0 && p0 !== "-") parking = p0;
+    const pm2 = p0.match(/(\d+)\s*台/);
+    if (pm2) parking = pm2[1] + "台";
+    else if (p0 && p0 !== "-") parking = p0;
   }
 
   // 交通 →「◯◯「健軍町」駅 徒歩36分」「「榎団地西口」バス停下車 徒歩6分」を施設に
@@ -179,20 +200,21 @@ async function main() {
 
   // 0. robots.txt を確認(禁止されていれば収集しない)
   const robots = await fetchHtml(BASE + "/robots.txt");
-  if (robots && (!robotsAllows(robots, "/search/") || !robotsAllows(robots, "/room"))) {
+  if (robots && (!robotsAllows(robots, "/area1b2/") || !robotsAllows(robots, "/bkndetail/"))) {
     console.error("[ERROR] robots.txt が対象ページの自動アクセスを禁止しているため、収集を行いません。");
     recordScrapeStatus(SOURCE, { count: 0, notFound: getFetchStats().notFound,
       fatal: "よかタウンのHPが自動収集を禁止する設定に変わったため、収集を止めています" });
     return;
   }
 
-  // 1. 市区町ごとの固定ページを巡回(ページ送りは実物のリンクを辿る)
+  // 1. 市区町ごとの固定ページを巡回(1ページ30件まで。?pg=2以降のページ送りを辿る)
   const detailUrls = new Map();
   for (const [code, cityName] of CITIES) {
-    const basePath = `/area_b2/bknshiku_yo${code}/`;
+    const basePath = `/area1b2/city_cr${code}/`;
     const queue = [cityUrl(code)];
     const visited = new Set();
-    const before = detailUrls.size;
+    const areaIds = new Set();
+    let shown = null;
     while (queue.length && visited.size < 10) {
       const pageUrl = queue.shift();
       if (visited.has(pageUrl)) continue;
@@ -200,14 +222,22 @@ async function main() {
       await sleep(WAIT_MS);
       const html = await fetchHtml(pageUrl);
       if (!html) { if (pageUrl === cityUrl(code)) visited.delete(pageUrl); continue; }
-      for (const [u, id] of pickRoomLinks(html)) detailUrls.set(u, id);
+      for (const [u, id] of pickRoomLinks(html)) { detailUrls.set(u, id); areaIds.add(id); }
       for (const p of pickPageLinks(html, basePath)) if (!visited.has(p)) queue.push(p);
+      if (!shown) {
+        shown = (html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ")
+          .match(/該当物件は\s*(\d+)\s*件/) || [])[1];
+      }
     }
     if (!visited.size) {
-      console.log(`  ${cityName}(${code}): 現在このエリアの公開物件はありません(ページなし)`);
-    } else {
-      console.log(`  ${cityName}(${code}): ${visited.size}ページ → +${detailUrls.size - before}件`);
+      console.log(`  ${cityName}(${code}): ページ取得に失敗`);
+      continue;
     }
+    // ページ表示の「該当物件は○件」よりリンクが少なければ、取りこぼしの可能性を警告する
+    if (shown && areaIds.size < Number(shown)) {
+      warnings.push(`${cityName}: 表示件数${shown}件に対しリンクは${areaIds.size}件しか取れませんでした`);
+    }
+    console.log(`  ${cityName}(${code}): ${visited.size}ページ → ${areaIds.size}件`);
   }
   console.log(`物件詳細 合計${detailUrls.size}件を発見`);
   console.log(`(※各ページの「新着物件」欄経由で他市区の物件が混ざることがありますが、重複は自動で1件にまとまり、熊本県外は除外されます)`);
@@ -224,10 +254,25 @@ async function main() {
   scraped.sort((a, b) => a.id.localeCompare(b.id));
   console.log(`解析完了: ${scraped.length}件`);
 
+  // 学校情報: 新しい詳細ページに徒歩時間の記載が無いため、
+  // 取れなかった物件は前回データの学校名・徒歩分を引き継ぐ(消さない)
+  const prevForLoc = loadData(DATA_FILE);
+  const prevById = Object.fromEntries(
+    (prevForLoc.listings || []).filter((l) => l.source === SOURCE).map((l) => [l.id, l]));
+  let schoolKept = 0;
+  for (const s of scraped) {
+    const p = prevById[s.id];
+    if (!p) continue;
+    if (!s.elementary && p.elementary) {
+      s.elementary = p.elementary; s.elementaryMin = p.elementaryMin || ""; schoolKept++;
+    }
+    if (!s.junior && p.junior) { s.junior = p.junior; s.juniorMin = p.juniorMin || ""; }
+  }
+  if (schoolKept) console.log(`[学校情報] 前回から引き継ぎ ${schoolKept}件`);
+
   // 位置情報: ①HPの地図から直接取得(最優先・正確) ②前回値の引き継ぎ ③住所からの推定
   const fromMap = scraped.filter((s) => s.locText).length;
   console.log(`[位置情報] HPの地図から直接取得: ${fromMap}件/${scraped.length}件`);
-  const prevForLoc = loadData(DATA_FILE);
   const reused = reuseLocText(prevForLoc.listings, scraped);
   let geocoded = 0, geoFail = 0;
   const GEO_LIMIT = 200;  // 1回の実行での上限(1.2秒間隔を守るため、200件でも約5分)
