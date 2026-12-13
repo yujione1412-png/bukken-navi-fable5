@@ -3,14 +3,14 @@
   "maemura": {
    "label": "マエムラ",
    "level": "ok",
-   "ranAt": "2026-12-12T15:22:00.855Z",
+   "ranAt": "2026-12-13T14:09:25.024Z",
    "date": "2026-12-13",
-   "count": 24,
+   "count": 26,
    "prevCount": 24,
    "notFound": 0,
    "reasons": [],
    "lastOkDate": "2026-12-13",
-   "lastOkCount": 24
+   "lastOkCount": 26
   },
   "sumaiida": {
    "label": "すまいーだ",
@@ -27,10 +27,10 @@
   "yokatown": {
    "label": "よかタウン",
    "level": "ok",
-   "ranAt": "2026-12-13T06:37:46.783Z",
+   "ranAt": "2026-12-13T14:14:26.426Z",
    "date": "2026-12-13",
    "count": 191,
-   "prevCount": 0,
+   "prevCount": 191,
    "notFound": 0,
    "reasons": [],
    "lastOkDate": "2026-12-13",
@@ -39,7 +39,7 @@
   "daiei": {
    "label": "大英産業",
    "level": "ok",
-   "ranAt": "2026-12-12T15:23:25.128Z",
+   "ranAt": "2026-12-13T14:15:29.057Z",
    "date": "2026-12-13",
    "count": 23,
    "prevCount": 23,
@@ -66,7 +66,7 @@
   "kokubu": {
    "label": "国分ハウジング",
    "level": "ok",
-   "ranAt": "2026-12-12T15:24:46.308Z",
+   "ranAt": "2026-12-13T14:16:53.146Z",
    "date": "2026-12-13",
    "count": 20,
    "prevCount": 20,
@@ -78,7 +78,7 @@
   "takasugi": {
    "label": "タカスギ",
    "level": "ok",
-   "ranAt": "2026-12-12T15:26:05.840Z",
+   "ranAt": "2026-12-13T14:18:16.383Z",
    "date": "2026-12-13",
    "count": 55,
    "prevCount": 55,
@@ -90,7 +90,7 @@
   "kyuken": {
    "label": "九建ホーム",
    "level": "ok",
-   "ranAt": "2026-12-12T15:27:35.704Z",
+   "ranAt": "2026-12-13T14:19:51.088Z",
    "date": "2026-12-13",
    "count": 23,
    "prevCount": 23,
@@ -102,7 +102,7 @@
   "santa": {
    "label": "サンタ不動産",
    "level": "ok",
-   "ranAt": "2026-12-12T15:28:53.927Z",
+   "ranAt": "2026-12-13T14:21:20.566Z",
    "date": "2026-12-13",
    "count": 32,
    "prevCount": 32,
@@ -112,5 +112,5 @@
    "lastOkCount": 32
   }
  },
- "updatedAt": "2026-12-13T06:37:46.783Z"
+ "updatedAt": "2026-12-13T14:21:20.566Z"
 }
