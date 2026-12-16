@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T20:12:29.413Z",
+ "updatedAt": "2026-12-16T12:18:09.344Z",
  "count": 707,
  "listings": [
   {
@@ -17250,7 +17250,7 @@
    "detailUrl": "https://daiei-codate.com/detail/?id=1545-2",
    "layout": "4LDK",
    "stories": "2階建て",
-   "builtAt": "2026年12月",
+   "builtAt": "2027年1月",
    "buildingArea": "96.88㎡（29.3坪）",
    "landArea": "171.07㎡（51.74坪）",
    "parking": "2台",
@@ -44730,32 +44730,7 @@
      "cat": "bus"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/fd665f0edd891bcc48214d00679ee2ec-1-680x510.jpg",
-     "main": true,
-     "local": "data/img/6b9bb1ac8c0f422fe8d0.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/d106fc1e21925b43235a7b414a7c82a6-680x507.jpg",
-     "main": false,
-     "local": "data/img/fdb274bdc35ddb71d33f.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/1779073813224-680x510.jpg",
-     "main": false,
-     "local": "data/img/47c7937067bb04509d30.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/acfd83edc5c56fef8853858241ed59b9-680x507.jpg",
-     "main": false,
-     "local": "data/img/557bbcb820c0fd95d845.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.76090747595677, 130.6596906880829",
    "hpText": "【耐震×制震・ZEH水準】熊本市南区八分字町に誕生した、耐震×制震構造とZEH水準の高断熱性能を備えた新築建売住宅です。土地・照明・網戸込みで2,400万円台からご購入いただけます。\n\n高い断熱性能と安心の耐震・制震構造により、一年を通して快適に暮らせる住まい。収納スペースも豊富に確保しており、衣類や日用品、お子さまの荷物などもすっきり整理できる、家事動線にも配慮した間取りです。\n\n周辺にはイオンタウン西熊本をはじめ、コンビニエンスストアや飲食店、ドラッグストアなどの商業施設が充実しており、毎日のお買い物にも便利な住環境です。\n\nまた、飽田東保育園まで約200m、飽田東小学校まで約500mと、お子さまの送り迎えや通学の負担が少ない立地も魅力。学校区は飽田東小学校・飽田中学校区で、子育て世帯にもおすすめです。\n\n熊本市南区で新築住宅・建売住宅をお探しの方、ZEH水準住宅や高断熱住宅、耐震住宅をご検討中の方は、ぜひ一度現地をご見学ください。実際の間取りや収納の多さ、住み心地をご体感いただけます。\n\n残り1棟となっております。人気エリアのため、ご検討中の方はお早めにお問い合わせください。",
    "tags": [],
@@ -58800,38 +58775,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130054803_3.jpg",
-     "main": true,
-     "local": "data/img/eb14828564cfd7c88e0a.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130054803_4.jpg",
-     "main": false,
-     "local": "data/img/46c730fbbd4f7bbe7c61.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130054803_5.jpg",
-     "main": false,
-     "local": "data/img/d27b0c526085ad1b2131.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130054803_6.jpg",
-     "main": false,
-     "local": "data/img/eb3cebc99687c9e65d75.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130054803_10.jpg",
-     "main": false,
-     "local": "data/img/8eb88bd194211e377e67.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.8560064, 130.7514106",
    "hpText": "株式会社アーネストワンのクレイドルガーデン菊陽町向陽台 第1の物件詳細ページです。飯田グループホールディングスが熊本県菊池郡菊陽町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
