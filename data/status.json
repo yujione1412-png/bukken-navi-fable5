@@ -15,14 +15,14 @@
   "sumaiida": {
    "label": "すまいーだ",
    "level": "ok",
-   "ranAt": "2026-12-13T01:02:02.939Z",
-   "date": "2026-12-13",
-   "count": 82,
+   "ranAt": "2026-12-22T02:00:13.377Z",
+   "date": "2026-12-22",
+   "count": 84,
    "prevCount": 82,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-13",
-   "lastOkCount": 82
+   "lastOkDate": "2026-12-22",
+   "lastOkCount": 84
   },
   "yokatown": {
    "label": "よかタウン",
@@ -50,18 +50,15 @@
   },
   "nakajitsu": {
    "label": "ナカジツ",
-   "level": "error",
-   "ranAt": "2026-12-13T01:02:30.579Z",
-   "date": "2026-12-13",
-   "count": 0,
+   "level": "ok",
+   "ranAt": "2026-12-22T02:00:13.378Z",
+   "date": "2026-12-22",
+   "count": 16,
    "prevCount": 0,
    "notFound": 0,
-   "reasons": [
-    "取得できた件数が前回(18件)から0件に大きく減ったため、今回は前回の内容をそのまま表示しています",
-    "物件が1件も取れませんでした"
-   ],
-   "lastOkDate": "2026-11-06",
-   "lastOkCount": 18
+   "reasons": [],
+   "lastOkDate": "2026-12-22",
+   "lastOkCount": 16
   },
   "kokubu": {
    "label": "国分ハウジング",
@@ -112,5 +109,5 @@
    "lastOkCount": 32
   }
  },
- "updatedAt": "2026-12-21T07:06:49.711Z"
+ "updatedAt": "2026-12-22T02:00:13.378Z"
 }
