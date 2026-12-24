@@ -2,17 +2,15 @@
  "sources": {
   "maemura": {
    "label": "マエムラ",
-   "level": "warn",
-   "ranAt": "2026-12-24T07:02:28.572Z",
-   "date": "2026-12-24",
+   "level": "ok",
+   "ranAt": "2026-12-24T22:10:40.951Z",
+   "date": "2026-12-25",
    "count": 22,
-   "prevCount": 25,
+   "prevCount": 22,
    "notFound": 0,
-   "reasons": [
-    "価格または所在地が取れていない物件が 22件/22件 あります(HPの作りが変わった可能性があります)"
-   ],
-   "lastOkDate": "2026-12-22",
-   "lastOkCount": 25
+   "reasons": [],
+   "lastOkDate": "2026-12-25",
+   "lastOkCount": 22
   },
   "sumaiida": {
    "label": "すまいーだ",
@@ -111,5 +109,5 @@
    "lastOkCount": 32
   }
  },
- "updatedAt": "2026-12-24T07:14:51.755Z"
+ "updatedAt": "2026-12-24T22:10:40.951Z"
 }

@@ -1,7 +1,2968 @@
 {
- "updatedAt": "2026-12-24T07:14:51.746Z",
+ "updatedAt": "2026-12-24T22:10:40.930Z",
  "count": 739,
  "listings": [
+  {
+   "id": "maemura-44830",
+   "source": "maemura",
+   "name": "松橋町両仲間モデル3号地",
+   "price": "1,830万円",
+   "address": "宇城市松橋町両仲間1628番4",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-44830",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2023年7月",
+   "buildingArea": "81.55㎡(24.67坪)",
+   "landArea": "96.43㎡(29.17坪)",
+   "parking": "2台",
+   "elementary": "豊福小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鮮ど市場宇城店",
+     "min": "22",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)竹崎バス停",
+     "min": "2",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.625053761936265, 130.70503653102097",
+   "hpText": "",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "1,680万円",
+     "to": "1,830万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "1,680万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "1,830万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-52399",
+   "source": "maemura",
+   "name": "白藤1丁目モデル2号地",
+   "price": "2,780万円",
+   "address": "熊本市南区白藤1丁目381番1の一部、382番6の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-52399",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2024年7月",
+   "buildingArea": "99.35㎡(30.05坪)",
+   "landArea": "153.69㎡(46.49坪)",
+   "parking": "4台以上可",
+   "elementary": "力合小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "リブホール白藤店",
+     "min": "3",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)白藤団地入口バス停",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/1785037710706-680x510_fd66271a.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/1785037710706-680x510_2a44bf07.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/4c1384c021996d76e95fc10937170a33-680x507.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/d48877715cab330a270d9de8f515d82c.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.74938834152974, 130.6794673756077",
+   "hpText": "建物30坪超えの広々3LDKです。 徒歩でお買い物が揃う立地ってなかなか無いです。 マエムラのスペシャルモデル、最終1棟です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,780万円",
+     "to": "3,080万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,780万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "3,080万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,780万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-52402",
+   "source": "maemura",
+   "name": "白藤1丁目モデル3号地",
+   "price": "3,080万円",
+   "address": "熊本市南区白藤1丁目382番6の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-52402",
+   "layout": "3SLDK",
+   "stories": "2階建て",
+   "builtAt": "2024年7月",
+   "buildingArea": "100.18㎡(30.3坪)",
+   "landArea": "145.79㎡(44.1坪)",
+   "parking": "4台以上可",
+   "elementary": "力合小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "リブホール白藤店",
+     "min": "3",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)白藤団地入口バス停",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.74938834152974, 130.6794673756077",
+   "hpText": "建物30坪超えの広々3LDKです。 徒歩でお買い物が揃う立地ってなかなか無いです。 マエムラのスペシャルモデル、是非ご覧下さい。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-10-04",
+     "from": "2,780万円",
+     "to": "2,680万円"
+    },
+    {
+     "date": "2026-11-06",
+     "from": "2,680万円",
+     "to": "3,080万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,780万円"
+    },
+    {
+     "date": "2026-10-04",
+     "price": "2,680万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "3,080万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-55257",
+   "source": "maemura",
+   "name": "鶴羽田4丁目1号地モデル",
+   "price": "2,198万円",
+   "address": "熊本市北区鶴羽田4丁目12-10",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-55257",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2024年11月",
+   "buildingArea": "88.60㎡(26.8坪)",
+   "landArea": "147.40㎡(44.59坪)",
+   "parking": "3台",
+   "elementary": "北部東小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "ハローデイ菊南店まで",
+     "min": "6",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 上須屋バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/63fb5a5a47432e0af07bb0f38a22012b-680x510_b29e66c5_2a14f4b8.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/05/IMG_4473-680x510.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/63fb5a5a47432e0af07bb0f38a22012b-680x510_b29e66c5_5d161e6f.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/adef2073a3f9172625e0be554827dfdb-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.86384948076437, 130.729340425795",
+   "hpText": "商業施設、飲食店が近隣に揃った立地が魅力です。 建物はどこでも建てられますが、立地を変えることは出来ません。 道路の先が行き止まりなので交通量が無く駐車が苦にならないレア物件です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-10-03",
+     "from": "2,298万円",
+     "to": "2,480万円"
+    },
+    {
+     "date": "2026-10-24",
+     "from": "2,480万円",
+     "to": "2,198万円"
+    },
+    {
+     "date": "2026-11-06",
+     "from": "2,198万円",
+     "to": "2,480万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,298万円"
+    },
+    {
+     "date": "2026-10-03",
+     "price": "2,480万円"
+    },
+    {
+     "date": "2026-10-24",
+     "price": "2,198万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,480万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,198万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-58252",
+   "source": "maemura",
+   "name": "富合町杉島モデル1号地",
+   "price": "2,380万円",
+   "address": "熊本市南区富合町杉島626-2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58252",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年5月",
+   "buildingArea": "91.08㎡(27.55坪)",
+   "landArea": "127.52㎡(38.57坪)",
+   "parking": "3台",
+   "elementary": "富合小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "イワサキエース川尻店",
+     "min": "20",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)緑川橋バス停",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/621032861_1794640327811099_34642cf9.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/621032861_1794640327811099_cb31e78f.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/Change_to_bright_daytime_202608071633-680x508.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.7239756780795, 130.68250145643376",
+   "hpText": "前面道路が広い！約8.2m！運手苦手な方でも安心です。 商業施設も揃った好立地。 駐車3台可能＆2階トイレ付き＆リビング広々18畳！",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,380万円",
+     "to": "2,580万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,580万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-58262",
+   "source": "maemura",
+   "name": "富合町杉島モデル2号地",
+   "price": "2,580万円",
+   "address": "熊本市南区富合町杉島626-2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58262",
+   "layout": "3SLDK",
+   "stories": "2階建て",
+   "builtAt": "2025年5月",
+   "buildingArea": "91.08㎡(27.55坪)",
+   "landArea": "166.13㎡(50.25坪)",
+   "parking": "4台",
+   "elementary": "富合小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "イワサキエース川尻店",
+     "min": "20",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)緑川橋バス停",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/04c2a100288364c1fbdf3422082b8e9f.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.7239756780795, 130.68250145643376",
+   "hpText": "前面道路が広い！約8.2m！運手苦手な方でも安心です。 商業施設も揃った好立地。 駐車4台可能＆2階トイレ付き！",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,380万円",
+     "to": "2,580万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,580万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-58268",
+   "source": "maemura",
+   "name": "富合町杉島モデル4号地",
+   "price": "2,580万円",
+   "address": "熊本市南区富合町杉島626-2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58268",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年5月",
+   "buildingArea": "92.73㎡(28.05坪)",
+   "landArea": "147.94㎡(44.75坪)",
+   "parking": "4台",
+   "elementary": "富合小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "イワサキエース川尻店",
+     "min": "20",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)緑川橋バス停",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/compose_video_1780034288026-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/juno-202604041828-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.7239756780795, 130.68250145643376",
+   "hpText": "前面道路が広い！約8.2m！運手苦手な方でも安心です。 商業施設も揃った好立地。 駐車4台可能＆2階トイレ付き！",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,380万円",
+     "to": "2,580万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,580万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-58272",
+   "source": "maemura",
+   "name": "富合町杉島モデル3号地",
+   "price": "2,380万円",
+   "address": "熊本市南区富合町杉島626-2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58272",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年5月",
+   "buildingArea": "91.08㎡(27.55坪)",
+   "landArea": "125.12㎡(37.85坪)",
+   "parking": "3台",
+   "elementary": "富合小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "イワサキエース川尻店",
+     "min": "20",
+     "cat": "super"
+    },
+    {
+     "name": "(産交)緑川橋バス停",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/196576120_1794640315988194_b071f8ea.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/4f702308b50bee36f2f52de41487a714.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/tomi3.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.7239756780795, 130.68250145643376",
+   "hpText": "前面道路が広い！約8.2m！運手苦手な方でも安心です。 商業施設も揃った好立地。 駐車3台可能＆2階トイレ付き＆リビング広々18畳！",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,380万円",
+     "to": "2,580万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,580万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-59548",
+   "source": "maemura",
+   "name": "小島9丁目モデル",
+   "price": "1,998万円",
+   "address": "熊本市西区小島9丁目1651番1",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-59548",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年8月",
+   "buildingArea": "91.90㎡(27.8坪)",
+   "landArea": "112.25㎡(33.96坪)",
+   "parking": "3台",
+   "elementary": "小島小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "ゆめマート城山店",
+     "min": "",
+     "cat": "super"
+    },
+    {
+     "name": "(産交バス)小島町営住宅前バス停 （徒歩約2分）",
+     "min": "",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/1785037728719-680x510_d03af3ab.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/IMG00574-680x510.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/5ec66c23b75ba06945ac9daa7a9519c2-680x507.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/juno-202603300605-680x510_202605021619-680x507.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.78043235100265, 130.6268093772959",
+   "hpText": "三方道路の解放感が魅力。 通りに面しているので駐車がしやすいです。 コンビニまで約90ｍの距離なのも魅力で便利です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-10-24",
+     "from": "2,098万円",
+     "to": "1,998万円"
+    },
+    {
+     "date": "2026-11-06",
+     "from": "1,998万円",
+     "to": "2,098万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,098万円"
+    },
+    {
+     "date": "2026-10-24",
+     "price": "1,998万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,098万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "1,998万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-59569",
+   "source": "maemura",
+   "name": "小川町北新田モデル1号地",
+   "price": "2,180万円",
+   "address": "宇城市小川町北新田字松ノ本646番2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-59569",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年6月",
+   "buildingArea": "72.45㎡(21.92坪)",
+   "landArea": "164.03㎡(49.62坪)",
+   "parking": "3台",
+   "elementary": "河江小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "イオンモール宇城店",
+     "min": "9",
+     "cat": "super"
+    },
+    {
+     "name": "（産交）小川工業高校前バス停",
+     "min": "6",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/1_d1a284d2.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/IMG_4758.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/1_15659851.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/a3f192a7c394baf36a2d967edd6204a5-680x507.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.602216497757716, 130.69853838587946",
+   "hpText": "震災の被害が全く無かった平屋です。 クロスの裂け等皆無でした。 水害も大丈夫だった強い平屋です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,180万円",
+     "to": "2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,180万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,180万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-59647",
+   "source": "maemura",
+   "name": "菊池市西寺モデル2号地",
+   "price": "2,480万円",
+   "address": "菊池市西寺字西寺屋敷2048番3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-59647",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2024年6月",
+   "buildingArea": "66.11㎡(20坪)",
+   "landArea": "99.17㎡(30坪)",
+   "parking": "",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "ケーズデンキ菊池店",
+     "min": "",
+     "cat": "super"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.9706353, 130.7876898",
+   "hpText": "ご成約となりました。数多くのお問合せ、ご来場ありがとうございました。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-12-13",
+     "from": "2,230万円",
+     "to": "2,480万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,230万円"
+    },
+    {
+     "date": "2026-12-13",
+     "price": "2,480万円"
+    }
+   ],
+   "relistedAt": "2026-12-13",
+   "relistHistory": [
+    {
+     "endedAt": "2026-10-31",
+     "relistedAt": "2026-12-13",
+     "lastSeen": "2026-10-25"
+    }
+   ]
+  },
+  {
+   "id": "maemura-64795",
+   "source": "maemura",
+   "name": "中原町モデル2号地",
+   "price": "2,280万円",
+   "address": "熊本市西区中原町955",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-64795",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年12月",
+   "buildingArea": "78.66㎡(23.79坪)",
+   "landArea": "185.47㎡(56.1坪)",
+   "parking": "3台以上",
+   "elementary": "中島小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "ゆめマート城山店",
+     "min": "32",
+     "cat": "super"
+    },
+    {
+     "name": "（産交バス)今新開バス停",
+     "min": "4",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.77109515593545, 130.63754979670858",
+   "hpText": "西区平野部でハザードマップ外の立地が魅力。 制震ダンパーを備えた平屋です。 ダブルWICで収納力が凄い！",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-12-13",
+     "from": "2,180万円",
+     "to": "2,280万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,180万円"
+    },
+    {
+     "date": "2026-12-13",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-64800",
+   "source": "maemura",
+   "name": "中原町モデル3号地",
+   "price": "2,280万円",
+   "address": "熊本市西区中原町955",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-64800",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年12月",
+   "buildingArea": "72.87㎡(22.04坪)",
+   "landArea": "171.42㎡(51.85坪)",
+   "parking": "3台以上",
+   "elementary": "中島小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "ゆめマート城山店",
+     "min": "32",
+     "cat": "super"
+    },
+    {
+     "name": "（産交バス)今新開バス停",
+     "min": "4",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/c055e57f47573110e9d2186aaa546c9e_a5f05f2a.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/c055e57f47573110e9d2186aaa546c9e_58047b98.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/compose_video_1794116181417.JPG_74e0e68a_9ae5b8a9.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/compose_video_1794116191963_ffa6e13f.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.77109515593545, 130.63754979670858",
+   "hpText": "西区平野部でハザードマップ外の立地が魅力。 制震ダンパーを備えた平屋です。 建売じゃ見られない18mm厚の外壁がビシッと決まってます。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-19",
+     "from": "2,280万円",
+     "to": "2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,280万円"
+    },
+    {
+     "date": "2026-11-19",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-68788",
+   "source": "maemura",
+   "name": "池田2丁目1号地モデル",
+   "price": "2,380万円",
+   "address": "熊本市西区池田2丁目54-28",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-68788",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年12月",
+   "buildingArea": "92.74㎡(28.05坪)",
+   "landArea": "131.14㎡(39.67坪)",
+   "parking": "2台",
+   "elementary": "池田小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "メガセンタートライアル上熊本店 （徒歩約12分）",
+     "min": "",
+     "cat": "super"
+    },
+    {
+     "name": "(都市バス)富尾団地バス停 （徒歩約5分）",
+     "min": "",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/650674435_1782526273713008-680x507_c460618f.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/7cb9f8a482eee4f7a36fb09628f00bd7.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/f1fb52ade467f6840dbce7689e4030cb.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/f1fb52ade467f6840dbce7689e4030cb-1.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.8296446835851, 130.7027400322985",
+   "hpText": "高台に位置しているので水の心配が不要です。 近隣に駅や商業施設が揃っているので住み良い環境です。 5区画の最終1棟となりました。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,480万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-73436",
+   "source": "maemura",
+   "name": "泗水町吉富3号地モデル",
+   "price": "2,130万円",
+   "address": "菊池市泗水町吉富255番3の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-73436",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "91.08㎡(27.55坪)",
+   "landArea": "117.54㎡(35.56坪)",
+   "parking": "3台",
+   "elementary": "泗水小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルショク泗水店",
+     "min": "28",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)富の原バス停",
+     "min": "7",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/sisui3.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/503dfcf169dca7cd1e7ca53a778b5beb.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/1eb7e459d9261dc257f4b38316e0080c.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.93633485629534, 130.7891307963562",
+   "hpText": "憩いの森公園まで歩いて行ける好立地。 大型ディスカウントストアも出来る泗水町吉富。 今アツい町です。この価格はレアでしょう。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,230万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,130万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-73459",
+   "source": "maemura",
+   "name": "泗水町吉富4号地モデル",
+   "price": "2,230万円",
+   "address": "菊池市泗水町吉富255番3の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-73459",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "91.08㎡(27.55坪)",
+   "landArea": "116.28㎡(35.17坪)",
+   "parking": "3台",
+   "elementary": "泗水小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルショク泗水店",
+     "min": "28",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)富の原バス停",
+     "min": "7",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/file_000000004054820b8328a407375b7f6e.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/1000021411.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/juno-202610121424.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.93633485629534, 130.7891307963562",
+   "hpText": "憩いの森公園まで歩いて行ける好立地。 大型ディスカウントストアも出来る泗水町吉富。 今アツい町です。収納が多い家を是非ご覧ください。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-25",
+     "from": "2,230万円",
+     "to": "2,330万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,230万円"
+    },
+    {
+     "date": "2026-11-25",
+     "price": "2,330万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,230万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-73466",
+   "source": "maemura",
+   "name": "泗水町吉富7号地モデル",
+   "price": "2,280万円",
+   "address": "菊池市泗水町吉富255番3の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-73466",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "93.15㎡(28.18坪)",
+   "landArea": "190.80㎡(57.72坪)",
+   "parking": "3台",
+   "elementary": "泗水小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルショク泗水店",
+     "min": "28",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)富の原バス停",
+     "min": "7",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/sisui7.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/e5c84380eea4a87fb8905acc9f29cab9.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/483fd4f0100d001c5fce0bd2c25c048f-680x510.jpeg",
+     "main": false
+    }
+   ],
+   "locText": "32.93633485629534, 130.7891307963562",
+   "hpText": "憩いの森公園まで歩いて行ける好立地。 大型ディスカウントストアも出来る泗水町吉富。 今アツい町です。ダブルWIC＆畳コーナー＆駐車6台…凄い家です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-19",
+     "from": "2,280万円",
+     "to": "2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,280万円"
+    },
+    {
+     "date": "2026-11-19",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-75436",
+   "source": "maemura",
+   "name": "泗水町吉富5号地モデル",
+   "price": "2,230万円",
+   "address": "菊池市泗水町吉富255番3の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-75436",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "91.08㎡(27.55坪)",
+   "landArea": "121.60㎡(36.78坪)",
+   "parking": "3台",
+   "elementary": "泗水小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルショク泗水店",
+     "min": "28",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)富の原バス停",
+     "min": "7",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/IMG_5600.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/beffb842e2bb20f7a0a47ea52cce961d-1-680x508.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/d933fac9aca45c8810d479ba9b915b26-680x510_202606301452-680x508.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.93633485629534, 130.7891307963562",
+   "hpText": "憩いの森公園まで歩いて行ける好立地。 大型ディスカウントストアも出来る泗水町吉富。 今アツい町です。収納が多い家を是非ご覧ください。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-19",
+     "from": "2,230万円",
+     "to": "2,330万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,230万円"
+    },
+    {
+     "date": "2026-11-19",
+     "price": "2,330万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,230万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-75438",
+   "source": "maemura",
+   "name": "泗水町吉富6号地モデル",
+   "price": "2,280万円",
+   "address": "菊池市泗水町吉富255番3の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-75438",
+   "layout": "3SLDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "94.38㎡(28.55坪)",
+   "landArea": "163.57㎡(49.48坪)",
+   "parking": "3台",
+   "elementary": "泗水小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルショク泗水店",
+     "min": "28",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)富の原バス停",
+     "min": "7",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/IMG_5601.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/39b417fc30c3d48248143a87bc812d63-680x508.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/compose_video_1797650152332.JPG_9793c0f9.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.93633485629534, 130.7891307963562",
+   "hpText": "憩いの森公園まで歩いて行ける好立地。 大型ディスカウントストアも出来る泗水町吉富。 今アツい町です。1階に広い収納、便利です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-11-19",
+     "from": "2,280万円",
+     "to": "2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,280万円"
+    },
+    {
+     "date": "2026-11-19",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-75712",
+   "source": "maemura",
+   "name": "四方寄町2号地モデル",
+   "price": "2,198万円",
+   "address": "熊本市北区四方寄町1546-3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-75712",
+   "layout": "1LDK+LOFT",
+   "stories": "",
+   "builtAt": "2026年11月",
+   "buildingArea": "86.95㎡(26.3坪)",
+   "landArea": "156.68㎡(47.4坪)",
+   "parking": "4台以上",
+   "elementary": "西里小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルエイ熊本北部店さんまで",
+     "min": "14",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 四方寄町バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.8625465712017, 130.70646281140296",
+   "hpText": "創業50周年記念モデルが新登場。 リビング19畳＆ロフト15畳をどう使うかはアナタ次第。 駐車4台以上可能です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [
+    {
+     "date": "2026-08-15",
+     "from": "850万円",
+     "to": "1,980万円"
+    },
+    {
+     "date": "2026-09-23",
+     "from": "1,980万円",
+     "to": "2,198万円"
+    },
+    {
+     "date": "2026-11-19",
+     "from": "2,198万円",
+     "to": "2,098万円"
+    },
+    {
+     "date": "2026-12-13",
+     "from": "2,098万円",
+     "to": "2,198万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "850万円"
+    },
+    {
+     "date": "2026-08-15",
+     "price": "1,980万円"
+    },
+    {
+     "date": "2026-09-23",
+     "price": "2,198万円"
+    },
+    {
+     "date": "2026-11-19",
+     "price": "2,098万円"
+    },
+    {
+     "date": "2026-12-13",
+     "price": "2,198万円"
+    }
+   ],
+   "relistedAt": "2026-08-15",
+   "relistHistory": [
+    {
+     "endedAt": "2026-07-27",
+     "relistedAt": "2026-08-15",
+     "lastSeen": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "id": "maemura-79617",
+   "source": "maemura",
+   "name": "四方寄町4号地モデル",
+   "price": "2,198万円",
+   "address": "熊本市北区四方寄町1546-3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-79617",
+   "layout": "1LDK+LOFT",
+   "stories": "",
+   "builtAt": "2026年12月",
+   "buildingArea": "85.30㎡(25.8坪)",
+   "landArea": "166.25㎡(50.29坪)",
+   "parking": "4台以上",
+   "elementary": "川上小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルエイ熊本北部店さんまで",
+     "min": "14",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 四方寄町バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/juno-202612201637.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/IMG_4375.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/Gemini_Generated_Image_5078bb135bd5c63b.jpeg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/juno-202612201640.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.8625392, 130.7064314",
+   "hpText": "創業50周年記念モデルが新登場。 リビング19畳＆ロフト15畳をどう使うかはアナタ次第。 駐車4台以上可能です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-08-30T23:20:50.591Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-31",
+     "price": "2,298万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,198万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-79619",
+   "source": "maemura",
+   "name": "四方寄町1号地モデル",
+   "price": "2,098万円",
+   "address": "熊本市北区四方寄町1546-3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-79619",
+   "layout": "1LDK+LOFT",
+   "stories": "",
+   "builtAt": "2026年12月",
+   "buildingArea": "85.30㎡(25.8坪)",
+   "landArea": "195.80㎡(59.23坪)",
+   "parking": "4台以上",
+   "elementary": "川上小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "マルエイ熊本北部店さんまで",
+     "min": "14",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 四方寄町バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/357495909_1797752784878336.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/456419376_1797752807524940.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/IMG_5599.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/yomo.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.8625392, 130.7064314",
+   "hpText": "創業50周年記念モデルが新登場。 リビング18畳＆ロフト15畳をどう使うかはアナタ次第。 駐車4台以上可能です。",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-08-30T23:20:50.591Z",
+   "lastSeen": "2026-12-25",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-31",
+     "price": "2,198万円"
+    },
+    {
+     "date": "2026-12-25",
+     "price": "2,098万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-57049",
+   "source": "maemura",
+   "name": "熊本市西区池田（キッチンはなやさんそば）※約350ｍ",
+   "price": "",
+   "address": "熊本市西区池田2丁目54-28",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-57049",
+   "layout": "",
+   "stories": "",
+   "builtAt": "",
+   "buildingArea": "",
+   "landArea": "",
+   "parking": "",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "池田駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false,
+     "local": "data/img/28e74f1ea7127118bc46.jpg"
+    }
+   ],
+   "locText": "32.8296446835851, 130.7027400322985",
+   "hpText": "",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-24",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-23",
+   "priceChanges": [
+    {
+     "date": "2026-10-31",
+     "from": "2,230万円",
+     "to": "2,330万円"
+    },
+    {
+     "date": "2026-12-13",
+     "from": "2,330万円",
+     "to": "2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,230万円"
+    },
+    {
+     "date": "2026-10-31",
+     "price": "2,330万円"
+    },
+    {
+     "date": "2026-12-13",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-61196",
+   "source": "maemura",
+   "name": "熊本市北区梶尾町（デイリーヤマザキ西合志須屋店さんそば）※約1,2km",
+   "price": "",
+   "address": "熊本市北区梶尾町字出口1418番2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-61196",
+   "layout": "",
+   "stories": "",
+   "builtAt": "",
+   "buildingArea": "",
+   "landArea": "",
+   "parking": "",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "黒石駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false,
+     "local": "data/img/28e74f1ea7127118bc46.jpg"
+    }
+   ],
+   "locText": "32.87664392555924, 130.72717317727663",
+   "hpText": "",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-24",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-23",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-67856",
+   "source": "maemura",
+   "name": "熊本市北区徳王（コスモス徳王店さんそば）約170ｍ",
+   "price": "",
+   "address": "熊本市北区徳王２丁目520番3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-67856",
+   "layout": "",
+   "stories": "",
+   "builtAt": "",
+   "buildingArea": "",
+   "landArea": "",
+   "parking": "",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "八景水谷駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
+     "main": false,
+     "local": "data/img/28e74f1ea7127118bc46.jpg"
+    }
+   ],
+   "locText": "32.84336145159113, 130.70870402296214",
+   "hpText": "",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-24",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-23",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,390万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-63639",
+   "source": "maemura",
+   "name": "熊本市南区城南町（スーパーストアダイノブ城南店さんそば）※1,500ｍ",
+   "price": "2,380万円",
+   "address": "熊本市南区城南町下宮地272-11",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-63639",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年8月",
+   "buildingArea": "78.66㎡(23.79坪)",
+   "landArea": "154.90㎡(46.86坪)",
+   "parking": "ご成約となりました。",
+   "elementary": "隈庄小学校",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "富合駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "スーパーストアダイノブ城南店",
+     "min": "",
+     "cat": "super"
+    },
+    {
+     "name": "ご成約となりました。",
+     "min": "",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.70228516122041, 130.7368652421668",
+   "hpText": "",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-12-22",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-12-21",
+   "priceChanges": [
+    {
+     "date": "2026-12-13",
+     "from": "2,298万円",
+     "to": "2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,298万円"
+    },
+    {
+     "date": "2026-12-13",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": "2026-12-13",
+   "relistHistory": [
+    {
+     "endedAt": "2026-11-14",
+     "relistedAt": "2026-12-13",
+     "lastSeen": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "maemura-50282",
+   "source": "maemura",
+   "name": "花園7丁目1号地モデル創業50周年記念価格",
+   "price": "2,280万円",
+   "address": "熊本市西区花園7丁目1421番1",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-50282",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2024年3月",
+   "buildingArea": "84.44㎡(25.54坪)",
+   "landArea": "126.50㎡(38.27坪)",
+   "parking": "3台",
+   "elementary": "花園小学校",
+   "elementaryMin": "",
+   "junior": "井芹中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "崇城大学前駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "イワサキACE上熊本店",
+     "min": "26",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本都市バス)宮尾バス停",
+     "min": "1",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.825171172254095, 130.68998293730772",
+   "hpText": "販売価格　2,280万円 → 2,080万円\n（旧価格公表日：2024年3月31日　値下げ日：2026年11月5日）\n\n【創業50周年記念価格】\n\n熊本市西区花園7丁目で建売住宅をお探しの方へ。 飫肥杉を使用した、木のぬくもりを感じられる土地付き一戸建てです。\n\n土地・建物に加え、照明・網戸までコミコミで2,000万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はイワサキACE上熊本店が利用しやすく、生活利便性の高い住環境。学校区は熊本市立花園小学校・井芹中学校区で、子育て世帯にもおすすめの立地です。\n\n本物件は高台に位置しているため、水害リスクが気になる方にもご検討いただきやすい住環境です。さらに、飫肥杉ならではのやさしい風合いと心地よい住空間も魅力のひとつです。\n\n建売住宅は、実際の間取りや日当たり、広さ、生活動線をその場で確認できるのが大きなメリット。家具の配置や新生活のイメージもしやすく、住んだ後の暮らしを具体的に想像できます。\n\n熊本市西区花園7丁目で建売住宅をお探しなら、ぜひ現地で住み心地をご体感ください。写真では伝わらない魅力を、実際の建物でお確かめいただけます。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-11-14",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-11-13",
+   "priceChanges": [
+    {
+     "date": "2026-11-06",
+     "from": "2,080万円",
+     "to": "2,280万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,080万円"
+    },
+    {
+     "date": "2026-11-06",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-61202",
+   "source": "maemura",
+   "name": "梶尾町1号地モデル",
+   "price": "2,380万円",
+   "address": "熊本市北区梶尾町字出口1418番2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-61202",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年6月",
+   "buildingArea": "78.25㎡(23.67坪)",
+   "landArea": "185.43㎡(56.09坪)",
+   "parking": "3台",
+   "elementary": "北部東小学校",
+   "elementaryMin": "",
+   "junior": "北部中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "黒石駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "スーパーキッド菊南店",
+     "min": "25",
+     "cat": "super"
+    },
+    {
+     "name": "（バス停）梶尾温泉バス停まで",
+     "min": "5",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.87664392555924, 130.72717317727663",
+   "hpText": "【耐震×制震の平屋】熊本市北区梶尾町に誕生した、ZEH水準の高断熱性能と耐震×制震構造を備えた平屋建売住宅です。土地・照明・網戸込みで2,300万円台からご購入いただけます。\n\n平屋ならではのワンフロア設計で、階段のない快適な暮らしを実現。子育て世帯はもちろん、ご夫婦二人暮らしや将来を見据えた住まいとしてもおすすめです。\n\n駐車スペースは並列3台以上確保しており、ご家族で複数台所有の方や来客時にも安心。さらに南側にはゆとりのあるお庭があり、BBQやお子さまのプール遊び、ガーデニングなど、ご家族との大切な時間を楽しめます。\n\n周辺にはスーパー・キッド北部店や鮮ど市場飛田店があり、毎日のお買い物も便利な立地。学校区は北部東小学校・北部中学校区で、お子さまの通学にも安心です。\n\n熊本市北区で新築平屋・建売住宅をお探しの方、ZEH水準住宅や高断熱住宅、耐震住宅をご検討中の方は、ぜひ一度現地をご見学ください。実際の住み心地や間取り、設備をご体感いただけます。お気軽にお問い合わせください。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-11-02",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-11-01",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-79631",
+   "source": "maemura",
+   "name": "菊池市隈府2号地モデル",
+   "price": "2,280万円",
+   "address": "菊池市隈府字堀ノ内724番3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-79631",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年9月",
+   "buildingArea": "94.38㎡(28.55坪)",
+   "landArea": "146.34㎡(44.27坪)",
+   "parking": "4台",
+   "elementary": "隈府小学校",
+   "elementaryMin": "",
+   "junior": "菊池南中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "御代志駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "ショッピングプラザ夢空間店",
+     "min": "7",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)大琳寺バス停",
+     "min": "3",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.97604737753627, 130.80159683117947",
+   "hpText": "【耐震×制震・ZEH水準】菊池市隈府の新築住宅です！土地、照明、網戸込みで2,200万円台で購入可能♪お買い物はサニー菊池店さん、ホームセンターグッデイ菊池店さん、ロッキースーパーストア菊池店さんがあるので便利です！学校区は菊池市立隈府小学校、菊池南中学校区で、隈府小学校まで1,100ｍ、バス停まで200ｍと通学や通勤に便利な立地です。スーパーまで約500ｍと近いので、お買い物に便利！最終１棟です。今後この価格でこの広さは出るでしょうか。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-11-02",
+   "createdAt": "2026-08-30T23:20:50.591Z",
+   "lastSeen": "2026-11-01",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-31",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-68075",
+   "source": "maemura",
+   "name": "小川町川尻1号地モデル",
+   "price": "2,380万円",
+   "address": "宇城市小川町川尻字川添734番1",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-68075",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年9月",
+   "buildingArea": "76.18㎡(23.04坪)",
+   "landArea": "201.79㎡(61.04坪)",
+   "parking": "3台",
+   "elementary": "河江小学校",
+   "elementaryMin": "",
+   "junior": "小川中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "イオンモール宇城店",
+     "min": "23",
+     "cat": "super"
+    },
+    {
+     "name": "（JR鹿児島本線）小川駅",
+     "min": "9",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.60084266409842, 130.69049175883478",
+   "hpText": "【耐震×制震・ZEH水準】宇城市小川町川尻に飫肥杉で造られた平屋の建売住宅です！土地、建物、消費税、照明、網戸込みで2,300万円台で購入可能♪お買い物はイオンモール宇城店さんがあるので便利です！学校区は河江小学校、小川中学校区です。\n車をたくさん停めるもよし、倉庫を置くもよし、ガレージ造ってもよしの自由さが魅力です♪",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-10-31",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-10-25",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-43990",
+   "source": "maemura",
+   "name": "宇土市境目町2号地モデル",
+   "price": "1,780万円",
+   "address": "宇土市境目町字居屋敷902番4",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-43990",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2023年3月",
+   "buildingArea": "85.29㎡(25.8坪)",
+   "landArea": "123.34㎡(37.31坪)",
+   "parking": "3台",
+   "elementary": "花園小学校",
+   "elementaryMin": "",
+   "junior": "鶴城中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "宇土駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "スーパーセンタートライアル宇土店",
+     "min": "9",
+     "cat": "super"
+    },
+    {
+     "name": "（ミニバス）宝林寺前バス停",
+     "min": "9",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/8b15688594748a78bc796cb62ce94cbd.jpg",
+     "main": false,
+     "local": "data/img/3bbc823990d48c8716f0.jpg"
+    }
+   ],
+   "locText": "32.67514900505879, 130.6767830195974",
+   "hpText": "（脱家賃応援フェア！限定割引実施中！）\n\n宇土市境目町で建売住宅・一戸建てをお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりを感じられる住まいです。\n\n土地・建物に加え、照明・網戸までコミコミで1,700万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はスーパーセンタートライアル宇土店が近く、食料品や日用品の買い出しにも便利な立地。学校区は宇土市立花園小学校・鶴城中学校区です。\n\n花園小学校まで近く、お子様の通学時間が短く安心。 通学時の負担が少ないため、子育て世帯にも嬉しい住環境です。また、周辺は落ち着いた住宅地で、家族みんなが快適に暮らせます。\n\n宇土市で建売住宅・一戸建てをお探しなら、飫肥杉を使用したあたたかみのある住まいをぜひ現地でご体感ください。創業祭限定の特別価格でご案内中です。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-10-01",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-09-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "1,780万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-43993",
+   "source": "maemura",
+   "name": "宇土市境目町3号地モデル",
+   "price": "1,680万円",
+   "address": "宇土市境目町字居屋敷901番1、902番5",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-43993",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2023年8月",
+   "buildingArea": "84.44㎡(25.54坪)",
+   "landArea": "115.08㎡(34.81坪)",
+   "parking": "3台",
+   "elementary": "花園小学校",
+   "elementaryMin": "",
+   "junior": "鶴城中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "宇土駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "スーパーセンタートライアル宇土店",
+     "min": "9",
+     "cat": "super"
+    },
+    {
+     "name": "（ミニバス）宝林寺前バス停",
+     "min": "9",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.67514900505879, 130.6767830195974",
+   "hpText": "（脱家賃応援フェア！限定割引実施中！）\n\n宇土市境目町で建売住宅・一戸建てをお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりを感じられる住まいです。\n\n土地・建物に加え、照明・網戸までコミコミで1,600万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はスーパーセンタートライアル宇土店が近く、食料品や日用品の買い出しにも便利な立地。学校区は宇土市立花園小学校・鶴城中学校区です。\n\n花園小学校まで近く、お子様の通学時間が短く安心。 通学時の負担が少ないため、子育て世帯にも嬉しい住環境です。また、周辺は落ち着いた住宅地で、家族みんなが快適に暮らせます。\n\n宇土市で建売住宅・一戸建てをお探しなら、飫肥杉を使用したあたたかみのある住まいをぜひ現地でご体感ください。創業祭限定の特別価格でご案内中です。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-10-01",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-09-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "1,680万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-58924",
+   "source": "maemura",
+   "name": "宇土市宮庄町4号地モデル",
+   "price": "2,180万円",
+   "address": "宇土市宮庄町字池田79番1",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-58924",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年12月",
+   "buildingArea": "73.90㎡(22.35坪)",
+   "landArea": "200.77㎡(60.73坪)",
+   "parking": "3台",
+   "elementary": "宇土小学校",
+   "elementaryMin": "",
+   "junior": "鶴城中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "緑川駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "ダイレックス宇土店",
+     "min": "27",
+     "cat": "super"
+    },
+    {
+     "name": "（ミニバス）椿原区公民館前バス停",
+     "min": "6",
+     "cat": "bus"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
+     "main": true,
+     "local": "data/img/76ba1dc53c9146706ea3.jpg"
+    }
+   ],
+   "locText": "32.68039018561933, 130.6413644495557",
+   "hpText": "【耐震×制震・ZEH水準】宇土市宮庄町で新築建売住宅をお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりと高い住宅性能を兼ね備えた住まいです。\n\n耐震性能に加え、制震システムを採用。さらにZEH水準の高い断熱性能を備え、地震への備えと省エネ・快適な暮らしを実現します。\n\n土地・建物に加え、照明・網戸までコミコミで2,100万円台から購入可能。 初期費用を抑えながら、高性能な新築住宅をご検討いただけます。\n\n毎日のお買い物はダイレックス宇土店が近く、食料品や日用品のお買い物にも便利な住環境です。学校区は宇土市立宇土小学校・鶴城中学校区。宇土小学校まで近く、お子様の通学時間が短いため、子育て世帯にも安心の立地です。\n\n木のぬくもりを感じられる飫肥杉の住まいと、高性能住宅ならではの快適性をぜひ現地でご体感ください。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-10-01",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-09-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,180万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-64302",
+   "source": "maemura",
+   "name": "八分字町2号地モデル",
+   "price": "2,480万円",
+   "address": "熊本市南区八分字町2549番3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-64302",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年9月",
+   "buildingArea": "90.25㎡(27.3坪)",
+   "landArea": "122.92㎡(37.18坪)",
+   "parking": "4台",
+   "elementary": "飽田東小学校",
+   "elementaryMin": "",
+   "junior": "飽田中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "西熊本駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "イオンタウン西熊本店 （徒歩約35分）",
+     "min": "",
+     "cat": "super"
+    },
+    {
+     "name": "(産交バス)八分字バス停 （徒歩約4分）",
+     "min": "",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.76090747595677, 130.6596906880829",
+   "hpText": "【耐震×制震・ZEH水準】熊本市南区八分字町に誕生した、耐震×制震構造とZEH水準の高断熱性能を備えた新築建売住宅です。土地・照明・網戸込みで2,400万円台からご購入いただけます。\n\n高い断熱性能と安心の耐震・制震構造により、一年を通して快適に暮らせる住まい。収納スペースも豊富に確保しており、衣類や日用品、お子さまの荷物などもすっきり整理できる、家事動線にも配慮した間取りです。\n\n周辺にはイオンタウン西熊本をはじめ、コンビニエンスストアや飲食店、ドラッグストアなどの商業施設が充実しており、毎日のお買い物にも便利な住環境です。\n\nまた、飽田東保育園まで約200m、飽田東小学校まで約500mと、お子さまの送り迎えや通学の負担が少ない立地も魅力。学校区は飽田東小学校・飽田中学校区で、子育て世帯にもおすすめです。\n\n熊本市南区で新築住宅・建売住宅をお探しの方、ZEH水準住宅や高断熱住宅、耐震住宅をご検討中の方は、ぜひ一度現地をご見学ください。実際の間取りや収納の多さ、住み心地をご体感いただけます。\n\n残り1棟となっております。人気エリアのため、ご検討中の方はお早めにお問い合わせください。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-09-14",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-09-13",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,480万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-57061",
+   "source": "maemura",
+   "name": "池田2丁目4号地モデル",
+   "price": "2,280万円",
+   "address": "熊本市西区池田2丁目54-28",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-57061",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年1月",
+   "buildingArea": "89.42㎡(27.05坪)",
+   "landArea": "134.23㎡(40.6坪)",
+   "parking": "2台",
+   "elementary": "池田小学校",
+   "elementaryMin": "",
+   "junior": "井芹中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "池田駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "メガセンタートライアル上熊本店 （徒歩約12分）",
+     "min": "",
+     "cat": "super"
+    },
+    {
+     "name": "(都市バス)富尾団地バス停 （徒歩約5分）",
+     "min": "",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.8296446835851, 130.7027400322985",
+   "hpText": "【ZEH水準】熊本市西区池田2丁目の建売住宅！ ZEH水準の高い断熱性能を備えた、省エネで快適な暮らしを実現する住まいです。\n\n土地・建物に加え、照明・網戸までコミコミで2,200万円台から購入可能。 高性能な住宅をお求めやすい価格でご案内しています。\n\n周辺にはメガセンタートライアル上熊本店やマックスバリュ熊本北店があり、毎日のお買い物も便利。さらに、幹線道路や公共交通機関へのアクセスも良く、通勤・通学にも便利な住環境です。\n\n学校区は熊本市立池田小学校・井芹中学校区。子育て世帯にも人気のエリアで、ご家族が安心して暮らせる環境が整っています。\n\nまた、本物件は高台に位置しており、水害リスクが気になる方にもご検討いただきやすい立地です。性能・立地・暮らしやすさを兼ね備えた住まいを、ぜひ現地でご体感ください。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-31",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-08-30",
+   "priceChanges": [
+    {
+     "date": "2026-07-26",
+     "from": "2,180万円",
+     "to": "2,280万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,180万円"
+    },
+    {
+     "date": "2026-07-26",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-64689",
+   "source": "maemura",
+   "name": "菊池市隈府2号地モデル",
+   "price": "2,280万円",
+   "address": "菊池市隈府字堀ノ内724番3",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-64689",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2025年9月",
+   "buildingArea": "94.38㎡(28.55坪)",
+   "landArea": "146.34㎡(44.27坪)",
+   "parking": "4台",
+   "elementary": "隈府小学校",
+   "elementaryMin": "",
+   "junior": "菊池南中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "御代志駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "ショッピングプラザ夢空間店",
+     "min": "7",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本電鉄)大琳寺バス停",
+     "min": "3",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.97604737753627, 130.80159683117947",
+   "hpText": "【耐震×制震・ZEH水準】菊池市隈府の新築住宅です！土地、照明、網戸込みで2,200万円台で購入可能♪お買い物はサニー菊池店さん、ホームセンターグッデイ菊池店さん、ロッキースーパーストア菊池店さんがあるので便利です！学校区は菊池市立隈府小学校、菊池南中学校区で、隈府小学校まで1,100ｍ、バス停まで200ｍと通学や通勤に便利な立地です。スーパーまで約500ｍと近いので、お買い物に便利！最終１棟です。今後この価格でこの広さは出るでしょうか。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-31",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-08-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-58794",
+   "source": "maemura",
+   "name": "宇土市宮庄町1号地モデル",
+   "price": "2,180万円",
+   "address": "宇土市宮庄町字池田79番7",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-58794",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年12月",
+   "buildingArea": "75.35㎡(22.79坪)",
+   "landArea": "170.37㎡(51.54坪)",
+   "parking": "3台",
+   "elementary": "宇土小学校",
+   "elementaryMin": "",
+   "junior": "鶴城中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "緑川駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "ダイレックス宇土店",
+     "min": "27",
+     "cat": "super"
+    },
+    {
+     "name": "（ミニバス）椿原区公民館前バス停",
+     "min": "6",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.68039018561933, 130.6413644495557",
+   "hpText": "【耐震×制震・ZEH水準】宇土市宮庄町で新築建売住宅をお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりと高い住宅性能を兼ね備えた住まいです。\n\n耐震性能に加え、制震システムを採用。さらにZEH水準の高い断熱性能を備え、地震への備えと省エネ・快適な暮らしを実現します。\n\n土地・建物に加え、照明・網戸までコミコミで2,100万円台から購入可能。 初期費用を抑えながら、高性能な新築住宅をご検討いただけます。\n\n毎日のお買い物はダイレックス宇土店が近く、食料品や日用品のお買い物にも便利な住環境です。学校区は宇土市立宇土小学校・鶴城中学校区。宇土小学校まで近く、お子様の通学時間が短いため、子育て世帯にも安心の立地です。\n\n木のぬくもりを感じられる飫肥杉の住まいと、高性能住宅ならではの快適性をぜひ現地でご体感ください。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-23",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-08-22",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,180万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-52062",
+   "source": "maemura",
+   "name": "長嶺東9丁目4号地モデル",
+   "price": "2,480万円",
+   "address": "熊本市東区長嶺東9丁目170番の一部",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/east/post-52062",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2024年9月",
+   "buildingArea": "86.10㎡(26.05坪)",
+   "landArea": "142.49㎡(43.1坪)",
+   "parking": "2台",
+   "elementary": "託麻北小学校",
+   "elementaryMin": "",
+   "junior": "東部中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "武蔵塚駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "ミスターマックス熊本インター店まで",
+     "min": "13",
+     "cat": "super"
+    },
+    {
+     "name": "(産交バス)中山バス停まで",
+     "min": "12",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.83499631033372, 130.7837913017466",
+   "hpText": "熊本市東区長嶺東9丁目の飫肥杉で造られた建売住宅です！土地、照明、網戸込みで2,400万円台で購入可能♪お買い物はミスターマックス熊本インター店さんがあるので便利です！熊本インターに近いのも◎！学校区は熊本市立託麻北小学校、東部中学校区です。南が段下がり（認定擁壁！）で建物がないのでリビングからの眺めの良さは必見です♪日中カーテン全開でもプライバシー保てる家ってなかなか無いと思います。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-05",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-08-04",
+   "priceChanges": [
+    {
+     "date": "2026-07-27",
+     "from": "2,298万円",
+     "to": "2,480万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,298万円"
+    },
+    {
+     "date": "2026-07-27",
+     "price": "2,480万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-59574",
+   "source": "maemura",
+   "name": "小川町北新田2号地モデル",
+   "price": "2,180万円",
+   "address": "宇城市小川町北新田字松ノ本646番1",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-59574",
+   "layout": "3LDK",
+   "stories": "平屋",
+   "builtAt": "2025年6月",
+   "buildingArea": "72.45㎡(21.92坪)",
+   "landArea": "169.47㎡(51.26坪)",
+   "parking": "3台",
+   "elementary": "河江小学校",
+   "elementaryMin": "",
+   "junior": "小川中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "小川駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "イオンモール宇城店",
+     "min": "9",
+     "cat": "super"
+    },
+    {
+     "name": "（産交）小川工業高校前バス停",
+     "min": "6",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.602216497757716, 130.69853838587946",
+   "hpText": "宇城市小川町北新田に飫肥杉使用の平屋建て建売住宅登場です！土地、建物、消費税、照明、網戸込みで2,100万円台で購入可能♪お買い物はイオンモール宇城店さんがあるので便利です！学校区は河江小学校、小川中学校区です。\n気になる方はぜひ一度ご連絡ください♪",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-02",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-08-01",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,180万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-50073",
+   "source": "maemura",
+   "name": "花園7丁目4号地モデル",
+   "price": "2,230万円",
+   "address": "熊本市西区花園7丁目1421番7",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-50073",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2024年3月",
+   "buildingArea": "85.28㎡(25.8坪)",
+   "landArea": "138.86㎡(42.01坪)",
+   "parking": "3台",
+   "elementary": "花園小学校",
+   "elementaryMin": "",
+   "junior": "井芹中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "崇城大学前駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "イワサキACE上熊本店",
+     "min": "26",
+     "cat": "super"
+    },
+    {
+     "name": "(熊本都市バス)宮尾バス停",
+     "min": "1",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.825171172254095, 130.68998293730772",
+   "hpText": "（期間限定割引実施中！）\n\n熊本市西区花園7丁目で建売住宅をお探しの方へ。 飫肥杉を使用した、木のぬくもりを感じられる土地付き一戸建てです。\n\n土地・建物に加え、照明・網戸までコミコミで2,000万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はイワサキACE上熊本店が利用しやすく、生活利便性の高い住環境。学校区は熊本市立花園小学校・井芹中学校区で、子育て世帯にもおすすめの立地です。\n\n本物件は高台に位置しているため、水害リスクが気になる方にもご検討いただきやすい住環境です。さらに、飫肥杉ならではのやさしい風合いと心地よい住空間も魅力のひとつです。\n\n建売住宅は、実際の間取りや日当たり、広さ、生活動線をその場で確認できるのが大きなメリット。家具の配置や新生活のイメージもしやすく、住んだ後の暮らしを具体的に想像できます。\n\n熊本市西区花園7丁目で建売住宅をお探しなら、ぜひ現地で住み心地をご体感ください。写真では伝わらない魅力を、実際の建物でお確かめいただけます。創業祭限定の特別価格でご案内中です。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-01",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-07-31",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,230万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-73288",
+   "source": "maemura",
+   "name": "横手3丁目1号地モデル",
+   "price": "2,380万円",
+   "address": "熊本市中央区横手3丁目940番1",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/central/post-73288",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年3月",
+   "buildingArea": "91.90㎡(27.8坪)",
+   "landArea": "118.60㎡(35.88坪)",
+   "parking": "2台",
+   "elementary": "一新小学校",
+   "elementaryMin": "",
+   "junior": "西山中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "呉服町電停",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "ゆめマート新町店",
+     "min": "9",
+     "cat": "super"
+    },
+    {
+     "name": "（都市バス)明神橋バス停 （徒歩約9分）",
+     "min": "",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.79713600059944, 130.6907964399029",
+   "hpText": "熊本市中央区横手3丁目に飫肥杉で出来た新築戸建てが登場！土地、照明、網戸込みで2,300万円台で購入可能♪一新小学校まで約890ｍ、西山中学校まで約850ｍ、ゆめマート熊本新町店まで約670ｍ、明八橋バス停まで約680ｍ、熊本駅まで約1,400ｍと利便性、交通アクセスの良い立地です。横手の中でも、山の上ではなくふもとに位置しています。レアです。いつでも内覧可能ですのでお気軽にお問い合わせください。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-08-01",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-07-31",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-72728",
+   "source": "maemura",
+   "name": "四方寄町売地1号地※表示価格は土地のみの価格です。",
+   "price": "980万円",
+   "address": "熊本市北区四方寄町1549-5",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-72728",
+   "layout": "",
+   "stories": "",
+   "builtAt": "2025年11月",
+   "buildingArea": "㎡(0坪)",
+   "landArea": "194.94㎡(58.97坪)",
+   "parking": "",
+   "elementary": "川上小学校",
+   "elementaryMin": "",
+   "junior": "北部中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "西里駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "マルエイ熊本北部店さんまで",
+     "min": "14",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 四方寄町バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.862572480558185, 130.70650270926205",
+   "hpText": "※表示価格は土地のみの価格です。\n熊本市北区四方寄町の建築条件無し売地です。\n\n上下水道引込済み！境界ブロック施工済み！完成宅地です！\n\nお買い物はマルエイ熊本北部店さんがあるので便利です！学校区は熊本市立川上小学校、北部中学校区です。近隣に商業施設がたくさんある閑静な住宅地です。\n\nお好きな住宅会社様でもマエムラでも好きな間取り、配色でマイホームが建てられます。\n参考プランもありますのでお気軽にお問い合わせ下さい。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-07-27",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-07-26",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "980万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-75716",
+   "source": "maemura",
+   "name": "四方寄町売地3号地※表示価格は土地のみの価格です。",
+   "price": "1,040万円",
+   "address": "熊本市北区四方寄町1549-6",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-75716",
+   "layout": "",
+   "stories": "",
+   "builtAt": "2025年11月",
+   "buildingArea": "㎡(0坪)",
+   "landArea": "156.13㎡(47.23坪)",
+   "parking": "",
+   "elementary": "川上小学校",
+   "elementaryMin": "",
+   "junior": "北部中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "西里駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "マルエイ熊本北部店さんまで",
+     "min": "14",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 四方寄町バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.862572480558185, 130.70650270926205",
+   "hpText": "※表示価格は土地のみの価格です。\n\n熊本市北区四方寄町の建築条件無し売地です。\n\n上下水道引込済み！境界ブロック施工済み！完成宅地です！\n\nお買い物はマルエイ熊本北部店さんがあるので便利です！学校区は熊本市立川上小学校、北部中学校区です。近隣に商業施設がたくさんある閑静な住宅地です。\n\nお好きな住宅会社様でもマエムラでも好きな間取り、配色でマイホームが建てられます。\n参考プランもありますのでお気軽にお問い合わせ下さい。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-07-27",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-07-26",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "1,040万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "maemura-75719",
+   "source": "maemura",
+   "name": "四方寄町売地4号地※表示価格は土地のみの価格です。",
+   "price": "1,100万円",
+   "address": "熊本市北区四方寄町1549-2",
+   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-75719",
+   "layout": "",
+   "stories": "",
+   "builtAt": "2025年11月",
+   "buildingArea": "㎡(0坪)",
+   "landArea": "165.63㎡(50.1坪)",
+   "parking": "",
+   "elementary": "川上小学校",
+   "elementaryMin": "",
+   "junior": "北部中学校",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "西里駅",
+     "min": "",
+     "cat": "station",
+     "auto": true
+    },
+    {
+     "name": "マルエイ熊本北部店さんまで",
+     "min": "14",
+     "cat": "super"
+    },
+    {
+     "name": "産交バス 四方寄町バス停まで",
+     "min": "8",
+     "cat": "bus"
+    }
+   ],
+   "photos": [],
+   "locText": "32.862572480558185, 130.70650270926205",
+   "hpText": "※表示価格は土地のみの価格です。\n\n熊本市北区四方寄町の建築条件無し売地です。\n\n上下水道引込済み！境界ブロック施工済み！完成宅地です！\n\nお買い物はマルエイ熊本北部店さんがあるので便利です！学校区は熊本市立川上小学校、北部中学校区です。近隣に商業施設がたくさんある閑静な住宅地です。\n\nお好きな住宅会社様でもマエムラでも好きな間取り、配色でマイホームが建てられます。\n参考プランもありますのでお気軽にお問い合わせ下さい。",
+   "tags": [],
+   "status": "ended",
+   "endedAt": "2026-07-27",
+   "createdAt": "2026-07-13T21:47:16.522Z",
+   "lastSeen": "2026-07-26",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "1,100万円"
+    }
+   ],
+   "relistedAt": ""
+  },
   {
    "id": "santa-792147",
    "source": "santa",
@@ -44178,2892 +47139,6 @@
     }
    ],
    "locPrec": "",
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-44830",
-   "source": "maemura",
-   "name": "松橋町両仲間（セブンイレブン宇城松橋竹崎店さんそば）",
-   "price": "",
-   "address": "宇城市松橋町両仲間1628番4",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-44830",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "小川駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.625053761936265, 130.70503653102097",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "1,680万円",
-     "to": "1,830万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "1,680万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "1,830万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-52399",
-   "source": "maemura",
-   "name": "建物30坪超えの広々3LDKです。\n徒歩でお買い物が揃う立地ってなかなか無いです。\nマエムラのスペシャルモデル、最終1棟です。",
-   "price": "",
-   "address": "熊本市南区白藤1丁目381番1の一部、382番6の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-52399",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "川尻駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/1785037710706-680x510_fd66271a.jpg",
-     "main": true,
-     "local": "data/img/479e64f86f9ade5dff0b.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/1785037710706-680x510_2a44bf07.jpg",
-     "main": false,
-     "local": "data/img/a5c63d955f13dbdb1313.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/4c1384c021996d76e95fc10937170a33-680x507.jpg",
-     "main": false,
-     "local": "data/img/c291920787ce170aeb9b.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/d48877715cab330a270d9de8f515d82c.jpg",
-     "main": false,
-     "local": "data/img/0f85a08ab4148fe6124c.jpg"
-    }
-   ],
-   "locText": "32.74938834152974, 130.6794673756077",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,780万円",
-     "to": "3,080万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,780万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "3,080万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-52402",
-   "source": "maemura",
-   "name": "建物30坪超えの広々3LDKです。\n徒歩でお買い物が揃う立地ってなかなか無いです。\nマエムラのスペシャルモデル、是非ご覧下さい。",
-   "price": "",
-   "address": "熊本市南区白藤1丁目382番6の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-52402",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "川尻駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.74938834152974, 130.6794673756077",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-10-04",
-     "from": "2,780万円",
-     "to": "2,680万円"
-    },
-    {
-     "date": "2026-11-06",
-     "from": "2,680万円",
-     "to": "3,080万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,780万円"
-    },
-    {
-     "date": "2026-10-04",
-     "price": "2,680万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "3,080万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-55257",
-   "source": "maemura",
-   "name": "商業施設、飲食店が近隣に揃った立地が魅力です。\n建物はどこでも建てられますが、立地を変えることは出来ません。\n道路の先が行き止まりなので交通量が無く駐車が苦にならないレア物件です。",
-   "price": "",
-   "address": "熊本市北区鶴羽田4丁目12-10",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-55257",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "三ツ石駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/63fb5a5a47432e0af07bb0f38a22012b-680x510_b29e66c5_2a14f4b8.jpg",
-     "main": true,
-     "local": "data/img/5279d0971b202698b928.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/05/IMG_4473-680x510.jpg",
-     "main": false,
-     "local": "data/img/16b1152bb619c9cf5d3b.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/63fb5a5a47432e0af07bb0f38a22012b-680x510_b29e66c5_5d161e6f.jpg",
-     "main": false,
-     "local": "data/img/d621ea4a28df7c89cf81.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/adef2073a3f9172625e0be554827dfdb-680x510.jpg",
-     "main": false,
-     "local": "data/img/f8c68e0f2409692f1eb5.jpg"
-    }
-   ],
-   "locText": "32.86384948076437, 130.729340425795",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-10-03",
-     "from": "2,298万円",
-     "to": "2,480万円"
-    },
-    {
-     "date": "2026-10-24",
-     "from": "2,480万円",
-     "to": "2,198万円"
-    },
-    {
-     "date": "2026-11-06",
-     "from": "2,198万円",
-     "to": "2,480万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,298万円"
-    },
-    {
-     "date": "2026-10-03",
-     "price": "2,480万円"
-    },
-    {
-     "date": "2026-10-24",
-     "price": "2,198万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-58252",
-   "source": "maemura",
-   "name": "前面道路が広い！約8.2m！運手苦手な方でも安心です。\n商業施設も揃った好立地。\n駐車3台可能＆2階トイレ付き＆リビング広々18畳！",
-   "price": "",
-   "address": "熊本市南区富合町杉島626-2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58252",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "富合駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/621032861_1794640327811099_34642cf9.jpg",
-     "main": true,
-     "local": "data/img/46c83a8b486cdf61f022.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/621032861_1794640327811099_cb31e78f.jpg",
-     "main": false,
-     "local": "data/img/a3aad9a4b2c3baf39ee0.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/Change_to_bright_daytime_202608071633-680x508.jpg",
-     "main": false,
-     "local": "data/img/85dfd95a5d41f478cb13.jpg"
-    }
-   ],
-   "locText": "32.7239756780795, 130.68250145643376",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,380万円",
-     "to": "2,580万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,580万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-58262",
-   "source": "maemura",
-   "name": "前面道路が広い！約8.2m！運手苦手な方でも安心です。\n商業施設も揃った好立地。\n駐車4台可能＆2階トイレ付き！",
-   "price": "",
-   "address": "熊本市南区富合町杉島626-2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58262",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "富合駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/04c2a100288364c1fbdf3422082b8e9f.jpg",
-     "main": false,
-     "local": "data/img/8d8fcf72071cc3e02a24.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.7239756780795, 130.68250145643376",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,380万円",
-     "to": "2,580万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,580万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-58268",
-   "source": "maemura",
-   "name": "前面道路が広い！約8.2m！運手苦手な方でも安心です。\n商業施設も揃った好立地。\n駐車4台可能＆2階トイレ付き！",
-   "price": "",
-   "address": "熊本市南区富合町杉島626-2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58268",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "富合駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/compose_video_1780034288026-680x510.jpg",
-     "main": true,
-     "local": "data/img/d8f0360f25faea7b3d33.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/juno-202604041828-680x510.jpg",
-     "main": false,
-     "local": "data/img/1afd5250bffc15eb6f82.jpg"
-    }
-   ],
-   "locText": "32.7239756780795, 130.68250145643376",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,380万円",
-     "to": "2,580万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,580万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-58272",
-   "source": "maemura",
-   "name": "前面道路が広い！約8.2m！運手苦手な方でも安心です。\n商業施設も揃った好立地。\n駐車3台可能＆2階トイレ付き＆リビング広々18畳！",
-   "price": "",
-   "address": "熊本市南区富合町杉島626-2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-58272",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "富合駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/196576120_1794640315988194_b071f8ea.jpg",
-     "main": true,
-     "local": "data/img/d52d9f5c15281ddb1c33.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/4f702308b50bee36f2f52de41487a714.jpg",
-     "main": false,
-     "local": "data/img/be4de5dd0d9e1d2254b6.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/08/tomi3.jpg",
-     "main": false,
-     "local": "data/img/6b16fb9407064a80bd2f.jpg"
-    }
-   ],
-   "locText": "32.7239756780795, 130.68250145643376",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,380万円",
-     "to": "2,580万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,580万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-59548",
-   "source": "maemura",
-   "name": "三方道路の解放感が魅力。\n通りに面しているので駐車がしやすいです。\nコンビニまで約90ｍの距離なのも魅力で便利です。",
-   "price": "",
-   "address": "熊本市西区小島9丁目1651番1",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-59548",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/1785037728719-680x510_d03af3ab.jpg",
-     "main": true,
-     "local": "data/img/abe9bad76f9528f87bca.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/IMG00574-680x510.jpg",
-     "main": false,
-     "local": "data/img/38210e6c2affd64a8311.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/5ec66c23b75ba06945ac9daa7a9519c2-680x507.jpg",
-     "main": false,
-     "local": "data/img/bb2ad8a33825dad4cdb7.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/juno-202603300605-680x510_202605021619-680x507.jpg",
-     "main": false,
-     "local": "data/img/2f22fb4a9692869d1a2e.jpg"
-    }
-   ],
-   "locText": "32.78043235100265, 130.6268093772959",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-10-24",
-     "from": "2,098万円",
-     "to": "1,998万円"
-    },
-    {
-     "date": "2026-11-06",
-     "from": "1,998万円",
-     "to": "2,098万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,098万円"
-    },
-    {
-     "date": "2026-10-24",
-     "price": "1,998万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,098万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-59569",
-   "source": "maemura",
-   "name": "震災の被害が全く無かった平屋です。\nクロスの裂け等皆無でした。\n水害も大丈夫だった強い平屋です。",
-   "price": "",
-   "address": "宇城市小川町北新田字松ノ本646番2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-59569",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "小川駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/1_d1a284d2.jpg",
-     "main": true,
-     "local": "data/img/aca41166877cb919bc3e.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/IMG_4758.jpg",
-     "main": false,
-     "local": "data/img/eb2e5a8c0478036d20cb.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/1_15659851.jpg",
-     "main": false,
-     "local": "data/img/992fb327e320ca5e7d52.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/10/a3f192a7c394baf36a2d967edd6204a5-680x507.jpg",
-     "main": false,
-     "local": "data/img/897fb40d00384314a6ad.jpg"
-    }
-   ],
-   "locText": "32.602216497757716, 130.69853838587946",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,180万円",
-     "to": "2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,180万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-59647",
-   "source": "maemura",
-   "name": "菊池市西寺（ケーズデンキ菊池店さんそば）※600m",
-   "price": "",
-   "address": "菊池市西寺字西寺屋敷2048番3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-59647",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.9706353, 130.7876898",
-   "hpText": "ご成約となりました。数多くのお問合せ、ご来場ありがとうございました。",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-12-13",
-     "from": "2,230万円",
-     "to": "2,480万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,230万円"
-    },
-    {
-     "date": "2026-12-13",
-     "price": "2,480万円"
-    }
-   ],
-   "relistedAt": "2026-12-13",
-   "relistHistory": [
-    {
-     "endedAt": "2026-10-31",
-     "relistedAt": "2026-12-13",
-     "lastSeen": "2026-10-25"
-    }
-   ]
-  },
-  {
-   "id": "maemura-64795",
-   "source": "maemura",
-   "name": "西区平野部でハザードマップ外の立地が魅力。\n制震ダンパーを備えた平屋です。\nダブルWICで収納力が凄い！",
-   "price": "",
-   "address": "熊本市西区中原町955",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-64795",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西熊本駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.77109515593545, 130.63754979670858",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-12-13",
-     "from": "2,180万円",
-     "to": "2,280万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,180万円"
-    },
-    {
-     "date": "2026-12-13",
-     "price": "2,280万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-64800",
-   "source": "maemura",
-   "name": "西区平野部でハザードマップ外の立地が魅力。\n制震ダンパーを備えた平屋です。\n建売じゃ見られない18mm厚の外壁がビシッと決まってます。",
-   "price": "",
-   "address": "熊本市西区中原町955",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-64800",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西熊本駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/c055e57f47573110e9d2186aaa546c9e_a5f05f2a.jpg",
-     "main": true,
-     "local": "data/img/e836a6e0320d0c973d35.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/c055e57f47573110e9d2186aaa546c9e_58047b98.jpg",
-     "main": false,
-     "local": "data/img/e244c0896a7687979f39.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/compose_video_1794116181417.JPG_74e0e68a_9ae5b8a9.jpg",
-     "main": false,
-     "local": "data/img/66bf0a8448593ec68291.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/04/compose_video_1794116191963_ffa6e13f.jpg",
-     "main": false,
-     "local": "data/img/96da83185209a3432503.jpg"
-    }
-   ],
-   "locText": "32.77109515593545, 130.63754979670858",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-19",
-     "from": "2,280万円",
-     "to": "2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,280万円"
-    },
-    {
-     "date": "2026-11-19",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-68788",
-   "source": "maemura",
-   "name": "高台に位置しているので水の心配が不要です。\n近隣に駅や商業施設が揃っているので住み良い環境です。\n5区画の最終1棟となりました。",
-   "price": "",
-   "address": "熊本市西区池田2丁目54-28",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-68788",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "池田駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/650674435_1782526273713008-680x507_c460618f.jpg",
-     "main": true,
-     "local": "data/img/3ea35c0fcd81ec6ef991.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/7cb9f8a482eee4f7a36fb09628f00bd7.jpg",
-     "main": false,
-     "local": "data/img/e32d3b7f9356f765b8bd.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/f1fb52ade467f6840dbce7689e4030cb.jpg",
-     "main": false,
-     "local": "data/img/c28807de919f77544df1.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/12/f1fb52ade467f6840dbce7689e4030cb-1.jpg",
-     "main": false,
-     "local": "data/img/b7c8444622c809522583.jpg"
-    }
-   ],
-   "locText": "32.8296446835851, 130.7027400322985",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-73436",
-   "source": "maemura",
-   "name": "憩いの森公園まで歩いて行ける好立地。\n大型ディスカウントストアも出来る泗水町吉富。\n今アツい町です。この価格はレアでしょう。",
-   "price": "",
-   "address": "菊池市泗水町吉富255番3の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-73436",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/sisui3.jpg",
-     "main": true,
-     "local": "data/img/f1f9b3e35d1a08cea94c.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/503dfcf169dca7cd1e7ca53a778b5beb.jpg",
-     "main": false,
-     "local": "data/img/9c8c0553be005d366d56.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/1eb7e459d9261dc257f4b38316e0080c.jpg",
-     "main": false,
-     "local": "data/img/6077a56cabda8c916c3f.jpg"
-    }
-   ],
-   "locText": "32.93633485629534, 130.7891307963562",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,230万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-73459",
-   "source": "maemura",
-   "name": "憩いの森公園まで歩いて行ける好立地。\n大型ディスカウントストアも出来る泗水町吉富。\n今アツい町です。収納が多い家を是非ご覧ください。",
-   "price": "",
-   "address": "菊池市泗水町吉富255番3の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-73459",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/file_000000004054820b8328a407375b7f6e.jpg",
-     "main": true,
-     "local": "data/img/21049cd3654ac24b5022.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/1000021411.jpg",
-     "main": false,
-     "local": "data/img/58da812bd54ad2ef2c6c.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/juno-202610121424.jpg",
-     "main": false,
-     "local": "data/img/12b2384053c276b7d7d9.jpg"
-    }
-   ],
-   "locText": "32.93633485629534, 130.7891307963562",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-25",
-     "from": "2,230万円",
-     "to": "2,330万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,230万円"
-    },
-    {
-     "date": "2026-11-25",
-     "price": "2,330万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-73466",
-   "source": "maemura",
-   "name": "憩いの森公園まで歩いて行ける好立地。\n大型ディスカウントストアも出来る泗水町吉富。\n今アツい町です。ダブルWIC＆畳コーナー＆駐車6台…凄い家です。",
-   "price": "",
-   "address": "菊池市泗水町吉富255番3の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-73466",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/sisui7.jpg",
-     "main": true,
-     "local": "data/img/9076ad0ab7e6b8f3603e.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/e5c84380eea4a87fb8905acc9f29cab9.jpg",
-     "main": false,
-     "local": "data/img/8732a29300bec2d92646.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/483fd4f0100d001c5fce0bd2c25c048f-680x510.jpeg",
-     "main": false,
-     "local": "data/img/9c92ffb390b9f813720a.jpg"
-    }
-   ],
-   "locText": "32.93633485629534, 130.7891307963562",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-19",
-     "from": "2,280万円",
-     "to": "2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,280万円"
-    },
-    {
-     "date": "2026-11-19",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-75436",
-   "source": "maemura",
-   "name": "憩いの森公園まで歩いて行ける好立地。\n大型ディスカウントストアも出来る泗水町吉富。\n今アツい町です。収納が多い家を是非ご覧ください。",
-   "price": "",
-   "address": "菊池市泗水町吉富255番3の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-75436",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/IMG_5600.jpg",
-     "main": true,
-     "local": "data/img/ffeeac8ddff403cbff00.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/beffb842e2bb20f7a0a47ea52cce961d-1-680x508.jpg",
-     "main": false,
-     "local": "data/img/4fc04ae681ca52c19f9f.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2025/10/d933fac9aca45c8810d479ba9b915b26-680x510_202606301452-680x508.jpg",
-     "main": false,
-     "local": "data/img/d389be7ce014907d302d.jpg"
-    }
-   ],
-   "locText": "32.93633485629534, 130.7891307963562",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-19",
-     "from": "2,230万円",
-     "to": "2,330万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,230万円"
-    },
-    {
-     "date": "2026-11-19",
-     "price": "2,330万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-75438",
-   "source": "maemura",
-   "name": "憩いの森公園まで歩いて行ける好立地。\n大型ディスカウントストアも出来る泗水町吉富。\n今アツい町です。1階に広い収納、便利です。",
-   "price": "",
-   "address": "菊池市泗水町吉富255番3の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-75438",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/IMG_5601.jpg",
-     "main": true,
-     "local": "data/img/7f09fa39b3ec7f94c2d9.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/39b417fc30c3d48248143a87bc812d63-680x508.jpg",
-     "main": false,
-     "local": "data/img/d79b60fc472826c92509.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/01/compose_video_1797650152332.JPG_9793c0f9.jpg",
-     "main": false,
-     "local": "data/img/9257271daca2f29bf00d.jpg"
-    }
-   ],
-   "locText": "32.93633485629534, 130.7891307963562",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-11-19",
-     "from": "2,280万円",
-     "to": "2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,280万円"
-    },
-    {
-     "date": "2026-11-19",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-75712",
-   "source": "maemura",
-   "name": "創業50周年記念モデルが新登場。\nリビング19畳＆ロフト15畳をどう使うかはアナタ次第。\n駐車4台以上可能です。",
-   "price": "",
-   "address": "熊本市北区四方寄町1546-3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-75712",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西里駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.8625465712017, 130.70646281140296",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [
-    {
-     "date": "2026-08-15",
-     "from": "850万円",
-     "to": "1,980万円"
-    },
-    {
-     "date": "2026-09-23",
-     "from": "1,980万円",
-     "to": "2,198万円"
-    },
-    {
-     "date": "2026-11-19",
-     "from": "2,198万円",
-     "to": "2,098万円"
-    },
-    {
-     "date": "2026-12-13",
-     "from": "2,098万円",
-     "to": "2,198万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "850万円"
-    },
-    {
-     "date": "2026-08-15",
-     "price": "1,980万円"
-    },
-    {
-     "date": "2026-09-23",
-     "price": "2,198万円"
-    },
-    {
-     "date": "2026-11-19",
-     "price": "2,098万円"
-    },
-    {
-     "date": "2026-12-13",
-     "price": "2,198万円"
-    }
-   ],
-   "relistedAt": "2026-08-15",
-   "relistHistory": [
-    {
-     "endedAt": "2026-07-27",
-     "relistedAt": "2026-08-15",
-     "lastSeen": "2026-07-26"
-    }
-   ]
-  },
-  {
-   "id": "maemura-79617",
-   "source": "maemura",
-   "name": "創業50周年記念モデルが新登場。\nリビング19畳＆ロフト15畳をどう使うかはアナタ次第。\n駐車4台以上可能です。",
-   "price": "",
-   "address": "熊本市北区四方寄町1546-3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-79617",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西里駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/juno-202612201637.jpg",
-     "main": true,
-     "local": "data/img/7fe76810c60e2970b6ec.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/IMG_4375.jpg",
-     "main": false,
-     "local": "data/img/6e11ef1e5f29f46320f0.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/Gemini_Generated_Image_5078bb135bd5c63b.jpeg",
-     "main": false,
-     "local": "data/img/06d52fb9c654e1f25751.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/juno-202612201640.jpg",
-     "main": false,
-     "local": "data/img/6e9241719aa67842cecd.jpg"
-    }
-   ],
-   "locText": "32.8625392, 130.7064314",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-31",
-     "price": "2,298万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-79619",
-   "source": "maemura",
-   "name": "創業50周年記念モデルが新登場。\nリビング18畳＆ロフト15畳をどう使うかはアナタ次第。\n駐車4台以上可能です。",
-   "price": "",
-   "address": "熊本市北区四方寄町1546-3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-79619",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西里駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/357495909_1797752784878336.jpg",
-     "main": true,
-     "local": "data/img/9af61aa45d8829ea7482.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/456419376_1797752807524940.jpg",
-     "main": false,
-     "local": "data/img/c61322b27bcab41298b1.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/IMG_5599.jpg",
-     "main": false,
-     "local": "data/img/5f2026d896866015b2cd.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2026/08/yomo.jpg",
-     "main": false,
-     "local": "data/img/d790155bef6507120313.jpg"
-    }
-   ],
-   "locText": "32.8625392, 130.7064314",
-   "hpText": "",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-12-24",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-31",
-     "price": "2,198万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-57049",
-   "source": "maemura",
-   "name": "熊本市西区池田（キッチンはなやさんそば）※約350ｍ",
-   "price": "",
-   "address": "熊本市西区池田2丁目54-28",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-57049",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "池田駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.8296446835851, 130.7027400322985",
-   "hpText": "",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-12-24",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-23",
-   "priceChanges": [
-    {
-     "date": "2026-10-31",
-     "from": "2,230万円",
-     "to": "2,330万円"
-    },
-    {
-     "date": "2026-12-13",
-     "from": "2,330万円",
-     "to": "2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,230万円"
-    },
-    {
-     "date": "2026-10-31",
-     "price": "2,330万円"
-    },
-    {
-     "date": "2026-12-13",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-61196",
-   "source": "maemura",
-   "name": "熊本市北区梶尾町（デイリーヤマザキ西合志須屋店さんそば）※約1,2km",
-   "price": "",
-   "address": "熊本市北区梶尾町字出口1418番2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-61196",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "黒石駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.87664392555924, 130.72717317727663",
-   "hpText": "",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-12-24",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-23",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-67856",
-   "source": "maemura",
-   "name": "熊本市北区徳王（コスモス徳王店さんそば）約170ｍ",
-   "price": "",
-   "address": "熊本市北区徳王２丁目520番3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-67856",
-   "layout": "",
-   "stories": "",
-   "builtAt": "",
-   "buildingArea": "",
-   "landArea": "",
-   "parking": "",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "八景水谷駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/miyazaki/wp-content/uploads/sites/2/2024/09/97d139f4fb37d4b7bb8eb24b85a4d68c-680x510.jpg",
-     "main": false,
-     "local": "data/img/28e74f1ea7127118bc46.jpg"
-    }
-   ],
-   "locText": "32.84336145159113, 130.70870402296214",
-   "hpText": "",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-12-24",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-23",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,390万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-63639",
-   "source": "maemura",
-   "name": "熊本市南区城南町（スーパーストアダイノブ城南店さんそば）※1,500ｍ",
-   "price": "2,380万円",
-   "address": "熊本市南区城南町下宮地272-11",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-63639",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2025年8月",
-   "buildingArea": "78.66㎡(23.79坪)",
-   "landArea": "154.90㎡(46.86坪)",
-   "parking": "ご成約となりました。",
-   "elementary": "隈庄小学校",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "富合駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "スーパーストアダイノブ城南店",
-     "min": "",
-     "cat": "super"
-    },
-    {
-     "name": "ご成約となりました。",
-     "min": "",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.70228516122041, 130.7368652421668",
-   "hpText": "",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-12-22",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-12-21",
-   "priceChanges": [
-    {
-     "date": "2026-12-13",
-     "from": "2,298万円",
-     "to": "2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,298万円"
-    },
-    {
-     "date": "2026-12-13",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": "2026-12-13",
-   "relistHistory": [
-    {
-     "endedAt": "2026-11-14",
-     "relistedAt": "2026-12-13",
-     "lastSeen": "2026-11-13"
-    }
-   ]
-  },
-  {
-   "id": "maemura-50282",
-   "source": "maemura",
-   "name": "花園7丁目1号地モデル創業50周年記念価格",
-   "price": "2,280万円",
-   "address": "熊本市西区花園7丁目1421番1",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-50282",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2024年3月",
-   "buildingArea": "84.44㎡(25.54坪)",
-   "landArea": "126.50㎡(38.27坪)",
-   "parking": "3台",
-   "elementary": "花園小学校",
-   "elementaryMin": "",
-   "junior": "井芹中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "崇城大学前駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "イワサキACE上熊本店",
-     "min": "26",
-     "cat": "super"
-    },
-    {
-     "name": "(熊本都市バス)宮尾バス停",
-     "min": "1",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.825171172254095, 130.68998293730772",
-   "hpText": "販売価格　2,280万円 → 2,080万円\n（旧価格公表日：2024年3月31日　値下げ日：2026年11月5日）\n\n【創業50周年記念価格】\n\n熊本市西区花園7丁目で建売住宅をお探しの方へ。 飫肥杉を使用した、木のぬくもりを感じられる土地付き一戸建てです。\n\n土地・建物に加え、照明・網戸までコミコミで2,000万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はイワサキACE上熊本店が利用しやすく、生活利便性の高い住環境。学校区は熊本市立花園小学校・井芹中学校区で、子育て世帯にもおすすめの立地です。\n\n本物件は高台に位置しているため、水害リスクが気になる方にもご検討いただきやすい住環境です。さらに、飫肥杉ならではのやさしい風合いと心地よい住空間も魅力のひとつです。\n\n建売住宅は、実際の間取りや日当たり、広さ、生活動線をその場で確認できるのが大きなメリット。家具の配置や新生活のイメージもしやすく、住んだ後の暮らしを具体的に想像できます。\n\n熊本市西区花園7丁目で建売住宅をお探しなら、ぜひ現地で住み心地をご体感ください。写真では伝わらない魅力を、実際の建物でお確かめいただけます。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-11-14",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-13",
-   "priceChanges": [
-    {
-     "date": "2026-11-06",
-     "from": "2,080万円",
-     "to": "2,280万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,080万円"
-    },
-    {
-     "date": "2026-11-06",
-     "price": "2,280万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-61202",
-   "source": "maemura",
-   "name": "梶尾町1号地モデル",
-   "price": "2,380万円",
-   "address": "熊本市北区梶尾町字出口1418番2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-61202",
-   "layout": "3LDK",
-   "stories": "平屋",
-   "builtAt": "2025年6月",
-   "buildingArea": "78.25㎡(23.67坪)",
-   "landArea": "185.43㎡(56.09坪)",
-   "parking": "3台",
-   "elementary": "北部東小学校",
-   "elementaryMin": "",
-   "junior": "北部中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "黒石駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "スーパーキッド菊南店",
-     "min": "25",
-     "cat": "super"
-    },
-    {
-     "name": "（バス停）梶尾温泉バス停まで",
-     "min": "5",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.87664392555924, 130.72717317727663",
-   "hpText": "【耐震×制震の平屋】熊本市北区梶尾町に誕生した、ZEH水準の高断熱性能と耐震×制震構造を備えた平屋建売住宅です。土地・照明・網戸込みで2,300万円台からご購入いただけます。\n\n平屋ならではのワンフロア設計で、階段のない快適な暮らしを実現。子育て世帯はもちろん、ご夫婦二人暮らしや将来を見据えた住まいとしてもおすすめです。\n\n駐車スペースは並列3台以上確保しており、ご家族で複数台所有の方や来客時にも安心。さらに南側にはゆとりのあるお庭があり、BBQやお子さまのプール遊び、ガーデニングなど、ご家族との大切な時間を楽しめます。\n\n周辺にはスーパー・キッド北部店や鮮ど市場飛田店があり、毎日のお買い物も便利な立地。学校区は北部東小学校・北部中学校区で、お子さまの通学にも安心です。\n\n熊本市北区で新築平屋・建売住宅をお探しの方、ZEH水準住宅や高断熱住宅、耐震住宅をご検討中の方は、ぜひ一度現地をご見学ください。実際の住み心地や間取り、設備をご体感いただけます。お気軽にお問い合わせください。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-11-02",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-11-01",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-79631",
-   "source": "maemura",
-   "name": "菊池市隈府2号地モデル",
-   "price": "2,280万円",
-   "address": "菊池市隈府字堀ノ内724番3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-79631",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2025年9月",
-   "buildingArea": "94.38㎡(28.55坪)",
-   "landArea": "146.34㎡(44.27坪)",
-   "parking": "4台",
-   "elementary": "隈府小学校",
-   "elementaryMin": "",
-   "junior": "菊池南中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "ショッピングプラザ夢空間店",
-     "min": "7",
-     "cat": "super"
-    },
-    {
-     "name": "(熊本電鉄)大琳寺バス停",
-     "min": "3",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.97604737753627, 130.80159683117947",
-   "hpText": "【耐震×制震・ZEH水準】菊池市隈府の新築住宅です！土地、照明、網戸込みで2,200万円台で購入可能♪お買い物はサニー菊池店さん、ホームセンターグッデイ菊池店さん、ロッキースーパーストア菊池店さんがあるので便利です！学校区は菊池市立隈府小学校、菊池南中学校区で、隈府小学校まで1,100ｍ、バス停まで200ｍと通学や通勤に便利な立地です。スーパーまで約500ｍと近いので、お買い物に便利！最終１棟です。今後この価格でこの広さは出るでしょうか。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-11-02",
-   "createdAt": "2026-08-30T23:20:50.591Z",
-   "lastSeen": "2026-11-01",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-31",
-     "price": "2,280万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-68075",
-   "source": "maemura",
-   "name": "小川町川尻1号地モデル",
-   "price": "2,380万円",
-   "address": "宇城市小川町川尻字川添734番1",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-68075",
-   "layout": "3LDK",
-   "stories": "平屋",
-   "builtAt": "2025年9月",
-   "buildingArea": "76.18㎡(23.04坪)",
-   "landArea": "201.79㎡(61.04坪)",
-   "parking": "3台",
-   "elementary": "河江小学校",
-   "elementaryMin": "",
-   "junior": "小川中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "イオンモール宇城店",
-     "min": "23",
-     "cat": "super"
-    },
-    {
-     "name": "（JR鹿児島本線）小川駅",
-     "min": "9",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.60084266409842, 130.69049175883478",
-   "hpText": "【耐震×制震・ZEH水準】宇城市小川町川尻に飫肥杉で造られた平屋の建売住宅です！土地、建物、消費税、照明、網戸込みで2,300万円台で購入可能♪お買い物はイオンモール宇城店さんがあるので便利です！学校区は河江小学校、小川中学校区です。\n車をたくさん停めるもよし、倉庫を置くもよし、ガレージ造ってもよしの自由さが魅力です♪",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-10-31",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-10-25",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-43990",
-   "source": "maemura",
-   "name": "宇土市境目町2号地モデル",
-   "price": "1,780万円",
-   "address": "宇土市境目町字居屋敷902番4",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-43990",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2023年3月",
-   "buildingArea": "85.29㎡(25.8坪)",
-   "landArea": "123.34㎡(37.31坪)",
-   "parking": "3台",
-   "elementary": "花園小学校",
-   "elementaryMin": "",
-   "junior": "鶴城中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "宇土駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "スーパーセンタートライアル宇土店",
-     "min": "9",
-     "cat": "super"
-    },
-    {
-     "name": "（ミニバス）宝林寺前バス停",
-     "min": "9",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/06/8b15688594748a78bc796cb62ce94cbd.jpg",
-     "main": false,
-     "local": "data/img/3bbc823990d48c8716f0.jpg"
-    }
-   ],
-   "locText": "32.67514900505879, 130.6767830195974",
-   "hpText": "（脱家賃応援フェア！限定割引実施中！）\n\n宇土市境目町で建売住宅・一戸建てをお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりを感じられる住まいです。\n\n土地・建物に加え、照明・網戸までコミコミで1,700万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はスーパーセンタートライアル宇土店が近く、食料品や日用品の買い出しにも便利な立地。学校区は宇土市立花園小学校・鶴城中学校区です。\n\n花園小学校まで近く、お子様の通学時間が短く安心。 通学時の負担が少ないため、子育て世帯にも嬉しい住環境です。また、周辺は落ち着いた住宅地で、家族みんなが快適に暮らせます。\n\n宇土市で建売住宅・一戸建てをお探しなら、飫肥杉を使用したあたたかみのある住まいをぜひ現地でご体感ください。創業祭限定の特別価格でご案内中です。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-10-01",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-09-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "1,780万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-43993",
-   "source": "maemura",
-   "name": "宇土市境目町3号地モデル",
-   "price": "1,680万円",
-   "address": "宇土市境目町字居屋敷901番1、902番5",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-43993",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2023年8月",
-   "buildingArea": "84.44㎡(25.54坪)",
-   "landArea": "115.08㎡(34.81坪)",
-   "parking": "3台",
-   "elementary": "花園小学校",
-   "elementaryMin": "",
-   "junior": "鶴城中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "宇土駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "スーパーセンタートライアル宇土店",
-     "min": "9",
-     "cat": "super"
-    },
-    {
-     "name": "（ミニバス）宝林寺前バス停",
-     "min": "9",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.67514900505879, 130.6767830195974",
-   "hpText": "（脱家賃応援フェア！限定割引実施中！）\n\n宇土市境目町で建売住宅・一戸建てをお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりを感じられる住まいです。\n\n土地・建物に加え、照明・網戸までコミコミで1,600万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はスーパーセンタートライアル宇土店が近く、食料品や日用品の買い出しにも便利な立地。学校区は宇土市立花園小学校・鶴城中学校区です。\n\n花園小学校まで近く、お子様の通学時間が短く安心。 通学時の負担が少ないため、子育て世帯にも嬉しい住環境です。また、周辺は落ち着いた住宅地で、家族みんなが快適に暮らせます。\n\n宇土市で建売住宅・一戸建てをお探しなら、飫肥杉を使用したあたたかみのある住まいをぜひ現地でご体感ください。創業祭限定の特別価格でご案内中です。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-10-01",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-09-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "1,680万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-58924",
-   "source": "maemura",
-   "name": "宇土市宮庄町4号地モデル",
-   "price": "2,180万円",
-   "address": "宇土市宮庄町字池田79番1",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-58924",
-   "layout": "3LDK",
-   "stories": "平屋",
-   "builtAt": "2025年12月",
-   "buildingArea": "73.90㎡(22.35坪)",
-   "landArea": "200.77㎡(60.73坪)",
-   "parking": "3台",
-   "elementary": "宇土小学校",
-   "elementaryMin": "",
-   "junior": "鶴城中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "緑川駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "ダイレックス宇土店",
-     "min": "27",
-     "cat": "super"
-    },
-    {
-     "name": "（ミニバス）椿原区公民館前バス停",
-     "min": "6",
-     "cat": "bus"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://maemura-shinchiku.jp/kumamoto/wp-content/uploads/sites/4/2024/03/c4e0e3a2f9911e9e2fedc89aaaa27ead-680x510.jpg",
-     "main": true,
-     "local": "data/img/76ba1dc53c9146706ea3.jpg"
-    }
-   ],
-   "locText": "32.68039018561933, 130.6413644495557",
-   "hpText": "【耐震×制震・ZEH水準】宇土市宮庄町で新築建売住宅をお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりと高い住宅性能を兼ね備えた住まいです。\n\n耐震性能に加え、制震システムを採用。さらにZEH水準の高い断熱性能を備え、地震への備えと省エネ・快適な暮らしを実現します。\n\n土地・建物に加え、照明・網戸までコミコミで2,100万円台から購入可能。 初期費用を抑えながら、高性能な新築住宅をご検討いただけます。\n\n毎日のお買い物はダイレックス宇土店が近く、食料品や日用品のお買い物にも便利な住環境です。学校区は宇土市立宇土小学校・鶴城中学校区。宇土小学校まで近く、お子様の通学時間が短いため、子育て世帯にも安心の立地です。\n\n木のぬくもりを感じられる飫肥杉の住まいと、高性能住宅ならではの快適性をぜひ現地でご体感ください。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-10-01",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-09-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,180万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-64302",
-   "source": "maemura",
-   "name": "八分字町2号地モデル",
-   "price": "2,480万円",
-   "address": "熊本市南区八分字町2549番3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/south/post-64302",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2025年9月",
-   "buildingArea": "90.25㎡(27.3坪)",
-   "landArea": "122.92㎡(37.18坪)",
-   "parking": "4台",
-   "elementary": "飽田東小学校",
-   "elementaryMin": "",
-   "junior": "飽田中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西熊本駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "イオンタウン西熊本店 （徒歩約35分）",
-     "min": "",
-     "cat": "super"
-    },
-    {
-     "name": "(産交バス)八分字バス停 （徒歩約4分）",
-     "min": "",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.76090747595677, 130.6596906880829",
-   "hpText": "【耐震×制震・ZEH水準】熊本市南区八分字町に誕生した、耐震×制震構造とZEH水準の高断熱性能を備えた新築建売住宅です。土地・照明・網戸込みで2,400万円台からご購入いただけます。\n\n高い断熱性能と安心の耐震・制震構造により、一年を通して快適に暮らせる住まい。収納スペースも豊富に確保しており、衣類や日用品、お子さまの荷物などもすっきり整理できる、家事動線にも配慮した間取りです。\n\n周辺にはイオンタウン西熊本をはじめ、コンビニエンスストアや飲食店、ドラッグストアなどの商業施設が充実しており、毎日のお買い物にも便利な住環境です。\n\nまた、飽田東保育園まで約200m、飽田東小学校まで約500mと、お子さまの送り迎えや通学の負担が少ない立地も魅力。学校区は飽田東小学校・飽田中学校区で、子育て世帯にもおすすめです。\n\n熊本市南区で新築住宅・建売住宅をお探しの方、ZEH水準住宅や高断熱住宅、耐震住宅をご検討中の方は、ぜひ一度現地をご見学ください。実際の間取りや収納の多さ、住み心地をご体感いただけます。\n\n残り1棟となっております。人気エリアのため、ご検討中の方はお早めにお問い合わせください。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-09-14",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-09-13",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-57061",
-   "source": "maemura",
-   "name": "池田2丁目4号地モデル",
-   "price": "2,280万円",
-   "address": "熊本市西区池田2丁目54-28",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-57061",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2025年1月",
-   "buildingArea": "89.42㎡(27.05坪)",
-   "landArea": "134.23㎡(40.6坪)",
-   "parking": "2台",
-   "elementary": "池田小学校",
-   "elementaryMin": "",
-   "junior": "井芹中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "池田駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "メガセンタートライアル上熊本店 （徒歩約12分）",
-     "min": "",
-     "cat": "super"
-    },
-    {
-     "name": "(都市バス)富尾団地バス停 （徒歩約5分）",
-     "min": "",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.8296446835851, 130.7027400322985",
-   "hpText": "【ZEH水準】熊本市西区池田2丁目の建売住宅！ ZEH水準の高い断熱性能を備えた、省エネで快適な暮らしを実現する住まいです。\n\n土地・建物に加え、照明・網戸までコミコミで2,200万円台から購入可能。 高性能な住宅をお求めやすい価格でご案内しています。\n\n周辺にはメガセンタートライアル上熊本店やマックスバリュ熊本北店があり、毎日のお買い物も便利。さらに、幹線道路や公共交通機関へのアクセスも良く、通勤・通学にも便利な住環境です。\n\n学校区は熊本市立池田小学校・井芹中学校区。子育て世帯にも人気のエリアで、ご家族が安心して暮らせる環境が整っています。\n\nまた、本物件は高台に位置しており、水害リスクが気になる方にもご検討いただきやすい立地です。性能・立地・暮らしやすさを兼ね備えた住まいを、ぜひ現地でご体感ください。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-31",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-08-30",
-   "priceChanges": [
-    {
-     "date": "2026-07-26",
-     "from": "2,180万円",
-     "to": "2,280万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,180万円"
-    },
-    {
-     "date": "2026-07-26",
-     "price": "2,280万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-64689",
-   "source": "maemura",
-   "name": "菊池市隈府2号地モデル",
-   "price": "2,280万円",
-   "address": "菊池市隈府字堀ノ内724番3",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/yamaga/kikuci/post-64689",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2025年9月",
-   "buildingArea": "94.38㎡(28.55坪)",
-   "landArea": "146.34㎡(44.27坪)",
-   "parking": "4台",
-   "elementary": "隈府小学校",
-   "elementaryMin": "",
-   "junior": "菊池南中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "御代志駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "ショッピングプラザ夢空間店",
-     "min": "7",
-     "cat": "super"
-    },
-    {
-     "name": "(熊本電鉄)大琳寺バス停",
-     "min": "3",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.97604737753627, 130.80159683117947",
-   "hpText": "【耐震×制震・ZEH水準】菊池市隈府の新築住宅です！土地、照明、網戸込みで2,200万円台で購入可能♪お買い物はサニー菊池店さん、ホームセンターグッデイ菊池店さん、ロッキースーパーストア菊池店さんがあるので便利です！学校区は菊池市立隈府小学校、菊池南中学校区で、隈府小学校まで1,100ｍ、バス停まで200ｍと通学や通勤に便利な立地です。スーパーまで約500ｍと近いので、お買い物に便利！最終１棟です。今後この価格でこの広さは出るでしょうか。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-31",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-08-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,280万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-58794",
-   "source": "maemura",
-   "name": "宇土市宮庄町1号地モデル",
-   "price": "2,180万円",
-   "address": "宇土市宮庄町字池田79番7",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uto-uto/post-58794",
-   "layout": "3LDK",
-   "stories": "平屋",
-   "builtAt": "2025年12月",
-   "buildingArea": "75.35㎡(22.79坪)",
-   "landArea": "170.37㎡(51.54坪)",
-   "parking": "3台",
-   "elementary": "宇土小学校",
-   "elementaryMin": "",
-   "junior": "鶴城中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "緑川駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "ダイレックス宇土店",
-     "min": "27",
-     "cat": "super"
-    },
-    {
-     "name": "（ミニバス）椿原区公民館前バス停",
-     "min": "6",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.68039018561933, 130.6413644495557",
-   "hpText": "【耐震×制震・ZEH水準】宇土市宮庄町で新築建売住宅をお探しの方におすすめ！ 飫肥杉を使用した、木のぬくもりと高い住宅性能を兼ね備えた住まいです。\n\n耐震性能に加え、制震システムを採用。さらにZEH水準の高い断熱性能を備え、地震への備えと省エネ・快適な暮らしを実現します。\n\n土地・建物に加え、照明・網戸までコミコミで2,100万円台から購入可能。 初期費用を抑えながら、高性能な新築住宅をご検討いただけます。\n\n毎日のお買い物はダイレックス宇土店が近く、食料品や日用品のお買い物にも便利な住環境です。学校区は宇土市立宇土小学校・鶴城中学校区。宇土小学校まで近く、お子様の通学時間が短いため、子育て世帯にも安心の立地です。\n\n木のぬくもりを感じられる飫肥杉の住まいと、高性能住宅ならではの快適性をぜひ現地でご体感ください。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-23",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-08-22",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,180万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-52062",
-   "source": "maemura",
-   "name": "長嶺東9丁目4号地モデル",
-   "price": "2,480万円",
-   "address": "熊本市東区長嶺東9丁目170番の一部",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/east/post-52062",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2024年9月",
-   "buildingArea": "86.10㎡(26.05坪)",
-   "landArea": "142.49㎡(43.1坪)",
-   "parking": "2台",
-   "elementary": "託麻北小学校",
-   "elementaryMin": "",
-   "junior": "東部中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "武蔵塚駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "ミスターマックス熊本インター店まで",
-     "min": "13",
-     "cat": "super"
-    },
-    {
-     "name": "(産交バス)中山バス停まで",
-     "min": "12",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.83499631033372, 130.7837913017466",
-   "hpText": "熊本市東区長嶺東9丁目の飫肥杉で造られた建売住宅です！土地、照明、網戸込みで2,400万円台で購入可能♪お買い物はミスターマックス熊本インター店さんがあるので便利です！熊本インターに近いのも◎！学校区は熊本市立託麻北小学校、東部中学校区です。南が段下がり（認定擁壁！）で建物がないのでリビングからの眺めの良さは必見です♪日中カーテン全開でもプライバシー保てる家ってなかなか無いと思います。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-05",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-08-04",
-   "priceChanges": [
-    {
-     "date": "2026-07-27",
-     "from": "2,298万円",
-     "to": "2,480万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,298万円"
-    },
-    {
-     "date": "2026-07-27",
-     "price": "2,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-59574",
-   "source": "maemura",
-   "name": "小川町北新田2号地モデル",
-   "price": "2,180万円",
-   "address": "宇城市小川町北新田字松ノ本646番1",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/uto/uki/post-59574",
-   "layout": "3LDK",
-   "stories": "平屋",
-   "builtAt": "2025年6月",
-   "buildingArea": "72.45㎡(21.92坪)",
-   "landArea": "169.47㎡(51.26坪)",
-   "parking": "3台",
-   "elementary": "河江小学校",
-   "elementaryMin": "",
-   "junior": "小川中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "小川駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "イオンモール宇城店",
-     "min": "9",
-     "cat": "super"
-    },
-    {
-     "name": "（産交）小川工業高校前バス停",
-     "min": "6",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.602216497757716, 130.69853838587946",
-   "hpText": "宇城市小川町北新田に飫肥杉使用の平屋建て建売住宅登場です！土地、建物、消費税、照明、網戸込みで2,100万円台で購入可能♪お買い物はイオンモール宇城店さんがあるので便利です！学校区は河江小学校、小川中学校区です。\n気になる方はぜひ一度ご連絡ください♪",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-02",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-08-01",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,180万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-50073",
-   "source": "maemura",
-   "name": "花園7丁目4号地モデル",
-   "price": "2,230万円",
-   "address": "熊本市西区花園7丁目1421番7",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/west/post-50073",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2024年3月",
-   "buildingArea": "85.28㎡(25.8坪)",
-   "landArea": "138.86㎡(42.01坪)",
-   "parking": "3台",
-   "elementary": "花園小学校",
-   "elementaryMin": "",
-   "junior": "井芹中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "崇城大学前駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "イワサキACE上熊本店",
-     "min": "26",
-     "cat": "super"
-    },
-    {
-     "name": "(熊本都市バス)宮尾バス停",
-     "min": "1",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.825171172254095, 130.68998293730772",
-   "hpText": "（期間限定割引実施中！）\n\n熊本市西区花園7丁目で建売住宅をお探しの方へ。 飫肥杉を使用した、木のぬくもりを感じられる土地付き一戸建てです。\n\n土地・建物に加え、照明・網戸までコミコミで2,000万円台から購入可能。 家賃並みの支払いでマイホームをご検討中の方にもおすすめです。\n\n毎日のお買い物はイワサキACE上熊本店が利用しやすく、生活利便性の高い住環境。学校区は熊本市立花園小学校・井芹中学校区で、子育て世帯にもおすすめの立地です。\n\n本物件は高台に位置しているため、水害リスクが気になる方にもご検討いただきやすい住環境です。さらに、飫肥杉ならではのやさしい風合いと心地よい住空間も魅力のひとつです。\n\n建売住宅は、実際の間取りや日当たり、広さ、生活動線をその場で確認できるのが大きなメリット。家具の配置や新生活のイメージもしやすく、住んだ後の暮らしを具体的に想像できます。\n\n熊本市西区花園7丁目で建売住宅をお探しなら、ぜひ現地で住み心地をご体感ください。写真では伝わらない魅力を、実際の建物でお確かめいただけます。創業祭限定の特別価格でご案内中です。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-01",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-07-31",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,230万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-73288",
-   "source": "maemura",
-   "name": "横手3丁目1号地モデル",
-   "price": "2,380万円",
-   "address": "熊本市中央区横手3丁目940番1",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/central/post-73288",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年3月",
-   "buildingArea": "91.90㎡(27.8坪)",
-   "landArea": "118.60㎡(35.88坪)",
-   "parking": "2台",
-   "elementary": "一新小学校",
-   "elementaryMin": "",
-   "junior": "西山中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "呉服町電停",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "ゆめマート新町店",
-     "min": "9",
-     "cat": "super"
-    },
-    {
-     "name": "（都市バス)明神橋バス停 （徒歩約9分）",
-     "min": "",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.79713600059944, 130.6907964399029",
-   "hpText": "熊本市中央区横手3丁目に飫肥杉で出来た新築戸建てが登場！土地、照明、網戸込みで2,300万円台で購入可能♪一新小学校まで約890ｍ、西山中学校まで約850ｍ、ゆめマート熊本新町店まで約670ｍ、明八橋バス停まで約680ｍ、熊本駅まで約1,400ｍと利便性、交通アクセスの良い立地です。横手の中でも、山の上ではなくふもとに位置しています。レアです。いつでも内覧可能ですのでお気軽にお問い合わせください。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-08-01",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-07-31",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-72728",
-   "source": "maemura",
-   "name": "四方寄町売地1号地※表示価格は土地のみの価格です。",
-   "price": "980万円",
-   "address": "熊本市北区四方寄町1549-5",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-72728",
-   "layout": "",
-   "stories": "",
-   "builtAt": "2025年11月",
-   "buildingArea": "㎡(0坪)",
-   "landArea": "194.94㎡(58.97坪)",
-   "parking": "",
-   "elementary": "川上小学校",
-   "elementaryMin": "",
-   "junior": "北部中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西里駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "マルエイ熊本北部店さんまで",
-     "min": "14",
-     "cat": "super"
-    },
-    {
-     "name": "産交バス 四方寄町バス停まで",
-     "min": "8",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.862572480558185, 130.70650270926205",
-   "hpText": "※表示価格は土地のみの価格です。\n熊本市北区四方寄町の建築条件無し売地です。\n\n上下水道引込済み！境界ブロック施工済み！完成宅地です！\n\nお買い物はマルエイ熊本北部店さんがあるので便利です！学校区は熊本市立川上小学校、北部中学校区です。近隣に商業施設がたくさんある閑静な住宅地です。\n\nお好きな住宅会社様でもマエムラでも好きな間取り、配色でマイホームが建てられます。\n参考プランもありますのでお気軽にお問い合わせ下さい。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-07-27",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-07-26",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "980万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-75716",
-   "source": "maemura",
-   "name": "四方寄町売地3号地※表示価格は土地のみの価格です。",
-   "price": "1,040万円",
-   "address": "熊本市北区四方寄町1549-6",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-75716",
-   "layout": "",
-   "stories": "",
-   "builtAt": "2025年11月",
-   "buildingArea": "㎡(0坪)",
-   "landArea": "156.13㎡(47.23坪)",
-   "parking": "",
-   "elementary": "川上小学校",
-   "elementaryMin": "",
-   "junior": "北部中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西里駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "マルエイ熊本北部店さんまで",
-     "min": "14",
-     "cat": "super"
-    },
-    {
-     "name": "産交バス 四方寄町バス停まで",
-     "min": "8",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.862572480558185, 130.70650270926205",
-   "hpText": "※表示価格は土地のみの価格です。\n\n熊本市北区四方寄町の建築条件無し売地です。\n\n上下水道引込済み！境界ブロック施工済み！完成宅地です！\n\nお買い物はマルエイ熊本北部店さんがあるので便利です！学校区は熊本市立川上小学校、北部中学校区です。近隣に商業施設がたくさんある閑静な住宅地です。\n\nお好きな住宅会社様でもマエムラでも好きな間取り、配色でマイホームが建てられます。\n参考プランもありますのでお気軽にお問い合わせ下さい。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-07-27",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-07-26",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "1,040万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "maemura-75719",
-   "source": "maemura",
-   "name": "四方寄町売地4号地※表示価格は土地のみの価格です。",
-   "price": "1,100万円",
-   "address": "熊本市北区四方寄町1549-2",
-   "detailUrl": "https://maemura-shinchiku.jp/kumamoto/kumamoto/north/post-75719",
-   "layout": "",
-   "stories": "",
-   "builtAt": "2025年11月",
-   "buildingArea": "㎡(0坪)",
-   "landArea": "165.63㎡(50.1坪)",
-   "parking": "",
-   "elementary": "川上小学校",
-   "elementaryMin": "",
-   "junior": "北部中学校",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西里駅",
-     "min": "",
-     "cat": "station",
-     "auto": true
-    },
-    {
-     "name": "マルエイ熊本北部店さんまで",
-     "min": "14",
-     "cat": "super"
-    },
-    {
-     "name": "産交バス 四方寄町バス停まで",
-     "min": "8",
-     "cat": "bus"
-    }
-   ],
-   "photos": [],
-   "locText": "32.862572480558185, 130.70650270926205",
-   "hpText": "※表示価格は土地のみの価格です。\n\n熊本市北区四方寄町の建築条件無し売地です。\n\n上下水道引込済み！境界ブロック施工済み！完成宅地です！\n\nお買い物はマルエイ熊本北部店さんがあるので便利です！学校区は熊本市立川上小学校、北部中学校区です。近隣に商業施設がたくさんある閑静な住宅地です。\n\nお好きな住宅会社様でもマエムラでも好きな間取り、配色でマイホームが建てられます。\n参考プランもありますのでお気軽にお問い合わせ下さい。",
-   "tags": [],
-   "status": "ended",
-   "endedAt": "2026-07-27",
-   "createdAt": "2026-07-13T21:47:16.522Z",
-   "lastSeen": "2026-07-26",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "1,100万円"
-    }
-   ],
    "relistedAt": ""
   },
   {

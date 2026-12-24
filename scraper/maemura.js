@@ -3,8 +3,8 @@
    実行: node scraper/maemura.js
 */
 const cheerio = require("cheerio");
-const { fetchHtml, sleep, pickPrice, tablePairs, mergeListings,
-  loadData, saveData, todayStr, WAIT_MS,
+const { fetchHtml, sleep, pickPrice, tablePairs, dlPairs, mergeListings,
+  loadData, saveData, todayStr, WAIT_MS, geocode,
   getFetchStats, getMergeReport, recordScrapeStatus, countBadFields } = require("./common");
 
 const BASE = "https://maemura-shinchiku.jp";
@@ -75,18 +75,50 @@ function collectLinks(html) {
 function parseDetail(html, url, warnings) {
   const $ = cheerio.load(html);
   const warn = (msg) => warnings.push(`${url}\n    → ${msg}`);
-  const kv = tablePairs($);
+  // 2026-12のHP改修で物件概要が表(th/td)から定義リスト(dt/dd)に変わったため両方読む
+  const kv = { ...tablePairs($), ...dlPairs($) };
   const fullText = $("body").text().replace(/\s+/g, " ");
+
+  // 改修後の詳細ページには物件情報のJSONが埋め込まれている
+  // (title/catch/address/price/layout/land/building/nearby/parking)
+  let prop = {};
+  try {
+    const pj = $('script#maemura-property').first().text();
+    if (pj) prop = JSON.parse(pj) || {};
+  } catch (e) { prop = {}; }
+  for (const n of prop.nearby || []) {
+    if (n && n.label && n.value && !kv[n.label]) kv[n.label] = String(n.value).trim();
+  }
+  if (!kv["所在地"] && prop.address) kv["所在地"] = String(prop.address).trim();
+  if (!kv["価格"] && prop.price) kv["価格"] = String(prop.price).trim();
+  if (!kv["間取り"] && prop.layout) kv["間取り"] = String(prop.layout).trim();
+  if (!kv["土地面積"] && prop.land) kv["土地面積"] = String(prop.land).trim();
+  if (!kv["建物施工面積"] && prop.building) kv["建物施工面積"] = String(prop.building).trim();
+  if (!kv["駐車場"] && prop.parking) kv["駐車場"] = String(prop.parking).trim();
+  // 成約済み物件は概要の各欄が「ご成約となりました。」に置き換わるため空にする
+  for (const k of Object.keys(kv)) {
+    if (/ご成約となりました/.test(kv[k])) kv[k] = "";
+  }
 
   // 物件名:タイトルの「｜」区切りの末尾側から、価格部分を取り除いて残った文字を名前にする
   //   例1「…｜花園7丁目1号地モデル・2,080万円(税込)」→「花園7丁目1号地モデル」
   //   例2「…｜中原町2号地／2,180万円（税込）」      →「中原町2号地」
   //   例3「…｜中原町3号地｜2,280万円（税込）」      → 末尾は価格だけ→空になるので一つ前の「中原町3号地」
+  // 改修後はh1がキャッチコピーになったため、物件名はタイトル(JSON/og:title)の
+  // 「｜」より前から取る。例「【…】白藤1丁目モデル2号地｜熊本市南区白藤…」→「白藤1丁目モデル2号地」
+  let name = "";
+  const titleText = String($('meta[property="og:title"]').attr("content") || prop.title || "")
+    .replace(/\s*-\s*熊本の.*$/, "").trim();
+  if (titleText) {
+    name = titleText.split(/[|｜]/)[0]
+      .replace(/【[^】]*】/g, "")
+      .replace(/[・･/／]?\s*[\d,，]+(?:\.\d+)?万円.*$/, "")
+      .trim();
+  }
   let rawTitle = ($("h1").first().text() || $('meta[property="og:title"]').attr("content") || "").trim();
   rawTitle = rawTitle.replace(/\s*\|\s*熊本の.*$/, "");
-  let name = "";
   const segs = rawTitle.split(/[|｜【】]/).map((s) => s.trim()).filter(Boolean);
-  for (let i = segs.length - 1; i >= 0; i--) {
+  for (let i = segs.length - 1; !name && i >= 0; i--) {
     const cand = segs[i]
       .replace(/[・･/／]?\s*[\d,，]+(?:\.\d+)?万円.*$/, "")  // 価格とそれ以降を除去
       .replace(/[【】]/g, "")
@@ -104,9 +136,10 @@ function parseDetail(html, url, warnings) {
   const bm = (kv["築年数"] || kv["築年月"] || "").match(/(\d{4})年\s*(\d{1,2})月/);
   if (bm) builtAt = `${bm[1]}年${bm[2]}月`;
 
-  // 建て方:構造「木造2階建」→「2階建て」
+  // 建て方:構造「木造2階建」→「2階建て」。改修後は構造が「木造」だけのことがあるため、
+  // 平屋はタイトル・キャッチコピーからも拾う(取れない分は前回値を引き継ぐ)
   const kozo = kv["構造"] || "";
-  const stories = /平屋|平家/.test(kozo) ? "平屋"
+  const stories = /平屋|平家/.test(kozo + titleText + String(prop.catch || "")) ? "平屋"
     : /3階/.test(kozo) ? "3階建て" : /2階/.test(kozo) ? "2階建て" : "";
 
   // 間取り(形式チェック:3LDKなど以外は捨てる)
@@ -187,7 +220,7 @@ function parseDetail(html, url, warnings) {
     const h = $(a).attr("href"); if (looksImg(h)) setubiRoots.add(rootKey(abs(h)));
   });
 
-  const BAN_IMG = /(logo|bnr|banner|label|maina|selfevaluation|maemura-bath|transparent|spotlight)/i;
+  const BAN_IMG = /(logo|bnr|banner|label|maina|selfevaluation|maemura-bath|transparent|spotlight|mu-plugins)/i;
   const postIdForPhoto = (url.match(/post-(\d+)/) || [])[1] || "";
   const groups = new Map(); // rootKey → {url, stamp, order}
   let order = 0;
@@ -288,7 +321,9 @@ function parseDetail(html, url, warnings) {
     parking: (kv["駐車場"] || "").trim(),
     elementary, elementaryMin: "", junior, juniorMin: "",
     facilities, photos, locText,
-    hpText: ($('meta[name="description"]').attr("content") || "").trim(),
+    // 改修後はmeta descriptionが空のため、紹介文はキャッチコピーを使う
+    hpText: (($('meta[name="description"]').attr("content") || "").trim()
+      || String(prop.catch || "").replace(/\s+/g, " ").trim()),
     tags: [],
   };
 }
@@ -381,8 +416,23 @@ async function main() {
       if (p.locPrec) s.locPrec = p.locPrec;
       frozenCount++;
     }
+    // 改修後のページに無い項目(建て方・中学校区など)は前回値を引き継ぐ
+    if (p) {
+      if (!s.stories && p.stories) s.stories = p.stories;
+      if (!s.elementary && p.elementary) s.elementary = p.elementary;
+      if (!s.junior && p.junior) s.junior = p.junior;
+      if (!s.locText && p.locText) { s.locText = p.locText; if (p.locPrec) s.locPrec = p.locPrec; }
+    }
   }
   if (frozenCount) console.log(`[住所固定] ${frozenCount}件は前回の住所・位置を引き継ぎました`);
+
+  // 位置が取れていない物件(主に新規)は住所から座標を推定する
+  for (const s of scraped) {
+    if (!s.locText && s.address) {
+      const g = await geocode(s.address);
+      if (g.loc) { s.locText = g.loc; s.locPrec = g.prec; }
+    }
+  }
 
   const merged = mergeListings(prev.listings || [], { [SOURCE]: scraped }, [SOURCE], todayStr());
   saveData(DATA_FILE, merged);
