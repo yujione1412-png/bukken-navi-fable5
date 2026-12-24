@@ -3,13 +3,13 @@
   "maemura": {
    "label": "マエムラ",
    "level": "warn",
-   "ranAt": "2026-12-23T06:54:02.185Z",
-   "date": "2026-12-23",
-   "count": 25,
+   "ranAt": "2026-12-24T07:02:28.572Z",
+   "date": "2026-12-24",
+   "count": 22,
    "prevCount": 25,
    "notFound": 0,
    "reasons": [
-    "価格または所在地が取れていない物件が 25件/25件 あります(HPの作りが変わった可能性があります)"
+    "価格または所在地が取れていない物件が 22件/22件 あります(HPの作りが変わった可能性があります)"
    ],
    "lastOkDate": "2026-12-22",
    "lastOkCount": 25
@@ -29,26 +29,26 @@
   "yokatown": {
    "label": "よかタウン",
    "level": "ok",
-   "ranAt": "2026-12-23T07:00:10.628Z",
-   "date": "2026-12-23",
+   "ranAt": "2026-12-24T07:08:16.707Z",
+   "date": "2026-12-24",
    "count": 199,
    "prevCount": 199,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-23",
+   "lastOkDate": "2026-12-24",
    "lastOkCount": 199
   },
   "daiei": {
    "label": "大英産業",
    "level": "ok",
-   "ranAt": "2026-12-23T07:01:21.288Z",
-   "date": "2026-12-23",
-   "count": 22,
+   "ranAt": "2026-12-24T07:09:23.275Z",
+   "date": "2026-12-24",
+   "count": 23,
    "prevCount": 22,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-23",
-   "lastOkCount": 22
+   "lastOkDate": "2026-12-24",
+   "lastOkCount": 23
   },
   "nakajitsu": {
    "label": "ナカジツ",
@@ -65,51 +65,51 @@
   "kokubu": {
    "label": "国分ハウジング",
    "level": "ok",
-   "ranAt": "2026-12-23T07:02:20.203Z",
-   "date": "2026-12-23",
+   "ranAt": "2026-12-24T07:10:27.563Z",
+   "date": "2026-12-24",
    "count": 22,
    "prevCount": 22,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-23",
+   "lastOkDate": "2026-12-24",
    "lastOkCount": 22
   },
   "takasugi": {
    "label": "タカスギ",
    "level": "ok",
-   "ranAt": "2026-12-23T07:03:42.581Z",
-   "date": "2026-12-23",
-   "count": 55,
+   "ranAt": "2026-12-24T07:11:53.223Z",
+   "date": "2026-12-24",
+   "count": 59,
    "prevCount": 55,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-23",
-   "lastOkCount": 55
+   "lastOkDate": "2026-12-24",
+   "lastOkCount": 59
   },
   "kyuken": {
    "label": "九建ホーム",
    "level": "ok",
-   "ranAt": "2026-12-23T07:05:18.455Z",
-   "date": "2026-12-23",
+   "ranAt": "2026-12-24T07:13:23.548Z",
+   "date": "2026-12-24",
    "count": 23,
    "prevCount": 23,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-23",
+   "lastOkDate": "2026-12-24",
    "lastOkCount": 23
   },
   "santa": {
    "label": "サンタ不動産",
    "level": "ok",
-   "ranAt": "2026-12-23T07:06:39.949Z",
-   "date": "2026-12-23",
+   "ranAt": "2026-12-24T07:14:51.755Z",
+   "date": "2026-12-24",
    "count": 32,
    "prevCount": 32,
    "notFound": 0,
    "reasons": [],
-   "lastOkDate": "2026-12-23",
+   "lastOkDate": "2026-12-24",
    "lastOkCount": 32
   }
  },
- "updatedAt": "2026-12-24T01:57:59.730Z"
+ "updatedAt": "2026-12-24T07:14:51.755Z"
 }
