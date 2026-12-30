@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:15:04.396Z",
+ "updatedAt": "2026-12-30T01:10:51.715Z",
  "count": 748,
  "listings": [
   {
@@ -544,6 +544,79 @@
    "relistedAt": ""
   },
   {
+   "id": "sumaiida-8012701004700250340-2",
+   "source": "sumaiida",
+   "name": "リナージュネクスジー熊本東区戸島６丁目 第１期",
+   "price": "2,990万円～3,590万円",
+   "address": "熊本県熊本市 東区戸島６丁目4227番1の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/8012701004700250340-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "105.57m²～111.37m²",
+   "landArea": "150.91m²～187.92m²",
+   "parking": "",
+   "units": "6棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「水前寺」駅までバス38分「戸島神社前」停徒歩5分",
+     "min": "5",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130068067_3.jpg",
+     "main": true,
+     "local": "data/img/adcf3ba149de69432ca4.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130068067_4.jpg",
+     "main": false,
+     "local": "data/img/1784ebc210eb987ebd1d.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130068067_5.jpg",
+     "main": false,
+     "local": "data/img/c3d00647cf0b281d4cc4.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130068067_6.jpg",
+     "main": false,
+     "local": "data/img/814fcb1af5e40fc5160b.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130068067_10.jpg",
+     "main": false,
+     "local": "data/img/59ad5b2dead4bbec7c58.jpg"
+    }
+   ],
+   "locText": "32.818942617706526, 130.80528323371155",
+   "hpText": "アイディホーム株式会社のリナージュネクスジー熊本東区戸島６丁目　第１期の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-09-04T22:59:58.846Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-09-05",
+     "price": "2,990万円～3,590万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
    "id": "sumaiida-1012401010815PJ-058045-2",
    "source": "sumaiida",
    "name": "ハートフルタウン東区新生1丁目139番",
@@ -776,74 +849,74 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-8012701004700250340-2",
+   "id": "sumaiida-1012401010815PJ-058686-2",
    "source": "sumaiida",
-   "name": "リナージュネクスジー熊本東区戸島６丁目 第１期",
-   "price": "2,990万円～3,590万円",
-   "address": "熊本県熊本市 東区戸島６丁目4227番1の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/8012701004700250340-2/",
+   "name": "ハートフルタウン東区東野3丁目14番",
+   "price": "3,690万円～4,190万円",
+   "address": "熊本県熊本市 東区東野３丁目14番1の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-058686-2/",
    "layout": "4LDK",
    "stories": "2階建て",
-   "builtAt": "2026年12月",
-   "buildingArea": "105.57m²～111.37m²",
-   "landArea": "150.91m²～187.92m²",
+   "builtAt": "2027年3月",
+   "buildingArea": "93.15m²～99.77m²",
+   "landArea": "138.85m²～158.24m²",
    "parking": "",
-   "units": "6棟",
+   "units": "3棟",
    "elementary": "",
    "elementaryMin": "",
    "junior": "",
    "juniorMin": "",
    "facilities": [
     {
-     "name": "豊肥本線「水前寺」駅までバス38分「戸島神社前」停徒歩5分",
-     "min": "5",
+     "name": "熊本市健軍線「健軍町」駅まで徒歩14分",
+     "min": "14",
      "cat": "station"
     }
    ],
    "photos": [
     {
      "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130068067_3.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130071470_3.jpg",
      "main": true,
-     "local": "data/img/adcf3ba149de69432ca4.jpg"
+     "local": "data/img/8bfdaaf10364f7fb1f77.jpg"
     },
     {
      "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130068067_4.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130071470_19.jpg",
      "main": false,
-     "local": "data/img/1784ebc210eb987ebd1d.jpg"
+     "local": "data/img/82009879133915054358.jpg"
     },
     {
      "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130068067_5.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130071470_20.jpg",
      "main": false,
-     "local": "data/img/c3d00647cf0b281d4cc4.jpg"
+     "local": "data/img/0830477a828cfbac1e7c.jpg"
     },
     {
      "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130068067_6.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130071470_21.jpg",
      "main": false,
-     "local": "data/img/814fcb1af5e40fc5160b.jpg"
+     "local": "data/img/712c115b3dcacf6b978f.jpg"
     },
     {
      "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130068067_10.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130071470_22.jpg",
      "main": false,
-     "local": "data/img/59ad5b2dead4bbec7c58.jpg"
+     "local": "data/img/cf58b80e7ee9606e4468.jpg"
     }
    ],
-   "locText": "32.818942617706526, 130.80528323371155",
-   "hpText": "アイディホーム株式会社のリナージュネクスジー熊本東区戸島６丁目　第１期の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "locText": "32.773404, 130.767118",
+   "hpText": "株式会社飯田産業のハートフルタウン東区東野3丁目14番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
    "status": "active",
    "endedAt": "",
-   "createdAt": "2026-09-04T22:59:58.846Z",
+   "createdAt": "2026-11-07T07:25:24.808Z",
    "lastSeen": "2026-12-30",
    "priceChanges": [],
    "priceSnapshots": [
     {
-     "date": "2026-09-05",
-     "price": "2,990万円～3,590万円"
+     "date": "2026-11-07",
+     "price": "3,690万円～4,190万円"
     }
    ],
    "relistedAt": ""
@@ -1124,74 +1197,102 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-1012401010815PJ-058686-2",
+   "id": "sumaiida-801270100266284576003-2",
    "source": "sumaiida",
-   "name": "ハートフルタウン東区東野3丁目14番",
-   "price": "3,690万円～4,190万円",
-   "address": "熊本県熊本市 東区東野３丁目14番1の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-058686-2/",
+   "name": "ブルーミングガーデン熊本市東区下江津２丁目２棟",
+   "price": "3,480万円",
+   "address": "熊本県熊本市 東区下江津２丁目401番13(地番)",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284576003-2/",
    "layout": "4LDK",
    "stories": "2階建て",
-   "builtAt": "2027年3月",
-   "buildingArea": "93.15m²～99.77m²",
-   "landArea": "138.85m²～158.24m²",
+   "builtAt": "2026年10月",
+   "buildingArea": "102.68m²",
+   "landArea": "134.12m²",
    "parking": "",
-   "units": "3棟",
+   "units": "1棟",
    "elementary": "",
    "elementaryMin": "",
    "junior": "",
    "juniorMin": "",
    "facilities": [
     {
-     "name": "熊本市健軍線「健軍町」駅まで徒歩14分",
-     "min": "14",
+     "name": "熊本市健軍線「神水交差点」駅まで徒歩29分",
+     "min": "29",
      "cat": "station"
     }
    ],
    "photos": [
     {
      "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130071470_3.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130066599_3.jpg",
      "main": true,
-     "local": "data/img/8bfdaaf10364f7fb1f77.jpg"
+     "local": "data/img/23e7a45c5a9c51d4ebec.jpg"
     },
     {
      "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130071470_19.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130066599_4.jpg",
      "main": false,
-     "local": "data/img/82009879133915054358.jpg"
+     "local": "data/img/ce56d666855d90c546ec.jpg"
     },
     {
      "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130071470_20.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130066599_5.jpg",
      "main": false,
-     "local": "data/img/0830477a828cfbac1e7c.jpg"
+     "local": "data/img/e786fb7393150dd84dd8.jpg"
     },
     {
      "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130071470_21.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130066599_6.jpg",
      "main": false,
-     "local": "data/img/712c115b3dcacf6b978f.jpg"
+     "local": "data/img/3e10f872d0a9948aff72.jpg"
     },
     {
      "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130071470_22.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130066599_10.jpg",
      "main": false,
-     "local": "data/img/cf58b80e7ee9606e4468.jpg"
+     "local": "data/img/aec53ca784bf5a2be44c.jpg"
     }
    ],
-   "locText": "32.773404, 130.767118",
-   "hpText": "株式会社飯田産業のハートフルタウン東区東野3丁目14番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "locText": "32.76998104, 130.7388775",
+   "hpText": "株式会社東栄住宅のブルーミングガーデン熊本市東区下江津２丁目２棟の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
    "status": "active",
    "endedAt": "",
-   "createdAt": "2026-11-07T07:25:24.808Z",
+   "createdAt": "2026-08-03T22:16:56.637Z",
    "lastSeen": "2026-12-30",
-   "priceChanges": [],
+   "priceChanges": [
+    {
+     "date": "2026-11-10",
+     "from": "3,690万円",
+     "to": "3,680万円"
+    },
+    {
+     "date": "2026-12-10",
+     "from": "3,680万円",
+     "to": "3,580万円"
+    },
+    {
+     "date": "2026-12-27",
+     "from": "3,580万円",
+     "to": "3,480万円"
+    }
+   ],
    "priceSnapshots": [
     {
-     "date": "2026-11-07",
-     "price": "3,690万円～4,190万円"
+     "date": "2026-08-04",
+     "price": "3,690万円"
+    },
+    {
+     "date": "2026-11-10",
+     "price": "3,680万円"
+    },
+    {
+     "date": "2026-12-10",
+     "price": "3,580万円"
+    },
+    {
+     "date": "2026-12-27",
+     "price": "3,480万円"
     }
    ],
    "relistedAt": ""
@@ -1314,107 +1415,6 @@
    ]
   },
   {
-   "id": "sumaiida-801270100266284576003-2",
-   "source": "sumaiida",
-   "name": "ブルーミングガーデン熊本市東区下江津２丁目２棟",
-   "price": "3,480万円",
-   "address": "熊本県熊本市 東区下江津２丁目401番13(地番)",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284576003-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年10月",
-   "buildingArea": "102.68m²",
-   "landArea": "134.12m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市健軍線「神水交差点」駅まで徒歩29分",
-     "min": "29",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130066599_3.jpg",
-     "main": true,
-     "local": "data/img/23e7a45c5a9c51d4ebec.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130066599_4.jpg",
-     "main": false,
-     "local": "data/img/ce56d666855d90c546ec.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130066599_5.jpg",
-     "main": false,
-     "local": "data/img/e786fb7393150dd84dd8.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130066599_6.jpg",
-     "main": false,
-     "local": "data/img/3e10f872d0a9948aff72.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130066599_10.jpg",
-     "main": false,
-     "local": "data/img/aec53ca784bf5a2be44c.jpg"
-    }
-   ],
-   "locText": "32.76998104, 130.7388775",
-   "hpText": "株式会社東栄住宅のブルーミングガーデン熊本市東区下江津２丁目２棟の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-08-03T22:16:56.637Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-11-10",
-     "from": "3,690万円",
-     "to": "3,680万円"
-    },
-    {
-     "date": "2026-12-10",
-     "from": "3,680万円",
-     "to": "3,580万円"
-    },
-    {
-     "date": "2026-12-27",
-     "from": "3,580万円",
-     "to": "3,480万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-04",
-     "price": "3,690万円"
-    },
-    {
-     "date": "2026-11-10",
-     "price": "3,680万円"
-    },
-    {
-     "date": "2026-12-10",
-     "price": "3,580万円"
-    },
-    {
-     "date": "2026-12-27",
-     "price": "3,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
    "id": "sumaiida-2012701004557269261-2",
    "source": "sumaiida",
    "name": "クレイドルガーデン熊本市東区沼山津 第3",
@@ -1511,122 +1511,6 @@
     {
      "date": "2026-11-17",
      "price": "2,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557268019-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市東区花立 第11",
-   "price": "3,080万円",
-   "address": "熊本県熊本市 東区花立３丁目156番の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557268019-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年4月",
-   "buildingArea": "98.81m²",
-   "landArea": "110.28m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市健軍線「健軍町」駅まで徒歩22分",
-     "min": "22",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130060155_4.jpg",
-     "main": true,
-     "local": "data/img/ad215b813e82bf24e73a.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130060155_21.jpg",
-     "main": false,
-     "local": "data/img/40564ccfb24fc9216d2a.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130060155_22.jpg",
-     "main": false,
-     "local": "data/img/3125d3f8a682029e065c.jpg"
-    }
-   ],
-   "locText": "32.7834031, 130.7735681",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市東区花立 第11の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-07-28",
-     "from": "3,280万円～3,580万円",
-     "to": "3,180万円～3,480万円"
-    },
-    {
-     "date": "2026-08-19",
-     "from": "3,180万円～3,480万円",
-     "to": "3,180万円～3,380万円"
-    },
-    {
-     "date": "2026-08-28",
-     "from": "3,180万円～3,380万円",
-     "to": "3,080万円～3,380万円"
-    },
-    {
-     "date": "2026-09-14",
-     "from": "3,080万円～3,380万円",
-     "to": "3,280万円"
-    },
-    {
-     "date": "2026-09-27",
-     "from": "3,280万円",
-     "to": "3,180万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "3,180万円",
-     "to": "3,080万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,280万円～3,580万円"
-    },
-    {
-     "date": "2026-07-28",
-     "price": "3,180万円～3,480万円"
-    },
-    {
-     "date": "2026-08-19",
-     "price": "3,180万円～3,380万円"
-    },
-    {
-     "date": "2026-08-28",
-     "price": "3,080万円～3,380万円"
-    },
-    {
-     "date": "2026-09-14",
-     "price": "3,280万円"
-    },
-    {
-     "date": "2026-09-27",
-     "price": "3,180万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "3,080万円"
     }
    ],
    "relistedAt": ""
@@ -1816,74 +1700,117 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-2012701004557314136-2",
+   "id": "sumaiida-2012701004557268019-2",
    "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市東区東野 第4",
-   "price": "3,480万円～3,680万円",
-   "address": "熊本県熊本市 東区東野２丁目18番4の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557314136-2/",
-   "layout": "4LDK+S",
+   "name": "クレイドルガーデン熊本市東区花立 第11",
+   "price": "3,080万円",
+   "address": "熊本県熊本市 東区花立３丁目156番の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557268019-2/",
+   "layout": "4LDK",
    "stories": "2階建て",
-   "builtAt": "2027年2月",
-   "buildingArea": "96.79m²～98.82m²",
-   "landArea": "115.41m²～124.85m²",
+   "builtAt": "2026年4月",
+   "buildingArea": "98.81m²",
+   "landArea": "110.28m²",
    "parking": "",
-   "units": "3棟",
+   "units": "1棟",
    "elementary": "",
    "elementaryMin": "",
    "junior": "",
    "juniorMin": "",
    "facilities": [
     {
-     "name": "熊本市健軍線「健軍町」駅まで徒歩14分",
-     "min": "14",
+     "name": "熊本市健軍線「健軍町」駅まで徒歩22分",
+     "min": "22",
      "cat": "station"
     }
    ],
    "photos": [
     {
      "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130072407_3.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130060155_4.jpg",
      "main": true,
-     "local": "data/img/0efd9f0dd522fde020b8.jpg"
+     "local": "data/img/ad215b813e82bf24e73a.jpg"
     },
     {
      "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130072407_4.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130060155_21.jpg",
      "main": false,
-     "local": "data/img/4035600d0a6ab00f0ee9.jpg"
+     "local": "data/img/40564ccfb24fc9216d2a.jpg"
     },
     {
      "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130072407_5.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130060155_22.jpg",
      "main": false,
-     "local": "data/img/bc084766db3afc087750.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130072407_6.jpg",
-     "main": false,
-     "local": "data/img/65224f886a83eeb70fa8.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130072407_10.jpg",
-     "main": false,
-     "local": "data/img/862e820809728349c6d5.jpg"
+     "local": "data/img/3125d3f8a682029e065c.jpg"
     }
    ],
-   "locText": "32.7759864, 130.7703757",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市東区東野 第4の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "locText": "32.7834031, 130.7735681",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市東区花立 第11の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
    "status": "active",
    "endedAt": "",
-   "createdAt": "2026-11-29T01:02:07.982Z",
+   "createdAt": "2026-07-14T07:47:07.614Z",
    "lastSeen": "2026-12-30",
-   "priceChanges": [],
+   "priceChanges": [
+    {
+     "date": "2026-07-28",
+     "from": "3,280万円～3,580万円",
+     "to": "3,180万円～3,480万円"
+    },
+    {
+     "date": "2026-08-19",
+     "from": "3,180万円～3,480万円",
+     "to": "3,180万円～3,380万円"
+    },
+    {
+     "date": "2026-08-28",
+     "from": "3,180万円～3,380万円",
+     "to": "3,080万円～3,380万円"
+    },
+    {
+     "date": "2026-09-14",
+     "from": "3,080万円～3,380万円",
+     "to": "3,280万円"
+    },
+    {
+     "date": "2026-09-27",
+     "from": "3,280万円",
+     "to": "3,180万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "3,180万円",
+     "to": "3,080万円"
+    }
+   ],
    "priceSnapshots": [
     {
-     "date": "2026-11-29",
-     "price": "3,480万円～3,680万円"
+     "date": "2026-07-14",
+     "price": "3,280万円～3,580万円"
+    },
+    {
+     "date": "2026-07-28",
+     "price": "3,180万円～3,480万円"
+    },
+    {
+     "date": "2026-08-19",
+     "price": "3,180万円～3,380万円"
+    },
+    {
+     "date": "2026-08-28",
+     "price": "3,080万円～3,380万円"
+    },
+    {
+     "date": "2026-09-14",
+     "price": "3,280万円"
+    },
+    {
+     "date": "2026-09-27",
+     "price": "3,180万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "3,080万円"
     }
    ],
    "relistedAt": ""
@@ -1962,70 +1889,74 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-801270100266284576014-2",
+   "id": "sumaiida-2012701004557314136-2",
    "source": "sumaiida",
-   "name": "ブルーミングガーデン熊本市東区戸島３丁目２期１棟",
-   "price": "3,780万円",
-   "address": "熊本県熊本市 東区戸島３丁目3898番1(地番)",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284576014-2/",
-   "layout": "4LDK",
+   "name": "クレイドルガーデン熊本市東区東野 第4",
+   "price": "3,480万円～3,680万円",
+   "address": "熊本県熊本市 東区東野２丁目18番4の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557314136-2/",
+   "layout": "4LDK+S",
    "stories": "2階建て",
-   "builtAt": "2027年3月",
-   "buildingArea": "115.09m²",
-   "landArea": "191.39m²",
+   "builtAt": "2027年2月",
+   "buildingArea": "96.79m²～98.82m²",
+   "landArea": "115.41m²～124.85m²",
    "parking": "",
-   "units": "1棟",
+   "units": "3棟",
    "elementary": "",
    "elementaryMin": "",
    "junior": "",
    "juniorMin": "",
    "facilities": [
     {
-     "name": "豊肥本線「武蔵塚」駅までバス73分「北向」停徒歩2分",
-     "min": "2",
+     "name": "熊本市健軍線「健軍町」駅まで徒歩14分",
+     "min": "14",
      "cat": "station"
     }
    ],
    "photos": [
     {
      "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130073512_3.jpg",
-     "main": true
+     "url": "https://sumaiida.com/bukken/image/H00130072407_3.jpg",
+     "main": true,
+     "local": "data/img/0efd9f0dd522fde020b8.jpg"
     },
     {
      "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130073512_4.jpg",
-     "main": false
+     "url": "https://sumaiida.com/bukken/image/H00130072407_4.jpg",
+     "main": false,
+     "local": "data/img/4035600d0a6ab00f0ee9.jpg"
     },
     {
      "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130073512_5.jpg",
-     "main": false
+     "url": "https://sumaiida.com/bukken/image/H00130072407_5.jpg",
+     "main": false,
+     "local": "data/img/bc084766db3afc087750.jpg"
     },
     {
      "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130073512_6.jpg",
-     "main": false
+     "url": "https://sumaiida.com/bukken/image/H00130072407_6.jpg",
+     "main": false,
+     "local": "data/img/65224f886a83eeb70fa8.jpg"
     },
     {
      "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130073512_10.jpg",
-     "main": false
+     "url": "https://sumaiida.com/bukken/image/H00130072407_10.jpg",
+     "main": false,
+     "local": "data/img/862e820809728349c6d5.jpg"
     }
    ],
-   "locText": "32.842994, 130.808617",
-   "hpText": "",
+   "locText": "32.7759864, 130.7703757",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市東区東野 第4の物件詳細ページです。飯田グループホールディングスが熊本県熊本市東区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
-   "locPrec": "town",
    "status": "active",
    "endedAt": "",
-   "createdAt": "2026-12-22T02:00:13.338Z",
+   "createdAt": "2026-11-29T01:02:07.982Z",
    "lastSeen": "2026-12-30",
    "priceChanges": [],
    "priceSnapshots": [
     {
-     "date": "2026-12-22",
-     "price": "3,780万円"
+     "date": "2026-11-29",
+     "price": "3,480万円～3,680万円"
     }
    ],
    "relistedAt": ""
@@ -2114,643 +2045,17 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-1012401010815PJ-057162-2",
+   "id": "sumaiida-801270100266284576014-2",
    "source": "sumaiida",
-   "name": "ハートフルタウン西区島崎2丁目614番",
-   "price": "3,790万円～4,190万円",
-   "address": "熊本県熊本市 西区島崎２丁目614番2の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-057162-2/",
+   "name": "ブルーミングガーデン熊本市東区戸島３丁目２期１棟",
+   "price": "3,780万円",
+   "address": "熊本県熊本市 東区戸島３丁目3898番1(地番)",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284576014-2/",
    "layout": "4LDK",
    "stories": "2階建て",
-   "builtAt": "2027年2月",
-   "buildingArea": "96.47m²～104.53m²",
-   "landArea": "180.76m²～240.12m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市上熊本線「段山町」駅まで徒歩12分",
-     "min": "12",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130071402_3.jpg",
-     "main": true,
-     "local": "data/img/f58421053b40bae6e2e7.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130071402_4.jpg",
-     "main": false,
-     "local": "data/img/67d664de23d2725a8093.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130071402_5.jpg",
-     "main": false,
-     "local": "data/img/b918bfbb1a536221bc2a.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130071402_19.jpg",
-     "main": false,
-     "local": "data/img/5797a41b1cf98455277e.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130071402_20.jpg",
-     "main": false,
-     "local": "data/img/ab98e73dd8db9cf397de.jpg"
-    }
-   ],
-   "locText": "32.805685934694495, 130.68794980670765",
-   "hpText": "株式会社飯田産業のハートフルタウン西区島崎2丁目614番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-11-06T01:06:00.151Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-11-06",
-     "price": "3,790万円～4,190万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-1012401010815PJ-056675-2",
-   "source": "sumaiida",
-   "name": "ハートフルタウン西区戸坂町327番",
-   "price": "3,190万円",
-   "address": "熊本県熊本市 西区戸坂町327番の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-056675-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年10月",
-   "buildingArea": "95.22m²",
-   "landArea": "165.67m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市上熊本線「新町」駅までバス5分「西屋敷」停徒歩3分",
-     "min": "3",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130068059_3.jpg",
-     "main": true,
-     "local": "data/img/d213c12857deaddba6b9.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130068059_4.jpg",
-     "main": false,
-     "local": "data/img/83823931aae0fbe4b679.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130068059_5.jpg",
-     "main": false,
-     "local": "data/img/a6bb5199f8c6a5b700f2.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130068059_20.jpg",
-     "main": false,
-     "local": "data/img/b1ea5af1974624f6a518.jpg"
-    }
-   ],
-   "locText": "32.799848, 130.683025",
-   "hpText": "株式会社飯田産業のハートフルタウン西区戸坂町327番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-09-04T22:59:58.846Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-11-13",
-     "from": "3,790万円",
-     "to": "3,590万円"
-    },
-    {
-     "date": "2026-11-29",
-     "from": "3,590万円",
-     "to": "3,390万円"
-    },
-    {
-     "date": "2026-12-22",
-     "from": "3,390万円",
-     "to": "3,190万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-09-05",
-     "price": "3,790万円"
-    },
-    {
-     "date": "2026-11-13",
-     "price": "3,590万円"
-    },
-    {
-     "date": "2026-11-29",
-     "price": "3,390万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "3,190万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-1012401010815PJ-055916-2",
-   "source": "sumaiida",
-   "name": "ハートフルタウン西区上代3丁目588番",
-   "price": "2,390万円～2,990万円",
-   "address": "熊本県熊本市 西区上代３丁目3-6",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-055916-2/",
-   "layout": "3LDK～4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年8月",
-   "buildingArea": "88.8m²～105.99m²",
-   "landArea": "129.99m²～158.21m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「熊本」駅までバス10分「下高野辺田」停徒歩4分",
-     "min": "4",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130062967_3.jpg",
-     "main": true,
-     "local": "data/img/e8a9ba54171d81a8c981.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130062967_4.jpg",
-     "main": false,
-     "local": "data/img/402a3166b9e988cd96d4.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130062967_5.jpg",
-     "main": false,
-     "local": "data/img/581866ab2a779d6b2719.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130062967_6.jpg",
-     "main": false,
-     "local": "data/img/bbbe23fc7ff92de069ae.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130062967_10.jpg",
-     "main": false,
-     "local": "data/img/1efa250bc22c4919d64f.jpg"
-    }
-   ],
-   "locText": "32.780949, 130.670979",
-   "hpText": "株式会社飯田産業のハートフルタウン西区上代3丁目588番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T10:43:07.270Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-08-04",
-     "from": "3,090万円～3,690万円",
-     "to": "2,990万円～3,690万円"
-    },
-    {
-     "date": "2026-09-03",
-     "from": "2,990万円～3,690万円",
-     "to": "2,790万円～3,590万円"
-    },
-    {
-     "date": "2026-09-22",
-     "from": "2,790万円～3,590万円",
-     "to": "2,690万円～3,390万円"
-    },
-    {
-     "date": "2026-11-10",
-     "from": "2,690万円～3,390万円",
-     "to": "2,590万円～3,290万円"
-    },
-    {
-     "date": "2026-11-29",
-     "from": "2,590万円～3,290万円",
-     "to": "2,490万円～3,190万円"
-    },
-    {
-     "date": "2026-12-22",
-     "from": "2,490万円～3,190万円",
-     "to": "2,390万円～2,990万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,090万円～3,690万円"
-    },
-    {
-     "date": "2026-08-04",
-     "price": "2,990万円～3,690万円"
-    },
-    {
-     "date": "2026-09-03",
-     "price": "2,790万円～3,590万円"
-    },
-    {
-     "date": "2026-09-22",
-     "price": "2,690万円～3,390万円"
-    },
-    {
-     "date": "2026-11-10",
-     "price": "2,590万円～3,290万円"
-    },
-    {
-     "date": "2026-11-29",
-     "price": "2,490万円～3,190万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "2,390万円～2,990万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557290136-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市西区島崎 第3",
-   "price": "3,580万円",
-   "address": "熊本県熊本市 西区島崎３丁目671番（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557290136-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年12月",
-   "buildingArea": "95.57m²",
-   "landArea": "126.74m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市上熊本線「段山町」駅まで徒歩20分",
-     "min": "20",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130071309_3.jpg",
-     "main": true,
-     "local": "data/img/ffc97c36833fe47fc3ba.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130071309_4.jpg",
-     "main": false,
-     "local": "data/img/513a80e2c0dc22d88032.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130071309_5.jpg",
-     "main": false,
-     "local": "data/img/3b5e53eec200d2e0bdc3.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130071309_6.jpg",
-     "main": false,
-     "local": "data/img/2412a1325dd16494bd3a.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130071309_10.jpg",
-     "main": false,
-     "local": "data/img/6f38bb74ce4daa87d979.jpg"
-    }
-   ],
-   "locText": "32.804914, 130.6840463",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市西区島崎 第3の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-11-04T01:10:19.711Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-11-04",
-     "price": "3,580万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515591761-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン南区護藤町第三",
-   "price": "2,398万円",
-   "address": "熊本県熊本市 南区護藤町1538",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515591761-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年8月",
-   "buildingArea": "99.36m²",
-   "landArea": "226.41m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市健軍線「熊本駅前」駅までバス20分「上護藤」停徒歩3分",
-     "min": "3",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130061409_3.jpg",
-     "main": true,
-     "local": "data/img/fe66f83a10eea985cff5.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130061409_4.jpg",
-     "main": false,
-     "local": "data/img/ec6ba0446c71c40b5b4d.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130061409_5.jpg",
-     "main": false,
-     "local": "data/img/4cefb26226edfced83ea.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130061409_6.jpg",
-     "main": false,
-     "local": "data/img/92572bd8cf7e39f8e9cf.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130061409_10.jpg",
-     "main": false,
-     "local": "data/img/4002b01d1f46f62ca31f.jpg"
-    }
-   ],
-   "locText": "32.74751, 130.67158",
-   "hpText": "一建設株式会社のリーブルガーデン南区護藤町第三の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-09-15",
-     "from": "2,798万円",
-     "to": "2,698万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "2,698万円",
-     "to": "2,598万円"
-    },
-    {
-     "date": "2026-12-07",
-     "from": "2,598万円",
-     "to": "2,398万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,798万円"
-    },
-    {
-     "date": "2026-09-15",
-     "price": "2,698万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "2,598万円"
-    },
-    {
-     "date": "2026-12-07",
-     "price": "2,398万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515594974-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン南区良町第十二",
-   "price": "3,398万円",
-   "address": "熊本県熊本市 南区良町１丁目146番5の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515594974-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年1月",
-   "buildingArea": "109.3m²",
-   "landArea": "186.85m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「南熊本」駅までバス16分「下乙」停徒歩4分",
-     "min": "4",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130065726_3.jpg",
-     "main": true,
-     "local": "data/img/442ccc3e3692f99f9280.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130065726_4.jpg",
-     "main": false,
-     "local": "data/img/2740626e1ee84e828589.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130065726_5.jpg",
-     "main": false,
-     "local": "data/img/2e1a5830e3d45c1bc3da.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130065726_19.jpg",
-     "main": false,
-     "local": "data/img/20462d5e311af7c45aa3.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130065726_20.jpg",
-     "main": false,
-     "local": "data/img/31eb28f5754014c56b5f.jpg"
-    }
-   ],
-   "locText": "32.760510, 130.723486",
-   "hpText": "一建設株式会社のリーブルガーデン南区良町第十二の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-16T21:59:16.484Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-17",
-     "price": "3,398万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515592146-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン南区良町第十一",
-   "price": "3,098万円～3,298万円",
-   "address": "熊本県熊本市 南区良町５丁目1356番1の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515592146-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年4月",
-   "buildingArea": "110.96m²～112.19m²",
-   "landArea": "215.7m²～373.77m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「南熊本」駅までバス12分「御幸小学校前」停徒歩5分",
-     "min": "5",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130071735_3.jpg",
-     "main": true,
-     "local": "data/img/590ec6cc97ee79821d66.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130071735_4.jpg",
-     "main": false,
-     "local": "data/img/b10dca243e3346b719c9.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130071735_5.jpg",
-     "main": false,
-     "local": "data/img/280e2fc700849fcb956d.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130071735_6.jpg",
-     "main": false,
-     "local": "data/img/7923466ee77408e41c94.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130071735_10.jpg",
-     "main": false,
-     "local": "data/img/53a263395441933a453a.jpg"
-    }
-   ],
-   "locText": "32.753271, 130.716279",
-   "hpText": "一建設株式会社のリーブルガーデン南区良町第十一の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-11-14T01:02:08.106Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-12-07",
-     "from": "3,198万円～3,398万円",
-     "to": "3,098万円～3,298万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-11-14",
-     "price": "3,198万円～3,398万円"
-    },
-    {
-     "date": "2026-12-07",
-     "price": "3,098万円～3,298万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515600818-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン南区護藤町第四",
-   "price": "3,298万円",
-   "address": "熊本県熊本市 南区護藤町字上屋敷2472番9（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515600818-2/",
-   "layout": "4LDK",
-   "stories": "",
    "builtAt": "2027年3月",
-   "buildingArea": "93.57m²",
-   "landArea": "238.97m²",
+   "buildingArea": "115.09m²",
+   "landArea": "191.39m²",
    "parking": "",
    "units": "1棟",
    "elementary": "",
@@ -2759,1329 +2064,51 @@
    "juniorMin": "",
    "facilities": [
     {
-     "name": "鹿児島本線「川尻」駅までバス24分「護藤郵便局」停徒歩6分",
-     "min": "6",
+     "name": "豊肥本線「武蔵塚」駅までバス73分「北向」停徒歩2分",
+     "min": "2",
      "cat": "station"
     }
    ],
    "photos": [
     {
      "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130072949_3.jpg",
-     "main": true,
-     "local": "data/img/bb6a47bc0c781bf97d0b.jpg"
+     "url": "https://sumaiida.com/bukken/image/H00130073512_3.jpg",
+     "main": true
     },
     {
      "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130072949_4.jpg",
-     "main": false,
-     "local": "data/img/76ded3a36f3e8f249f20.jpg"
+     "url": "https://sumaiida.com/bukken/image/H00130073512_4.jpg",
+     "main": false
     },
     {
      "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130072949_19.jpg",
-     "main": false,
-     "local": "data/img/2612350192bef1627235.jpg"
+     "url": "https://sumaiida.com/bukken/image/H00130073512_5.jpg",
+     "main": false
     },
     {
      "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130072949_20.jpg",
-     "main": false,
-     "local": "data/img/ff8aeb6b748f4b214c13.jpg"
+     "url": "https://sumaiida.com/bukken/image/H00130073512_6.jpg",
+     "main": false
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130073512_10.jpg",
+     "main": false
     }
    ],
-   "locText": "32.74645981289509, 130.663898123527",
-   "hpText": "一建設株式会社のリーブルガーデン南区護藤町第四の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "locText": "32.842994, 130.808617",
+   "hpText": "",
    "tags": [],
+   "locPrec": "town",
    "status": "active",
    "endedAt": "",
-   "createdAt": "2026-12-06T23:37:59.464Z",
+   "createdAt": "2026-12-22T02:00:13.338Z",
    "lastSeen": "2026-12-30",
    "priceChanges": [],
    "priceSnapshots": [
     {
-     "date": "2026-12-07",
-     "price": "3,298万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515591008-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン南区浜口町第三",
-   "price": "2,298万円",
-   "address": "熊本県熊本市 南区浜口町字堀上339番1（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515591008-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年9月",
-   "buildingArea": "106.82m²・111.78m²",
-   "landArea": "237.2m²・261.28m²",
-   "parking": "",
-   "units": "2棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "西熊本駅車9分",
-     "min": "",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130064566_3.jpg",
-     "main": true,
-     "local": "data/img/0e9c2d0061a646ad12a9.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130064566_4.jpg",
-     "main": false,
-     "local": "data/img/8ee1384b68c1f2fb8115.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130064566_5.jpg",
-     "main": false,
-     "local": "data/img/e0efd89113f45d176630.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130064566_6.jpg",
-     "main": false,
-     "local": "data/img/4e8c45d3ad584e363b45.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130064566_10.jpg",
-     "main": false,
-     "local": "data/img/b3ee48e409e0fbde5749.jpg"
-    }
-   ],
-   "locText": "32.758128, 130.648469",
-   "hpText": "一建設株式会社のリーブルガーデン南区浜口町第三の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-08-05",
-     "from": "2,698万円",
-     "to": "2,648万円"
-    },
-    {
-     "date": "2026-09-08",
-     "from": "2,648万円",
-     "to": "2,548万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "2,548万円",
-     "to": "2,498万円"
-    },
-    {
-     "date": "2026-12-07",
-     "from": "2,498万円",
-     "to": "2,298万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,698万円"
-    },
-    {
-     "date": "2026-08-05",
-     "price": "2,648万円"
-    },
-    {
-     "date": "2026-09-08",
-     "price": "2,548万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "2,498万円"
-    },
-    {
-     "date": "2026-12-07",
-     "price": "2,298万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-8012701004700250359-2",
-   "source": "sumaiida",
-   "name": "リナージュネクスジー熊本市南区砂原町２５－１期",
-   "price": "2,880万円～3,480万円",
-   "address": "熊本県熊本市 南区砂原町字堂ノ後463番1の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/8012701004700250359-2/",
-   "layout": "4LDK～5LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年2月",
-   "buildingArea": "94.81m²～111.78m²",
-   "landArea": "142.8m²～264.06m²",
-   "parking": "",
-   "units": "5棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「西熊本」駅までバス25分「八文字」停徒歩4分",
-     "min": "4",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130072186_3.jpg",
-     "main": true,
-     "local": "data/img/276d428b47c41fa7132f.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130072186_4.jpg",
-     "main": false,
-     "local": "data/img/23ce750d64a1edd2c364.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130072186_5.jpg",
-     "main": false,
-     "local": "data/img/6bc16d2f188c0609d1cb.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130072186_6.jpg",
-     "main": false,
-     "local": "data/img/d8b27514a6584883e689.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130072186_10.jpg",
-     "main": false,
-     "local": "data/img/fe970bca410e28a0c13f.jpg"
-    }
-   ],
-   "locText": "32.763117313485196, 130.65991187835692",
-   "hpText": "アイディホーム株式会社のリナージュネクスジー熊本市南区砂原町２５－１期の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-11-24T01:02:18.352Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-11-24",
-     "price": "2,880万円～3,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-8012701004700250666-2",
-   "source": "sumaiida",
-   "name": "リナージュネクスジー熊本市南区城南町宮地０１期",
-   "price": "2,890万円",
-   "address": "熊本県熊本市 南区城南町宮地字祇園寺1054番9（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/8012701004700250666-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年1月",
-   "buildingArea": "115.51m²",
-   "landArea": "178.38m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「宇土」駅までバス15分「城南まちづくりセンター」停徒歩3分",
-     "min": "3",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130067925_3.jpg",
-     "main": true,
-     "local": "data/img/af183186dca690cce7fb.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130067925_4.jpg",
-     "main": false,
-     "local": "data/img/356612150d7c56b6942b.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130067925_5.jpg",
-     "main": false,
-     "local": "data/img/ea1773e0f88ae4065056.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130067925_6.jpg",
-     "main": false,
-     "local": "data/img/26bc936cdd10b8c6e4db.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130067925_10.jpg",
-     "main": false,
-     "local": "data/img/7ff2c63a2fbb8d19e958.jpg"
-    }
-   ],
-   "locText": "32.71030943578823, 130.72800932944776",
-   "hpText": "アイディホーム株式会社のリナージュネクスジー熊本市南区城南町宮地０１期の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-09-01T23:16:24.970Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-09-02",
-     "price": "2,890万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-1012401010815PJ-056369-2",
-   "source": "sumaiida",
-   "name": "ハートフルタウン南区日吉2丁目1218番",
-   "price": "3,090万円～3,290万円",
-   "address": "熊本県熊本市 南区日吉２丁目1220番2の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-056369-2/",
-   "layout": "3LDK～4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年10月",
-   "buildingArea": "93.57m²～101.43m²",
-   "landArea": "130.17m²～164.11m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「西熊本」駅まで徒歩10分",
-     "min": "10",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130064661_3.jpg",
-     "main": true,
-     "local": "data/img/4934f3aa76207be57963.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130064661_4.jpg",
-     "main": false,
-     "local": "data/img/f030e6623fc087186f18.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130064661_5.jpg",
-     "main": false,
-     "local": "data/img/424cb8bac189434713ca.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130064661_11.jpg",
-     "main": false,
-     "local": "data/img/fa819a857c343f81d9be.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130064661_12.jpg",
-     "main": false,
-     "local": "data/img/b42ee455e38923beb4ed.jpg"
-    }
-   ],
-   "locText": "32.75843, 130.68442",
-   "hpText": "株式会社飯田産業のハートフルタウン南区日吉2丁目1218番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T10:43:07.270Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-10-12",
-     "from": "3,090万円～3,590万円",
-     "to": "3,090万円～3,490万円"
-    },
-    {
-     "date": "2026-11-10",
-     "from": "3,090万円～3,490万円",
-     "to": "2,890万円～3,390万円"
-    },
-    {
-     "date": "2026-12-03",
-     "from": "2,890万円～3,390万円",
-     "to": "2,790万円～3,390万円"
-    },
-    {
      "date": "2026-12-22",
-     "from": "2,790万円～3,390万円",
-     "to": "3,090万円～3,290万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,090万円～3,590万円"
-    },
-    {
-     "date": "2026-10-12",
-     "price": "3,090万円～3,490万円"
-    },
-    {
-     "date": "2026-11-10",
-     "price": "2,890万円～3,390万円"
-    },
-    {
-     "date": "2026-12-03",
-     "price": "2,790万円～3,390万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "3,090万円～3,290万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-1012401010815PJ-054641-2",
-   "source": "sumaiida",
-   "name": "ハートフルタウン南区出仲間2丁目392番",
-   "price": "3,290万円",
-   "address": "熊本県熊本市 南区出仲間２丁目3-12",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-054641-2/",
-   "layout": "3LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年4月",
-   "buildingArea": "101.43m²",
-   "landArea": "162.33m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「南熊本」駅までバス9分「出仲間」停徒歩4分",
-     "min": "4",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130059337_3.jpg",
-     "main": true,
-     "local": "data/img/ec70828d707fbbe6e9d6.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130059337_4.jpg",
-     "main": false,
-     "local": "data/img/18ddb721f10875d28bc7.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130059337_5.jpg",
-     "main": false,
-     "local": "data/img/e7ff10a6922d2a420744.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130059337_10.jpg",
-     "main": false,
-     "local": "data/img/9c83209cd73c9654dbd7.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130059337_11.jpg",
-     "main": false,
-     "local": "data/img/7da65152bed92ef5102a.jpg"
-    }
-   ],
-   "locText": "32.77025, 130.71414",
-   "hpText": "株式会社飯田産業のハートフルタウン南区出仲間2丁目392番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T10:43:07.270Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-07-21",
-     "from": "3,490万円",
-     "to": "3,990万円"
-    },
-    {
-     "date": "2026-07-28",
-     "from": "3,990万円",
-     "to": "3,790万円"
-    },
-    {
-     "date": "2026-09-14",
-     "from": "3,790万円",
-     "to": "3,690万円"
-    },
-    {
-     "date": "2026-10-12",
-     "from": "3,690万円",
-     "to": "3,490万円"
-    },
-    {
-     "date": "2026-12-10",
-     "from": "3,490万円",
-     "to": "3,290万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,490万円"
-    },
-    {
-     "date": "2026-07-21",
-     "price": "3,990万円"
-    },
-    {
-     "date": "2026-07-28",
-     "price": "3,790万円"
-    },
-    {
-     "date": "2026-09-14",
-     "price": "3,690万円"
-    },
-    {
-     "date": "2026-10-12",
-     "price": "3,490万円"
-    },
-    {
-     "date": "2026-12-10",
-     "price": "3,290万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-801270100266284576002-2",
-   "source": "sumaiida",
-   "name": "ブルーミングガーデン熊本市南区出仲間３丁目２棟",
-   "price": "3,680万円",
-   "address": "熊本県熊本市 南区出仲間３丁目82番7(地番)",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284576002-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年12月",
-   "buildingArea": "114.68m²",
-   "landArea": "137.16m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「平成」駅まで徒歩24分",
-     "min": "24",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130066909_3.jpg",
-     "main": true,
-     "local": "data/img/d69d6fa43c384b9d6433.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130066909_4.jpg",
-     "main": false,
-     "local": "data/img/201995b00a05375cf268.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130066909_5.jpg",
-     "main": false,
-     "local": "data/img/12b8fc5d5ea9973847fb.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130066909_6.jpg",
-     "main": false,
-     "local": "data/img/e87d69bdd5ae5931187d.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130066909_10.jpg",
-     "main": false,
-     "local": "data/img/67087c32161089e9fb19.jpg"
-    }
-   ],
-   "locText": "32.77151258, 130.7112105",
-   "hpText": "株式会社東栄住宅のブルーミングガーデン熊本市南区出仲間３丁目２棟の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-08-09T21:42:36.731Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-12-10",
-     "from": "3,990万円",
-     "to": "3,790万円"
-    },
-    {
-     "date": "2026-12-27",
-     "from": "3,790万円",
-     "to": "3,680万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-10",
-     "price": "3,990万円"
-    },
-    {
-     "date": "2026-12-10",
-     "price": "3,790万円"
-    },
-    {
-     "date": "2026-12-27",
-     "price": "3,680万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-801270100266284575031-2",
-   "source": "sumaiida",
-   "name": "ブルーミングガーデン熊本市南区御幸笛田３丁目４棟",
-   "price": "3,180万円～3,380万円",
-   "address": "熊本県熊本市 南区御幸笛田３丁目1102番1(地番)",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284575031-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年11月",
-   "buildingArea": "106.4m²～113.85m²",
-   "landArea": "151.72m²～151.73m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「平成」駅まで徒歩43分",
-     "min": "43",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130065194_3.jpg",
-     "main": true,
-     "local": "data/img/dbd452c9292b212556a1.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130065194_4.jpg",
-     "main": false,
-     "local": "data/img/98daabcb102df785612d.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130065194_5.jpg",
-     "main": false,
-     "local": "data/img/153ac03bd08e331a99fe.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130065194_6.jpg",
-     "main": false,
-     "local": "data/img/23be7b90b953ff438e74.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130065194_10.jpg",
-     "main": false,
-     "local": "data/img/8f02f409bbb73acbc3ec.jpg"
-    }
-   ],
-   "locText": "32.7604136, 130.7128287",
-   "hpText": "株式会社東栄住宅のブルーミングガーデン熊本市南区御幸笛田３丁目４棟の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-08-02",
-     "from": "3,390万円～3,780万円",
-     "to": "3,490万円～3,880万円"
-    },
-    {
-     "date": "2026-09-03",
-     "from": "3,490万円～3,880万円",
-     "to": "3,770万円～3,880万円"
-    },
-    {
-     "date": "2026-11-03",
-     "from": "3,770万円～3,880万円",
-     "to": "3,680万円～3,870万円"
-    },
-    {
-     "date": "2026-11-17",
-     "from": "3,680万円～3,870万円",
-     "to": "3,680万円～3,770万円"
-    },
-    {
-     "date": "2026-12-03",
-     "from": "3,680万円～3,770万円",
-     "to": "3,570万円～3,680万円"
-    },
-    {
-     "date": "2026-12-07",
-     "from": "3,570万円～3,680万円",
-     "to": "3,570万円～3,580万円"
-    },
-    {
-     "date": "2026-12-10",
-     "from": "3,570万円～3,580万円",
-     "to": "3,380万円～3,580万円"
-    },
-    {
-     "date": "2026-12-22",
-     "from": "3,380万円～3,580万円",
-     "to": "3,380万円～3,480万円"
-    },
-    {
-     "date": "2026-12-27",
-     "from": "3,380万円～3,480万円",
-     "to": "3,180万円～3,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,390万円～3,780万円"
-    },
-    {
-     "date": "2026-08-02",
-     "price": "3,490万円～3,880万円"
-    },
-    {
-     "date": "2026-09-03",
-     "price": "3,770万円～3,880万円"
-    },
-    {
-     "date": "2026-11-03",
-     "price": "3,680万円～3,870万円"
-    },
-    {
-     "date": "2026-11-17",
-     "price": "3,680万円～3,770万円"
-    },
-    {
-     "date": "2026-12-03",
-     "price": "3,570万円～3,680万円"
-    },
-    {
-     "date": "2026-12-07",
-     "price": "3,570万円～3,580万円"
-    },
-    {
-     "date": "2026-12-10",
-     "price": "3,380万円～3,580万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "3,380万円～3,480万円"
-    },
-    {
-     "date": "2026-12-27",
-     "price": "3,180万円～3,380万円"
-    }
-   ],
-   "relistedAt": "2026-12-03",
-   "relistHistory": [
-    {
-     "endedAt": "2026-11-24",
-     "relistedAt": "2026-12-03",
-     "lastSeen": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "id": "sumaiida-2012701004557288071-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市南区上ノ郷 第8",
-   "price": "3,080万円",
-   "address": "熊本県熊本市 南区上ノ郷１丁目40番6、ほか（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557288071-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年12月",
-   "buildingArea": "98.82m²",
-   "landArea": "208.21m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「西熊本」駅まで徒歩15分",
-     "min": "15",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130065131_3.jpg",
-     "main": true,
-     "local": "data/img/b5f83f1b726abcffa07f.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130065131_4.jpg",
-     "main": false,
-     "local": "data/img/1ad4c4559e86abdaac57.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130065131_5.jpg",
-     "main": false,
-     "local": "data/img/78d2f6ffafbfb83b21d8.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130065131_6.jpg",
-     "main": false,
-     "local": "data/img/88799f042cb236836cba.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130065131_10.jpg",
-     "main": false,
-     "local": "data/img/5117e4be5e1f43f3c0ec.jpg"
-    }
-   ],
-   "locText": "32.7672726, 130.6880201",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区上ノ郷 第8の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,080万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557274188-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市南区八分字町 第15",
-   "price": "2,480万円～2,780万円",
-   "address": "熊本県熊本市 南区八分字町字上河原2530番の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557274188-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年1月",
-   "buildingArea": "89.1m²～98.01m²",
-   "landArea": "169.92m²～282.62m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「西熊本」駅まで徒歩31分",
-     "min": "31",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130065125_3.jpg",
-     "main": true,
-     "local": "data/img/11494887e67095153522.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130065125_4.jpg",
-     "main": false,
-     "local": "data/img/7fa464a0b42b6d4c4778.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130065125_5.jpg",
-     "main": false,
-     "local": "data/img/347a8cb7d91e65ea5cd7.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130065125_6.jpg",
-     "main": false,
-     "local": "data/img/cc4830fa2bb28bbe08cd.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130065125_10.jpg",
-     "main": false,
-     "local": "data/img/3d508ae849801b56d8db.jpg"
-    }
-   ],
-   "locText": "32.7613295, 130.6603988",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区八分字町 第15の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,480万円～2,780万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557284320-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市南区土河原町 第3",
-   "price": "2,280万円～2,480万円",
-   "address": "熊本県熊本市 南区土河原町字居屋敷213番1の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557284320-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年10月",
-   "buildingArea": "95.98m²～101.25m²",
-   "landArea": "142.38m²～162.69m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「西熊本」駅まで徒歩30分",
-     "min": "30",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130066202_3.jpg",
-     "main": true,
-     "local": "data/img/50928c68f115377e6672.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130066202_4.jpg",
-     "main": false,
-     "local": "data/img/c98e3b5cc0e64faf8298.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130066202_5.jpg",
-     "main": false,
-     "local": "data/img/6a5572367070e1c73898.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130066202_6.jpg",
-     "main": false,
-     "local": "data/img/1f76952c629e85185e7c.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130066202_10.jpg",
-     "main": false,
-     "local": "data/img/6a15c7eb55eb64717a11.jpg"
-    }
-   ],
-   "locText": "32.7692031, 130.6666753",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区土河原町 第3の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-26T22:08:09.730Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-10-06",
-     "from": "2,580万円～2,780万円",
-     "to": "2,480万円～2,680万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "2,480万円～2,680万円",
-     "to": "2,380万円～2,580万円"
-    },
-    {
-     "date": "2026-12-10",
-     "from": "2,380万円～2,580万円",
-     "to": "2,280万円～2,480万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-27",
-     "price": "2,580万円～2,780万円"
-    },
-    {
-     "date": "2026-10-06",
-     "price": "2,480万円～2,680万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "2,380万円～2,580万円"
-    },
-    {
-     "date": "2026-12-10",
-     "price": "2,280万円～2,480万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557292884-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市南区富合町大町 第5",
-   "price": "1,980万円・2,080万円",
-   "address": "熊本県熊本市 南区富合町大町字早高911番10、ほか（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557292884-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年9月",
-   "buildingArea": "98.82m²",
-   "landArea": "207.02m²・208.92m²",
-   "parking": "",
-   "units": "2棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「富合」駅まで徒歩40分",
-     "min": "40",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130064543_3.jpg",
-     "main": true,
-     "local": "data/img/579e60d5dc8947f2939f.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130064543_4.jpg",
-     "main": false,
-     "local": "data/img/72fb9e440ce97d4ac7f8.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130064543_5.jpg",
-     "main": false,
-     "local": "data/img/87a6c85e67bd5a47f63a.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130064543_6.jpg",
-     "main": false,
-     "local": "data/img/5545701cd08fbdda67b1.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130064543_10.jpg",
-     "main": false,
-     "local": "data/img/e93e898e4b1fc9bf6148.jpg"
-    }
-   ],
-   "locText": "32.7266458, 130.6906773",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区富合町大町 第5の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-07-22",
-     "from": "2,480万円",
-     "to": "2,380万円"
-    },
-    {
-     "date": "2026-09-06",
-     "from": "2,380万円",
-     "to": "2,280万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "2,280万円",
-     "to": "2,180万円"
-    },
-    {
-     "date": "2026-11-11",
-     "from": "2,180万円",
-     "to": "2,080万円"
-    },
-    {
-     "date": "2026-12-22",
-     "from": "2,080万円",
-     "to": "1,980万円・2,080万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,480万円"
-    },
-    {
-     "date": "2026-07-22",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-09-06",
-     "price": "2,280万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "2,180万円"
-    },
-    {
-     "date": "2026-11-11",
-     "price": "2,080万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "1,980万円・2,080万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557296627-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市南区城南町さんさん 第6",
-   "price": "2,280万円・2,380万円",
-   "address": "熊本県熊本市 南区城南町さんさん１丁目13番1の一部ほか（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557296627-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年12月",
-   "buildingArea": "95.58m²・95.98m²",
-   "landArea": "116.18m²・119.59m²",
-   "parking": "",
-   "units": "2棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「富合」駅まで徒歩99分",
-     "min": "99",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130067221_3.jpg",
-     "main": true,
-     "local": "data/img/4e787566354a8d6325cb.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130067221_4.jpg",
-     "main": false,
-     "local": "data/img/5a0feea381be6e957918.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130067221_5.jpg",
-     "main": false,
-     "local": "data/img/6a05a05943d30dcfc591.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130067221_6.jpg",
-     "main": false,
-     "local": "data/img/c348b761b04dfa23b6d4.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130067221_10.jpg",
-     "main": false,
-     "local": "data/img/60b878c71020750b1816.jpg"
-    }
-   ],
-   "locText": "32.7118662, 130.7374861",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区城南町さんさん 第6の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-08-18T21:33:38.152Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-12-22",
-     "from": "2,380万円",
-     "to": "2,280万円・2,380万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-19",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "2,280万円・2,380万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-2012701004557279971-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市南区野田 第2",
-   "price": "2,180万円",
-   "address": "熊本県熊本市 南区野田２丁目213番48の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557279971-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年9月",
-   "buildingArea": "95.98m²",
-   "landArea": "131.77m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "鹿児島本線「川尻」駅まで徒歩21分",
-     "min": "21",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130062929_3.jpg",
-     "main": true,
-     "local": "data/img/ca8ba68451754049e003.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130062929_4.jpg",
-     "main": false,
-     "local": "data/img/46e2a60e479a4f9c9cf5.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130062929_5.jpg",
-     "main": false,
-     "local": "data/img/d5e32b728b68680b9397.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130062929_6.jpg",
-     "main": false,
-     "local": "data/img/d2282e8e31380dc1c4ae.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130062929_10.jpg",
-     "main": false,
-     "local": "data/img/44baf404f03e1d158116.jpg"
-    }
-   ],
-   "locText": "32.7334521, 130.6851714",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区野田 第2の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-11-04",
-     "from": "2,580万円",
-     "to": "2,380万円"
-    },
-    {
-     "date": "2026-12-22",
-     "from": "2,380万円",
-     "to": "2,180万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "2,580万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "2,380万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "2,180万円"
+     "price": "3,780万円"
     }
    ],
    "relistedAt": ""
@@ -5054,6 +3081,107 @@
    "relistedAt": ""
   },
   {
+   "id": "sumaiida-2012701004557284286-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市北区龍田 第4",
+   "price": "2,280万円",
+   "address": "熊本県熊本市 北区龍田８丁目990番4（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557284286-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "95.58m²",
+   "landArea": "128.25m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「武蔵塚」駅まで徒歩27分",
+     "min": "27",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130067529_3.jpg",
+     "main": true,
+     "local": "data/img/4d772d5b2119bc717d67.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130067529_4.jpg",
+     "main": false,
+     "local": "data/img/905b17501e1fe6621aec.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130067529_5.jpg",
+     "main": false,
+     "local": "data/img/7987df3eb422bdc948a8.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130067529_6.jpg",
+     "main": false,
+     "local": "data/img/499ca0c381ebd76ee6af.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130067529_10.jpg",
+     "main": false,
+     "local": "data/img/d0c6cf88931d998691e8.jpg"
+    }
+   ],
+   "locText": "32.8391738, 130.7580257",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市北区龍田 第4の物件詳細ページです。飯田グループホールディングスが熊本県熊本市北区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-08-24T21:39:24.777Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-09-06",
+     "from": "2,680万円",
+     "to": "2,580万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "2,580万円",
+     "to": "2,380万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "2,380万円",
+     "to": "2,280万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-25",
+     "price": "2,680万円"
+    },
+    {
+     "date": "2026-09-06",
+     "price": "2,580万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "2,280万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
    "id": "sumaiida-2012701004557277910-2",
    "source": "sumaiida",
    "name": "クレイドルガーデン熊本市北区楡木 第7",
@@ -5164,17 +3292,90 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-2012701004557284286-2",
+   "id": "sumaiida-1012401010815PJ-057162-2",
    "source": "sumaiida",
-   "name": "クレイドルガーデン熊本市北区龍田 第4",
-   "price": "2,280万円",
-   "address": "熊本県熊本市 北区龍田８丁目990番4（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557284286-2/",
+   "name": "ハートフルタウン西区島崎2丁目614番",
+   "price": "3,790万円～4,190万円",
+   "address": "熊本県熊本市 西区島崎２丁目614番2の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-057162-2/",
    "layout": "4LDK",
    "stories": "2階建て",
-   "builtAt": "2026年8月",
-   "buildingArea": "95.58m²",
-   "landArea": "128.25m²",
+   "builtAt": "2027年2月",
+   "buildingArea": "96.47m²～104.53m²",
+   "landArea": "180.76m²～240.12m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本市上熊本線「段山町」駅まで徒歩12分",
+     "min": "12",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130071402_3.jpg",
+     "main": true,
+     "local": "data/img/f58421053b40bae6e2e7.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130071402_4.jpg",
+     "main": false,
+     "local": "data/img/67d664de23d2725a8093.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130071402_5.jpg",
+     "main": false,
+     "local": "data/img/b918bfbb1a536221bc2a.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130071402_19.jpg",
+     "main": false,
+     "local": "data/img/5797a41b1cf98455277e.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130071402_20.jpg",
+     "main": false,
+     "local": "data/img/ab98e73dd8db9cf397de.jpg"
+    }
+   ],
+   "locText": "32.805685934694495, 130.68794980670765",
+   "hpText": "株式会社飯田産業のハートフルタウン西区島崎2丁目614番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-11-06T01:06:00.151Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-11-06",
+     "price": "3,790万円～4,190万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-1012401010815PJ-056675-2",
+   "source": "sumaiida",
+   "name": "ハートフルタウン西区戸坂町327番",
+   "price": "3,190万円",
+   "address": "熊本県熊本市 西区戸坂町327番の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-056675-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年10月",
+   "buildingArea": "95.22m²",
+   "landArea": "165.67m²",
    "parking": "",
    "units": "1棟",
    "elementary": "",
@@ -5183,56 +3384,1859 @@
    "juniorMin": "",
    "facilities": [
     {
-     "name": "豊肥本線「武蔵塚」駅まで徒歩27分",
-     "min": "27",
+     "name": "熊本市上熊本線「新町」駅までバス5分「西屋敷」停徒歩3分",
+     "min": "3",
      "cat": "station"
     }
    ],
    "photos": [
     {
      "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130067529_3.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130068059_3.jpg",
      "main": true,
-     "local": "data/img/4d772d5b2119bc717d67.jpg"
+     "local": "data/img/d213c12857deaddba6b9.jpg"
     },
     {
      "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130067529_4.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130068059_4.jpg",
      "main": false,
-     "local": "data/img/905b17501e1fe6621aec.jpg"
+     "local": "data/img/83823931aae0fbe4b679.jpg"
     },
     {
      "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130067529_5.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130068059_5.jpg",
      "main": false,
-     "local": "data/img/7987df3eb422bdc948a8.jpg"
+     "local": "data/img/a6bb5199f8c6a5b700f2.jpg"
     },
     {
      "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130067529_6.jpg",
+     "url": "https://sumaiida.com/bukken/image/H00130068059_20.jpg",
      "main": false,
-     "local": "data/img/499ca0c381ebd76ee6af.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130067529_10.jpg",
-     "main": false,
-     "local": "data/img/d0c6cf88931d998691e8.jpg"
+     "local": "data/img/b1ea5af1974624f6a518.jpg"
     }
    ],
-   "locText": "32.8391738, 130.7580257",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市北区龍田 第4の物件詳細ページです。飯田グループホールディングスが熊本県熊本市北区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "locText": "32.799848, 130.683025",
+   "hpText": "株式会社飯田産業のハートフルタウン西区戸坂町327番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
    "status": "active",
    "endedAt": "",
-   "createdAt": "2026-08-24T21:39:24.777Z",
+   "createdAt": "2026-09-04T22:59:58.846Z",
    "lastSeen": "2026-12-30",
    "priceChanges": [
     {
-     "date": "2026-09-06",
-     "from": "2,680万円",
-     "to": "2,580万円"
+     "date": "2026-11-13",
+     "from": "3,790万円",
+     "to": "3,590万円"
     },
+    {
+     "date": "2026-11-29",
+     "from": "3,590万円",
+     "to": "3,390万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "3,390万円",
+     "to": "3,190万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-09-05",
+     "price": "3,790万円"
+    },
+    {
+     "date": "2026-11-13",
+     "price": "3,590万円"
+    },
+    {
+     "date": "2026-11-29",
+     "price": "3,390万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "3,190万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-1012401010815PJ-055916-2",
+   "source": "sumaiida",
+   "name": "ハートフルタウン西区上代3丁目588番",
+   "price": "2,390万円～2,990万円",
+   "address": "熊本県熊本市 西区上代３丁目3-6",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-055916-2/",
+   "layout": "3LDK～4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "88.8m²～105.99m²",
+   "landArea": "129.99m²～158.21m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「熊本」駅までバス10分「下高野辺田」停徒歩4分",
+     "min": "4",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130062967_3.jpg",
+     "main": true,
+     "local": "data/img/e8a9ba54171d81a8c981.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130062967_4.jpg",
+     "main": false,
+     "local": "data/img/402a3166b9e988cd96d4.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130062967_5.jpg",
+     "main": false,
+     "local": "data/img/581866ab2a779d6b2719.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130062967_6.jpg",
+     "main": false,
+     "local": "data/img/bbbe23fc7ff92de069ae.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130062967_10.jpg",
+     "main": false,
+     "local": "data/img/1efa250bc22c4919d64f.jpg"
+    }
+   ],
+   "locText": "32.780949, 130.670979",
+   "hpText": "株式会社飯田産業のハートフルタウン西区上代3丁目588番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T10:43:07.270Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-08-04",
+     "from": "3,090万円～3,690万円",
+     "to": "2,990万円～3,690万円"
+    },
+    {
+     "date": "2026-09-03",
+     "from": "2,990万円～3,690万円",
+     "to": "2,790万円～3,590万円"
+    },
+    {
+     "date": "2026-09-22",
+     "from": "2,790万円～3,590万円",
+     "to": "2,690万円～3,390万円"
+    },
+    {
+     "date": "2026-11-10",
+     "from": "2,690万円～3,390万円",
+     "to": "2,590万円～3,290万円"
+    },
+    {
+     "date": "2026-11-29",
+     "from": "2,590万円～3,290万円",
+     "to": "2,490万円～3,190万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "2,490万円～3,190万円",
+     "to": "2,390万円～2,990万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "3,090万円～3,690万円"
+    },
+    {
+     "date": "2026-08-04",
+     "price": "2,990万円～3,690万円"
+    },
+    {
+     "date": "2026-09-03",
+     "price": "2,790万円～3,590万円"
+    },
+    {
+     "date": "2026-09-22",
+     "price": "2,690万円～3,390万円"
+    },
+    {
+     "date": "2026-11-10",
+     "price": "2,590万円～3,290万円"
+    },
+    {
+     "date": "2026-11-29",
+     "price": "2,490万円～3,190万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "2,390万円～2,990万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557290136-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市西区島崎 第3",
+   "price": "3,580万円",
+   "address": "熊本県熊本市 西区島崎３丁目671番（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557290136-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "95.57m²",
+   "landArea": "126.74m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本市上熊本線「段山町」駅まで徒歩20分",
+     "min": "20",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130071309_3.jpg",
+     "main": true,
+     "local": "data/img/ffc97c36833fe47fc3ba.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130071309_4.jpg",
+     "main": false,
+     "local": "data/img/513a80e2c0dc22d88032.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130071309_5.jpg",
+     "main": false,
+     "local": "data/img/3b5e53eec200d2e0bdc3.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130071309_6.jpg",
+     "main": false,
+     "local": "data/img/2412a1325dd16494bd3a.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130071309_10.jpg",
+     "main": false,
+     "local": "data/img/6f38bb74ce4daa87d979.jpg"
+    }
+   ],
+   "locText": "32.804914, 130.6840463",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市西区島崎 第3の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-11-04T01:10:19.711Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-11-04",
+     "price": "3,580万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515600818-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン南区護藤町第四",
+   "price": "3,298万円",
+   "address": "熊本県熊本市 南区護藤町字上屋敷2472番9（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515600818-2/",
+   "layout": "4LDK",
+   "stories": "",
+   "builtAt": "2027年3月",
+   "buildingArea": "93.57m²",
+   "landArea": "238.97m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「川尻」駅までバス24分「護藤郵便局」停徒歩6分",
+     "min": "6",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130072949_3.jpg",
+     "main": true,
+     "local": "data/img/bb6a47bc0c781bf97d0b.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130072949_4.jpg",
+     "main": false,
+     "local": "data/img/76ded3a36f3e8f249f20.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130072949_19.jpg",
+     "main": false,
+     "local": "data/img/2612350192bef1627235.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130072949_20.jpg",
+     "main": false,
+     "local": "data/img/ff8aeb6b748f4b214c13.jpg"
+    }
+   ],
+   "locText": "32.74645981289509, 130.663898123527",
+   "hpText": "一建設株式会社のリーブルガーデン南区護藤町第四の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-06T23:37:59.464Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-07",
+     "price": "3,298万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515591008-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン南区浜口町第三",
+   "price": "2,298万円",
+   "address": "熊本県熊本市 南区浜口町字堀上339番1（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515591008-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年9月",
+   "buildingArea": "106.82m²・111.78m²",
+   "landArea": "237.2m²・261.28m²",
+   "parking": "",
+   "units": "2棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "西熊本駅車9分",
+     "min": "",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130064566_3.jpg",
+     "main": true,
+     "local": "data/img/0e9c2d0061a646ad12a9.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130064566_4.jpg",
+     "main": false,
+     "local": "data/img/8ee1384b68c1f2fb8115.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130064566_5.jpg",
+     "main": false,
+     "local": "data/img/e0efd89113f45d176630.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130064566_6.jpg",
+     "main": false,
+     "local": "data/img/4e8c45d3ad584e363b45.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130064566_10.jpg",
+     "main": false,
+     "local": "data/img/b3ee48e409e0fbde5749.jpg"
+    }
+   ],
+   "locText": "32.758128, 130.648469",
+   "hpText": "一建設株式会社のリーブルガーデン南区浜口町第三の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-08-05",
+     "from": "2,698万円",
+     "to": "2,648万円"
+    },
+    {
+     "date": "2026-09-08",
+     "from": "2,648万円",
+     "to": "2,548万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "2,548万円",
+     "to": "2,498万円"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "2,498万円",
+     "to": "2,298万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,698万円"
+    },
+    {
+     "date": "2026-08-05",
+     "price": "2,648万円"
+    },
+    {
+     "date": "2026-09-08",
+     "price": "2,548万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "2,498万円"
+    },
+    {
+     "date": "2026-12-07",
+     "price": "2,298万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515594974-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン南区良町第十二",
+   "price": "3,398万円",
+   "address": "熊本県熊本市 南区良町１丁目146番5の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515594974-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年1月",
+   "buildingArea": "109.3m²",
+   "landArea": "186.85m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「南熊本」駅までバス16分「下乙」停徒歩4分",
+     "min": "4",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130065726_3.jpg",
+     "main": true,
+     "local": "data/img/442ccc3e3692f99f9280.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130065726_4.jpg",
+     "main": false,
+     "local": "data/img/2740626e1ee84e828589.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130065726_5.jpg",
+     "main": false,
+     "local": "data/img/2e1a5830e3d45c1bc3da.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130065726_19.jpg",
+     "main": false,
+     "local": "data/img/20462d5e311af7c45aa3.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130065726_20.jpg",
+     "main": false,
+     "local": "data/img/31eb28f5754014c56b5f.jpg"
+    }
+   ],
+   "locText": "32.760510, 130.723486",
+   "hpText": "一建設株式会社のリーブルガーデン南区良町第十二の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-16T21:59:16.484Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-17",
+     "price": "3,398万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515592146-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン南区良町第十一",
+   "price": "3,098万円～3,298万円",
+   "address": "熊本県熊本市 南区良町５丁目1356番1の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515592146-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年4月",
+   "buildingArea": "110.96m²～112.19m²",
+   "landArea": "215.7m²～373.77m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「南熊本」駅までバス12分「御幸小学校前」停徒歩5分",
+     "min": "5",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130071735_3.jpg",
+     "main": true,
+     "local": "data/img/590ec6cc97ee79821d66.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130071735_4.jpg",
+     "main": false,
+     "local": "data/img/b10dca243e3346b719c9.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130071735_5.jpg",
+     "main": false,
+     "local": "data/img/280e2fc700849fcb956d.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130071735_6.jpg",
+     "main": false,
+     "local": "data/img/7923466ee77408e41c94.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130071735_10.jpg",
+     "main": false,
+     "local": "data/img/53a263395441933a453a.jpg"
+    }
+   ],
+   "locText": "32.753271, 130.716279",
+   "hpText": "一建設株式会社のリーブルガーデン南区良町第十一の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-11-14T01:02:08.106Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-12-07",
+     "from": "3,198万円～3,398万円",
+     "to": "3,098万円～3,298万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-11-14",
+     "price": "3,198万円～3,398万円"
+    },
+    {
+     "date": "2026-12-07",
+     "price": "3,098万円～3,298万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515591761-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン南区護藤町第三",
+   "price": "2,398万円",
+   "address": "熊本県熊本市 南区護藤町1538",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515591761-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "99.36m²",
+   "landArea": "226.41m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本市健軍線「熊本駅前」駅までバス20分「上護藤」停徒歩3分",
+     "min": "3",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130061409_3.jpg",
+     "main": true,
+     "local": "data/img/fe66f83a10eea985cff5.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130061409_4.jpg",
+     "main": false,
+     "local": "data/img/ec6ba0446c71c40b5b4d.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130061409_5.jpg",
+     "main": false,
+     "local": "data/img/4cefb26226edfced83ea.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130061409_6.jpg",
+     "main": false,
+     "local": "data/img/92572bd8cf7e39f8e9cf.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130061409_10.jpg",
+     "main": false,
+     "local": "data/img/4002b01d1f46f62ca31f.jpg"
+    }
+   ],
+   "locText": "32.74751, 130.67158",
+   "hpText": "一建設株式会社のリーブルガーデン南区護藤町第三の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-09-15",
+     "from": "2,798万円",
+     "to": "2,698万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "2,698万円",
+     "to": "2,598万円"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "2,598万円",
+     "to": "2,398万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,798万円"
+    },
+    {
+     "date": "2026-09-15",
+     "price": "2,698万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "2,598万円"
+    },
+    {
+     "date": "2026-12-07",
+     "price": "2,398万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-8012701004700250359-2",
+   "source": "sumaiida",
+   "name": "リナージュネクスジー熊本市南区砂原町２５－１期",
+   "price": "2,880万円～3,480万円",
+   "address": "熊本県熊本市 南区砂原町字堂ノ後463番1の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/8012701004700250359-2/",
+   "layout": "4LDK～5LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年2月",
+   "buildingArea": "94.81m²～111.78m²",
+   "landArea": "142.8m²～264.06m²",
+   "parking": "",
+   "units": "5棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「西熊本」駅までバス25分「八文字」停徒歩4分",
+     "min": "4",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130072186_3.jpg",
+     "main": true,
+     "local": "data/img/276d428b47c41fa7132f.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130072186_4.jpg",
+     "main": false,
+     "local": "data/img/23ce750d64a1edd2c364.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130072186_5.jpg",
+     "main": false,
+     "local": "data/img/6bc16d2f188c0609d1cb.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130072186_6.jpg",
+     "main": false,
+     "local": "data/img/d8b27514a6584883e689.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130072186_10.jpg",
+     "main": false,
+     "local": "data/img/fe970bca410e28a0c13f.jpg"
+    }
+   ],
+   "locText": "32.763117313485196, 130.65991187835692",
+   "hpText": "アイディホーム株式会社のリナージュネクスジー熊本市南区砂原町２５－１期の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-11-24T01:02:18.352Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-11-24",
+     "price": "2,880万円～3,480万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-8012701004700250666-2",
+   "source": "sumaiida",
+   "name": "リナージュネクスジー熊本市南区城南町宮地０１期",
+   "price": "2,890万円",
+   "address": "熊本県熊本市 南区城南町宮地字祇園寺1054番9（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/8012701004700250666-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年1月",
+   "buildingArea": "115.51m²",
+   "landArea": "178.38m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「宇土」駅までバス15分「城南まちづくりセンター」停徒歩3分",
+     "min": "3",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130067925_3.jpg",
+     "main": true,
+     "local": "data/img/af183186dca690cce7fb.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130067925_4.jpg",
+     "main": false,
+     "local": "data/img/356612150d7c56b6942b.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130067925_5.jpg",
+     "main": false,
+     "local": "data/img/ea1773e0f88ae4065056.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130067925_6.jpg",
+     "main": false,
+     "local": "data/img/26bc936cdd10b8c6e4db.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130067925_10.jpg",
+     "main": false,
+     "local": "data/img/7ff2c63a2fbb8d19e958.jpg"
+    }
+   ],
+   "locText": "32.71030943578823, 130.72800932944776",
+   "hpText": "アイディホーム株式会社のリナージュネクスジー熊本市南区城南町宮地０１期の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-09-01T23:16:24.970Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-09-02",
+     "price": "2,890万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-1012401010815PJ-054641-2",
+   "source": "sumaiida",
+   "name": "ハートフルタウン南区出仲間2丁目392番",
+   "price": "3,290万円",
+   "address": "熊本県熊本市 南区出仲間２丁目3-12",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-054641-2/",
+   "layout": "3LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年4月",
+   "buildingArea": "101.43m²",
+   "landArea": "162.33m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「南熊本」駅までバス9分「出仲間」停徒歩4分",
+     "min": "4",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130059337_3.jpg",
+     "main": true,
+     "local": "data/img/ec70828d707fbbe6e9d6.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130059337_4.jpg",
+     "main": false,
+     "local": "data/img/18ddb721f10875d28bc7.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130059337_5.jpg",
+     "main": false,
+     "local": "data/img/e7ff10a6922d2a420744.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130059337_10.jpg",
+     "main": false,
+     "local": "data/img/9c83209cd73c9654dbd7.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130059337_11.jpg",
+     "main": false,
+     "local": "data/img/7da65152bed92ef5102a.jpg"
+    }
+   ],
+   "locText": "32.77025, 130.71414",
+   "hpText": "株式会社飯田産業のハートフルタウン南区出仲間2丁目392番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T10:43:07.270Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-07-21",
+     "from": "3,490万円",
+     "to": "3,990万円"
+    },
+    {
+     "date": "2026-07-28",
+     "from": "3,990万円",
+     "to": "3,790万円"
+    },
+    {
+     "date": "2026-09-14",
+     "from": "3,790万円",
+     "to": "3,690万円"
+    },
+    {
+     "date": "2026-10-12",
+     "from": "3,690万円",
+     "to": "3,490万円"
+    },
+    {
+     "date": "2026-12-10",
+     "from": "3,490万円",
+     "to": "3,290万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "3,490万円"
+    },
+    {
+     "date": "2026-07-21",
+     "price": "3,990万円"
+    },
+    {
+     "date": "2026-07-28",
+     "price": "3,790万円"
+    },
+    {
+     "date": "2026-09-14",
+     "price": "3,690万円"
+    },
+    {
+     "date": "2026-10-12",
+     "price": "3,490万円"
+    },
+    {
+     "date": "2026-12-10",
+     "price": "3,290万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-1012401010815PJ-056369-2",
+   "source": "sumaiida",
+   "name": "ハートフルタウン南区日吉2丁目1218番",
+   "price": "3,090万円～3,290万円",
+   "address": "熊本県熊本市 南区日吉２丁目1220番2の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/1012401010815PJ-056369-2/",
+   "layout": "3LDK～4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年10月",
+   "buildingArea": "93.57m²～101.43m²",
+   "landArea": "130.17m²～164.11m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「西熊本」駅まで徒歩10分",
+     "min": "10",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130064661_3.jpg",
+     "main": true,
+     "local": "data/img/4934f3aa76207be57963.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130064661_4.jpg",
+     "main": false,
+     "local": "data/img/f030e6623fc087186f18.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130064661_5.jpg",
+     "main": false,
+     "local": "data/img/424cb8bac189434713ca.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130064661_11.jpg",
+     "main": false,
+     "local": "data/img/fa819a857c343f81d9be.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130064661_12.jpg",
+     "main": false,
+     "local": "data/img/b42ee455e38923beb4ed.jpg"
+    }
+   ],
+   "locText": "32.75843, 130.68442",
+   "hpText": "株式会社飯田産業のハートフルタウン南区日吉2丁目1218番の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T10:43:07.270Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-10-12",
+     "from": "3,090万円～3,590万円",
+     "to": "3,090万円～3,490万円"
+    },
+    {
+     "date": "2026-11-10",
+     "from": "3,090万円～3,490万円",
+     "to": "2,890万円～3,390万円"
+    },
+    {
+     "date": "2026-12-03",
+     "from": "2,890万円～3,390万円",
+     "to": "2,790万円～3,390万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "2,790万円～3,390万円",
+     "to": "3,090万円～3,290万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "3,090万円～3,590万円"
+    },
+    {
+     "date": "2026-10-12",
+     "price": "3,090万円～3,490万円"
+    },
+    {
+     "date": "2026-11-10",
+     "price": "2,890万円～3,390万円"
+    },
+    {
+     "date": "2026-12-03",
+     "price": "2,790万円～3,390万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "3,090万円～3,290万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-801270100266284576002-2",
+   "source": "sumaiida",
+   "name": "ブルーミングガーデン熊本市南区出仲間３丁目２棟",
+   "price": "3,680万円",
+   "address": "熊本県熊本市 南区出仲間３丁目82番7(地番)",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284576002-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "114.68m²",
+   "landArea": "137.16m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「平成」駅まで徒歩24分",
+     "min": "24",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130066909_3.jpg",
+     "main": true,
+     "local": "data/img/d69d6fa43c384b9d6433.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130066909_4.jpg",
+     "main": false,
+     "local": "data/img/201995b00a05375cf268.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130066909_5.jpg",
+     "main": false,
+     "local": "data/img/12b8fc5d5ea9973847fb.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130066909_6.jpg",
+     "main": false,
+     "local": "data/img/e87d69bdd5ae5931187d.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130066909_10.jpg",
+     "main": false,
+     "local": "data/img/67087c32161089e9fb19.jpg"
+    }
+   ],
+   "locText": "32.77151258, 130.7112105",
+   "hpText": "株式会社東栄住宅のブルーミングガーデン熊本市南区出仲間３丁目２棟の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-08-09T21:42:36.731Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-12-10",
+     "from": "3,990万円",
+     "to": "3,790万円"
+    },
+    {
+     "date": "2026-12-27",
+     "from": "3,790万円",
+     "to": "3,680万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-10",
+     "price": "3,990万円"
+    },
+    {
+     "date": "2026-12-10",
+     "price": "3,790万円"
+    },
+    {
+     "date": "2026-12-27",
+     "price": "3,680万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-801270100266284575031-2",
+   "source": "sumaiida",
+   "name": "ブルーミングガーデン熊本市南区御幸笛田３丁目４棟",
+   "price": "3,180万円～3,380万円",
+   "address": "熊本県熊本市 南区御幸笛田３丁目1102番1(地番)",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/801270100266284575031-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年11月",
+   "buildingArea": "106.4m²～113.85m²",
+   "landArea": "151.72m²～151.73m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「平成」駅まで徒歩43分",
+     "min": "43",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130065194_3.jpg",
+     "main": true,
+     "local": "data/img/dbd452c9292b212556a1.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130065194_4.jpg",
+     "main": false,
+     "local": "data/img/98daabcb102df785612d.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130065194_5.jpg",
+     "main": false,
+     "local": "data/img/153ac03bd08e331a99fe.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130065194_6.jpg",
+     "main": false,
+     "local": "data/img/23be7b90b953ff438e74.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130065194_10.jpg",
+     "main": false,
+     "local": "data/img/8f02f409bbb73acbc3ec.jpg"
+    }
+   ],
+   "locText": "32.7604136, 130.7128287",
+   "hpText": "株式会社東栄住宅のブルーミングガーデン熊本市南区御幸笛田３丁目４棟の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-08-02",
+     "from": "3,390万円～3,780万円",
+     "to": "3,490万円～3,880万円"
+    },
+    {
+     "date": "2026-09-03",
+     "from": "3,490万円～3,880万円",
+     "to": "3,770万円～3,880万円"
+    },
+    {
+     "date": "2026-11-03",
+     "from": "3,770万円～3,880万円",
+     "to": "3,680万円～3,870万円"
+    },
+    {
+     "date": "2026-11-17",
+     "from": "3,680万円～3,870万円",
+     "to": "3,680万円～3,770万円"
+    },
+    {
+     "date": "2026-12-03",
+     "from": "3,680万円～3,770万円",
+     "to": "3,570万円～3,680万円"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "3,570万円～3,680万円",
+     "to": "3,570万円～3,580万円"
+    },
+    {
+     "date": "2026-12-10",
+     "from": "3,570万円～3,580万円",
+     "to": "3,380万円～3,580万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "3,380万円～3,580万円",
+     "to": "3,380万円～3,480万円"
+    },
+    {
+     "date": "2026-12-27",
+     "from": "3,380万円～3,480万円",
+     "to": "3,180万円～3,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "3,390万円～3,780万円"
+    },
+    {
+     "date": "2026-08-02",
+     "price": "3,490万円～3,880万円"
+    },
+    {
+     "date": "2026-09-03",
+     "price": "3,770万円～3,880万円"
+    },
+    {
+     "date": "2026-11-03",
+     "price": "3,680万円～3,870万円"
+    },
+    {
+     "date": "2026-11-17",
+     "price": "3,680万円～3,770万円"
+    },
+    {
+     "date": "2026-12-03",
+     "price": "3,570万円～3,680万円"
+    },
+    {
+     "date": "2026-12-07",
+     "price": "3,570万円～3,580万円"
+    },
+    {
+     "date": "2026-12-10",
+     "price": "3,380万円～3,580万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "3,380万円～3,480万円"
+    },
+    {
+     "date": "2026-12-27",
+     "price": "3,180万円～3,380万円"
+    }
+   ],
+   "relistedAt": "2026-12-03",
+   "relistHistory": [
+    {
+     "endedAt": "2026-11-24",
+     "relistedAt": "2026-12-03",
+     "lastSeen": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "sumaiida-2012701004557288071-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市南区上ノ郷 第8",
+   "price": "3,080万円",
+   "address": "熊本県熊本市 南区上ノ郷１丁目40番6、ほか（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557288071-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "98.82m²",
+   "landArea": "208.21m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「西熊本」駅まで徒歩15分",
+     "min": "15",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130065131_3.jpg",
+     "main": true,
+     "local": "data/img/b5f83f1b726abcffa07f.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130065131_4.jpg",
+     "main": false,
+     "local": "data/img/1ad4c4559e86abdaac57.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130065131_5.jpg",
+     "main": false,
+     "local": "data/img/78d2f6ffafbfb83b21d8.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130065131_6.jpg",
+     "main": false,
+     "local": "data/img/88799f042cb236836cba.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130065131_10.jpg",
+     "main": false,
+     "local": "data/img/5117e4be5e1f43f3c0ec.jpg"
+    }
+   ],
+   "locText": "32.7672726, 130.6880201",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区上ノ郷 第8の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "3,080万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557274188-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市南区八分字町 第15",
+   "price": "2,480万円～2,780万円",
+   "address": "熊本県熊本市 南区八分字町字上河原2530番の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557274188-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年1月",
+   "buildingArea": "89.1m²～98.01m²",
+   "landArea": "169.92m²～282.62m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「西熊本」駅まで徒歩31分",
+     "min": "31",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130065125_3.jpg",
+     "main": true,
+     "local": "data/img/11494887e67095153522.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130065125_4.jpg",
+     "main": false,
+     "local": "data/img/7fa464a0b42b6d4c4778.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130065125_5.jpg",
+     "main": false,
+     "local": "data/img/347a8cb7d91e65ea5cd7.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130065125_6.jpg",
+     "main": false,
+     "local": "data/img/cc4830fa2bb28bbe08cd.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130065125_10.jpg",
+     "main": false,
+     "local": "data/img/3d508ae849801b56d8db.jpg"
+    }
+   ],
+   "locText": "32.7613295, 130.6603988",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区八分字町 第15の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,480万円～2,780万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557284320-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市南区土河原町 第3",
+   "price": "2,280万円～2,480万円",
+   "address": "熊本県熊本市 南区土河原町字居屋敷213番1の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557284320-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年10月",
+   "buildingArea": "95.98m²～101.25m²",
+   "landArea": "142.38m²～162.69m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「西熊本」駅まで徒歩30分",
+     "min": "30",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130066202_3.jpg",
+     "main": true,
+     "local": "data/img/50928c68f115377e6672.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130066202_4.jpg",
+     "main": false,
+     "local": "data/img/c98e3b5cc0e64faf8298.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130066202_5.jpg",
+     "main": false,
+     "local": "data/img/6a5572367070e1c73898.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130066202_6.jpg",
+     "main": false,
+     "local": "data/img/1f76952c629e85185e7c.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130066202_10.jpg",
+     "main": false,
+     "local": "data/img/6a15c7eb55eb64717a11.jpg"
+    }
+   ],
+   "locText": "32.7692031, 130.6666753",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区土河原町 第3の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-26T22:08:09.730Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-10-06",
+     "from": "2,580万円～2,780万円",
+     "to": "2,480万円～2,680万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "2,480万円～2,680万円",
+     "to": "2,380万円～2,580万円"
+    },
+    {
+     "date": "2026-12-10",
+     "from": "2,380万円～2,580万円",
+     "to": "2,280万円～2,480万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-27",
+     "price": "2,580万円～2,780万円"
+    },
+    {
+     "date": "2026-10-06",
+     "price": "2,480万円～2,680万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "2,380万円～2,580万円"
+    },
+    {
+     "date": "2026-12-10",
+     "price": "2,280万円～2,480万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557292884-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市南区富合町大町 第5",
+   "price": "1,980万円・2,080万円",
+   "address": "熊本県熊本市 南区富合町大町字早高911番10、ほか（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557292884-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年9月",
+   "buildingArea": "98.82m²",
+   "landArea": "207.02m²・208.92m²",
+   "parking": "",
+   "units": "2棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「富合」駅まで徒歩40分",
+     "min": "40",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130064543_3.jpg",
+     "main": true,
+     "local": "data/img/579e60d5dc8947f2939f.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130064543_4.jpg",
+     "main": false,
+     "local": "data/img/72fb9e440ce97d4ac7f8.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130064543_5.jpg",
+     "main": false,
+     "local": "data/img/87a6c85e67bd5a47f63a.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130064543_6.jpg",
+     "main": false,
+     "local": "data/img/5545701cd08fbdda67b1.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130064543_10.jpg",
+     "main": false,
+     "local": "data/img/e93e898e4b1fc9bf6148.jpg"
+    }
+   ],
+   "locText": "32.7266458, 130.6906773",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区富合町大町 第5の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-07-22",
+     "from": "2,480万円",
+     "to": "2,380万円"
+    },
+    {
+     "date": "2026-09-06",
+     "from": "2,380万円",
+     "to": "2,280万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "2,280万円",
+     "to": "2,180万円"
+    },
+    {
+     "date": "2026-11-11",
+     "from": "2,180万円",
+     "to": "2,080万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "2,080万円",
+     "to": "1,980万円・2,080万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "2,480万円"
+    },
+    {
+     "date": "2026-07-22",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-09-06",
+     "price": "2,280万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "2,180万円"
+    },
+    {
+     "date": "2026-11-11",
+     "price": "2,080万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "1,980万円・2,080万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557296627-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市南区城南町さんさん 第6",
+   "price": "2,280万円・2,380万円",
+   "address": "熊本県熊本市 南区城南町さんさん１丁目13番1の一部ほか（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557296627-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年12月",
+   "buildingArea": "95.58m²・95.98m²",
+   "landArea": "116.18m²・119.59m²",
+   "parking": "",
+   "units": "2棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「富合」駅まで徒歩99分",
+     "min": "99",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130067221_3.jpg",
+     "main": true,
+     "local": "data/img/4e787566354a8d6325cb.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130067221_4.jpg",
+     "main": false,
+     "local": "data/img/5a0feea381be6e957918.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130067221_5.jpg",
+     "main": false,
+     "local": "data/img/6a05a05943d30dcfc591.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130067221_6.jpg",
+     "main": false,
+     "local": "data/img/c348b761b04dfa23b6d4.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130067221_10.jpg",
+     "main": false,
+     "local": "data/img/60b878c71020750b1816.jpg"
+    }
+   ],
+   "locText": "32.7118662, 130.7374861",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区城南町さんさん 第6の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-08-18T21:33:38.152Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-12-22",
+     "from": "2,380万円",
+     "to": "2,280万円・2,380万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-19",
+     "price": "2,380万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "2,280万円・2,380万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557279971-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン熊本市南区野田 第2",
+   "price": "2,180万円",
+   "address": "熊本県熊本市 南区野田２丁目213番48の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557279971-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年9月",
+   "buildingArea": "95.98m²",
+   "landArea": "131.77m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "鹿児島本線「川尻」駅まで徒歩21分",
+     "min": "21",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130062929_3.jpg",
+     "main": true,
+     "local": "data/img/ca8ba68451754049e003.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130062929_4.jpg",
+     "main": false,
+     "local": "data/img/46e2a60e479a4f9c9cf5.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130062929_5.jpg",
+     "main": false,
+     "local": "data/img/d5e32b728b68680b9397.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130062929_6.jpg",
+     "main": false,
+     "local": "data/img/d2282e8e31380dc1c4ae.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130062929_10.jpg",
+     "main": false,
+     "local": "data/img/44baf404f03e1d158116.jpg"
+    }
+   ],
+   "locText": "32.7334521, 130.6851714",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン熊本市南区野田 第2の物件詳細ページです。飯田グループホールディングスが熊本県熊本市南区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
     {
      "date": "2026-11-04",
      "from": "2,580万円",
@@ -5241,16 +5245,12 @@
     {
      "date": "2026-12-22",
      "from": "2,380万円",
-     "to": "2,280万円"
+     "to": "2,180万円"
     }
    ],
    "priceSnapshots": [
     {
-     "date": "2026-08-25",
-     "price": "2,680万円"
-    },
-    {
-     "date": "2026-09-06",
+     "date": "2026-07-14",
      "price": "2,580万円"
     },
     {
@@ -5259,7 +5259,254 @@
     },
     {
      "date": "2026-12-22",
-     "price": "2,280万円"
+     "price": "2,180万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515590888-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン合志市幾久富第五",
+   "price": "3,058万円",
+   "address": "熊本県合志市幾久富1909",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515590888-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2026年8月",
+   "buildingArea": "104.33m²・110.12m²",
+   "landArea": "128.43m²・144.9m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "豊肥本線「光の森」駅までバス10分「武蔵ヶ丘北口」停徒歩5分",
+     "min": "5",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130056104_3.jpg",
+     "main": true,
+     "local": "data/img/e51db9d01f77f39f01e7.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130056104_4.jpg",
+     "main": false,
+     "local": "data/img/021985f1bd053d8d5d87.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130056104_5.jpg",
+     "main": false,
+     "local": "data/img/261be4b68d27d987a28e.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130056104_6.jpg",
+     "main": false,
+     "local": "data/img/a70764627ef0cb27e456.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130056104_10.jpg",
+     "main": false,
+     "local": "data/img/87e91e1c0ecea621f83d.jpg"
+    }
+   ],
+   "locText": "32.863385, 130.768951",
+   "hpText": "一建設株式会社のリーブルガーデン合志市幾久富第五の物件詳細ページです。飯田グループホールディングスが熊本県合志市のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-14T07:47:07.614Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-07-29",
+     "from": "3,498万円",
+     "to": "3,398万円"
+    },
+    {
+     "date": "2026-07-31",
+     "from": "3,398万円",
+     "to": "3,298万円"
+    },
+    {
+     "date": "2026-09-08",
+     "from": "3,298万円",
+     "to": "3,098万円"
+    },
+    {
+     "date": "2026-09-09",
+     "from": "3,098万円",
+     "to": "2,998万円"
+    },
+    {
+     "date": "2026-12-22",
+     "from": "2,998万円",
+     "to": "2,998万円・3,198万円"
+    },
+    {
+     "date": "2026-12-30",
+     "from": "2,998万円・3,198万円",
+     "to": "2,998万円・3,058万円"
+    },
+    {
+     "date": "2026-12-30",
+     "from": "2,998万円・3,058万円",
+     "to": "3,058万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-14",
+     "price": "3,498万円"
+    },
+    {
+     "date": "2026-07-29",
+     "price": "3,398万円"
+    },
+    {
+     "date": "2026-07-31",
+     "price": "3,298万円"
+    },
+    {
+     "date": "2026-09-08",
+     "price": "3,098万円"
+    },
+    {
+     "date": "2026-09-09",
+     "price": "2,998万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "2,998万円・3,198万円"
+    },
+    {
+     "date": "2026-12-30",
+     "price": "2,998万円・3,058万円"
+    },
+    {
+     "date": "2026-12-30",
+     "price": "3,058万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515593932-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン合志市須屋第十七",
+   "price": "2,798万円",
+   "address": "熊本県合志市須屋字二本松2767番1の一部(地番)",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515593932-2/",
+   "layout": "3LDK",
+   "stories": "",
+   "builtAt": "2026年9月",
+   "buildingArea": "86.12m²",
+   "landArea": "220.02m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本電気鉄道「黒石」駅まで徒歩13分",
+     "min": "13",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130065724_3.jpg",
+     "main": true,
+     "local": "data/img/495b2d97e485bde5aae6.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130065724_4.jpg",
+     "main": false,
+     "local": "data/img/bc89b07e0ef43781d599.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130065724_5.jpg",
+     "main": false,
+     "local": "data/img/567386ea9a9b56060e04.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130065724_6.jpg",
+     "main": false,
+     "local": "data/img/da404f24d1ef756d86c3.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130065724_10.jpg",
+     "main": false,
+     "local": "data/img/9196659fe42defc8f64f.jpg"
+    }
+   ],
+   "locText": "32.872035, 130.746568",
+   "hpText": "一建設株式会社のリーブルガーデン合志市須屋第十七の物件詳細ページです。飯田グループホールディングスが熊本県合志市のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-07-16T21:59:16.483Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-10-06",
+     "from": "3,498万円",
+     "to": "3,298万円"
+    },
+    {
+     "date": "2026-11-04",
+     "from": "3,298万円",
+     "to": "3,198万円"
+    },
+    {
+     "date": "2026-11-17",
+     "from": "3,198万円",
+     "to": "2,998万円"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "2,998万円",
+     "to": "2,798万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-07-17",
+     "price": "3,498万円"
+    },
+    {
+     "date": "2026-10-06",
+     "price": "3,298万円"
+    },
+    {
+     "date": "2026-11-04",
+     "price": "3,198万円"
+    },
+    {
+     "date": "2026-11-17",
+     "price": "2,998万円"
+    },
+    {
+     "date": "2026-12-07",
+     "price": "2,798万円"
     }
    ],
    "relistedAt": ""
@@ -5414,244 +5661,6 @@
     }
    ],
    "locPrec": "town",
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515590888-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン合志市幾久富第五",
-   "price": "2,998万円・3,058万円",
-   "address": "熊本県合志市幾久富1909",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515590888-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2026年8月",
-   "buildingArea": "104.33m²・110.12m²",
-   "landArea": "128.43m²・144.9m²",
-   "parking": "",
-   "units": "2棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "豊肥本線「光の森」駅までバス10分「武蔵ヶ丘北口」停徒歩5分",
-     "min": "5",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130056104_3.jpg",
-     "main": true,
-     "local": "data/img/e51db9d01f77f39f01e7.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130056104_4.jpg",
-     "main": false,
-     "local": "data/img/021985f1bd053d8d5d87.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130056104_5.jpg",
-     "main": false,
-     "local": "data/img/261be4b68d27d987a28e.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130056104_6.jpg",
-     "main": false,
-     "local": "data/img/a70764627ef0cb27e456.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130056104_10.jpg",
-     "main": false,
-     "local": "data/img/87e91e1c0ecea621f83d.jpg"
-    }
-   ],
-   "locText": "32.863385, 130.768951",
-   "hpText": "一建設株式会社のリーブルガーデン合志市幾久富第五の物件詳細ページです。飯田グループホールディングスが熊本県合志市のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-14T07:47:07.614Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-07-29",
-     "from": "3,498万円",
-     "to": "3,398万円"
-    },
-    {
-     "date": "2026-07-31",
-     "from": "3,398万円",
-     "to": "3,298万円"
-    },
-    {
-     "date": "2026-09-08",
-     "from": "3,298万円",
-     "to": "3,098万円"
-    },
-    {
-     "date": "2026-09-09",
-     "from": "3,098万円",
-     "to": "2,998万円"
-    },
-    {
-     "date": "2026-12-22",
-     "from": "2,998万円",
-     "to": "2,998万円・3,198万円"
-    },
-    {
-     "date": "2026-12-30",
-     "from": "2,998万円・3,198万円",
-     "to": "2,998万円・3,058万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-14",
-     "price": "3,498万円"
-    },
-    {
-     "date": "2026-07-29",
-     "price": "3,398万円"
-    },
-    {
-     "date": "2026-07-31",
-     "price": "3,298万円"
-    },
-    {
-     "date": "2026-09-08",
-     "price": "3,098万円"
-    },
-    {
-     "date": "2026-09-09",
-     "price": "2,998万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "2,998万円・3,198万円"
-    },
-    {
-     "date": "2026-12-30",
-     "price": "2,998万円・3,058万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515593932-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン合志市須屋第十七",
-   "price": "2,798万円",
-   "address": "熊本県合志市須屋字二本松2767番1の一部(地番)",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515593932-2/",
-   "layout": "3LDK",
-   "stories": "",
-   "builtAt": "2026年9月",
-   "buildingArea": "86.12m²",
-   "landArea": "220.02m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本電気鉄道「黒石」駅まで徒歩13分",
-     "min": "13",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130065724_3.jpg",
-     "main": true,
-     "local": "data/img/495b2d97e485bde5aae6.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130065724_4.jpg",
-     "main": false,
-     "local": "data/img/bc89b07e0ef43781d599.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130065724_5.jpg",
-     "main": false,
-     "local": "data/img/567386ea9a9b56060e04.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130065724_6.jpg",
-     "main": false,
-     "local": "data/img/da404f24d1ef756d86c3.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130065724_10.jpg",
-     "main": false,
-     "local": "data/img/9196659fe42defc8f64f.jpg"
-    }
-   ],
-   "locText": "32.872035, 130.746568",
-   "hpText": "一建設株式会社のリーブルガーデン合志市須屋第十七の物件詳細ページです。飯田グループホールディングスが熊本県合志市のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-07-16T21:59:16.483Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-10-06",
-     "from": "3,498万円",
-     "to": "3,298万円"
-    },
-    {
-     "date": "2026-11-04",
-     "from": "3,298万円",
-     "to": "3,198万円"
-    },
-    {
-     "date": "2026-11-17",
-     "from": "3,198万円",
-     "to": "2,998万円"
-    },
-    {
-     "date": "2026-12-07",
-     "from": "2,998万円",
-     "to": "2,798万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-07-17",
-     "price": "3,498万円"
-    },
-    {
-     "date": "2026-10-06",
-     "price": "3,298万円"
-    },
-    {
-     "date": "2026-11-04",
-     "price": "3,198万円"
-    },
-    {
-     "date": "2026-11-17",
-     "price": "2,998万円"
-    },
-    {
-     "date": "2026-12-07",
-     "price": "2,798万円"
-    }
-   ],
    "relistedAt": ""
   },
   {
@@ -6405,151 +6414,6 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-5011601000515600830-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン益城町広崎第六",
-   "price": "3,348万円・3,398万円",
-   "address": "熊本県上益城郡 益城町大字広崎字葉山912番1の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515600830-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年3月",
-   "buildingArea": "111.79m²",
-   "landArea": "186.41m²・195.7m²",
-   "parking": "",
-   "units": "2棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市健軍線「健軍町」駅までバス10分「広崎」停徒歩3分",
-     "min": "3",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130073219_3.jpg",
-     "main": true
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130073219_4.jpg",
-     "main": false
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130073219_5.jpg",
-     "main": false
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130073219_6.jpg",
-     "main": false
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130073219_10.jpg",
-     "main": false
-    }
-   ],
-   "locText": "32.781456, 130.790855",
-   "hpText": "一建設株式会社のリーブルガーデン益城町広崎第六の物件詳細ページです。飯田グループホールディングスが熊本県上益城郡益城町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-12-13T01:02:02.909Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [
-    {
-     "date": "2026-12-22",
-     "from": "3,348万円",
-     "to": "3,348万円・3,398万円"
-    }
-   ],
-   "priceSnapshots": [
-    {
-     "date": "2026-12-13",
-     "price": "3,348万円"
-    },
-    {
-     "date": "2026-12-22",
-     "price": "3,348万円・3,398万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
-   "id": "sumaiida-5011601000515600506-2",
-   "source": "sumaiida",
-   "name": "リーブルガーデン益城町馬水第三",
-   "price": "2,998万円",
-   "address": "熊本県上益城郡 益城町大字馬水字上野添874番8（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515600506-2/",
-   "layout": "5LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年2月",
-   "buildingArea": "110.13m²",
-   "landArea": "202.42m²",
-   "parking": "",
-   "units": "1棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市健軍線「健軍町」駅までバス14分「上野添」停徒歩11分",
-     "min": "11",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130071740_3.jpg",
-     "main": true,
-     "local": "data/img/abe010343da4afc64690.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130071740_4.jpg",
-     "main": false,
-     "local": "data/img/2c07257b57bbdb7a78b7.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130071740_19.jpg",
-     "main": false,
-     "local": "data/img/291e15ce448afa4d9b20.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130071740_20.jpg",
-     "main": false,
-     "local": "data/img/b3725200c67fea39fa01.jpg"
-    }
-   ],
-   "locText": "32.782596, 130.806792",
-   "hpText": "一建設株式会社のリーブルガーデン益城町馬水第三の物件詳細ページです。飯田グループホールディングスが熊本県上益城郡益城町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-11-14T01:02:08.106Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-11-14",
-     "price": "2,998万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
    "id": "sumaiida-5011601000515600111-2",
    "source": "sumaiida",
    "name": "リーブルガーデン益城町広崎第五",
@@ -6627,6 +6491,73 @@
     {
      "date": "2026-12-07",
      "price": "3,498万円～3,698万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515600506-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン益城町馬水第三",
+   "price": "2,998万円",
+   "address": "熊本県上益城郡 益城町大字馬水字上野添874番8（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515600506-2/",
+   "layout": "5LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年2月",
+   "buildingArea": "110.13m²",
+   "landArea": "202.42m²",
+   "parking": "",
+   "units": "1棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本市健軍線「健軍町」駅までバス14分「上野添」停徒歩11分",
+     "min": "11",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130071740_3.jpg",
+     "main": true,
+     "local": "data/img/abe010343da4afc64690.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130071740_4.jpg",
+     "main": false,
+     "local": "data/img/2c07257b57bbdb7a78b7.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130071740_19.jpg",
+     "main": false,
+     "local": "data/img/291e15ce448afa4d9b20.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130071740_20.jpg",
+     "main": false,
+     "local": "data/img/b3725200c67fea39fa01.jpg"
+    }
+   ],
+   "locText": "32.782596, 130.806792",
+   "hpText": "一建設株式会社のリーブルガーデン益城町馬水第三の物件詳細ページです。飯田グループホールディングスが熊本県上益城郡益城町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-11-14T01:02:08.106Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-11-14",
+     "price": "2,998万円"
     }
    ],
    "relistedAt": ""
@@ -6728,6 +6659,84 @@
     {
      "date": "2026-12-22",
      "price": "2,698万円・3,198万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-5011601000515600830-2",
+   "source": "sumaiida",
+   "name": "リーブルガーデン益城町広崎第六",
+   "price": "3,348万円・3,398万円",
+   "address": "熊本県上益城郡 益城町大字広崎字葉山912番1の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/5011601000515600830-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年3月",
+   "buildingArea": "111.79m²",
+   "landArea": "186.41m²・195.7m²",
+   "parking": "",
+   "units": "2棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本市健軍線「健軍町」駅までバス10分「広崎」停徒歩3分",
+     "min": "3",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130073219_3.jpg",
+     "main": true
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130073219_4.jpg",
+     "main": false
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130073219_5.jpg",
+     "main": false
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130073219_6.jpg",
+     "main": false
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130073219_10.jpg",
+     "main": false
+    }
+   ],
+   "locText": "32.781456, 130.790855",
+   "hpText": "一建設株式会社のリーブルガーデン益城町広崎第六の物件詳細ページです。飯田グループホールディングスが熊本県上益城郡益城町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-12-13T01:02:02.909Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [
+    {
+     "date": "2026-12-22",
+     "from": "3,348万円",
+     "to": "3,348万円・3,398万円"
+    }
+   ],
+   "priceSnapshots": [
+    {
+     "date": "2026-12-13",
+     "price": "3,348万円"
+    },
+    {
+     "date": "2026-12-22",
+     "price": "3,348万円・3,398万円"
     }
    ],
    "relistedAt": ""
@@ -7008,79 +7017,6 @@
    "relistedAt": ""
   },
   {
-   "id": "sumaiida-2012701004557297711-2",
-   "source": "sumaiida",
-   "name": "クレイドルガーデン益城町安永 第8",
-   "price": "2,280万円～2,680万円",
-   "address": "熊本県上益城郡 益城町大字安永字古川465番2の一部（地番）",
-   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557297711-2/",
-   "layout": "4LDK",
-   "stories": "2階建て",
-   "builtAt": "2027年1月",
-   "buildingArea": "95.17m²～103.67m²",
-   "landArea": "137.48m²～162.27m²",
-   "parking": "",
-   "units": "3棟",
-   "elementary": "",
-   "elementaryMin": "",
-   "junior": "",
-   "juniorMin": "",
-   "facilities": [
-    {
-     "name": "熊本市健軍線「健軍町」駅まで徒歩73分",
-     "min": "73",
-     "cat": "station"
-    }
-   ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130066896_3.jpg",
-     "main": true,
-     "local": "data/img/c477e10bfdb46b8b1fd4.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130066896_4.jpg",
-     "main": false,
-     "local": "data/img/653749d70f2f248392f6.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130066896_5.jpg",
-     "main": false,
-     "local": "data/img/65650c8aa01577da7b58.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130066896_6.jpg",
-     "main": false,
-     "local": "data/img/0db160287fb24b127529.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130066896_10.jpg",
-     "main": false,
-     "local": "data/img/9cb7fe874a2588c9a245.jpg"
-    }
-   ],
-   "locText": "32.7859498, 130.8125904",
-   "hpText": "株式会社アーネストワンのクレイドルガーデン益城町安永 第8の物件詳細ページです。飯田グループホールディングスが熊本県上益城郡益城町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
-   "tags": [],
-   "status": "active",
-   "endedAt": "",
-   "createdAt": "2026-08-08T21:40:16.833Z",
-   "lastSeen": "2026-12-30",
-   "priceChanges": [],
-   "priceSnapshots": [
-    {
-     "date": "2026-08-09",
-     "price": "2,280万円～2,680万円"
-    }
-   ],
-   "relistedAt": ""
-  },
-  {
    "id": "sumaiida-2012701004557285549-2",
    "source": "sumaiida",
    "name": "クレイドルガーデン益城町安永 第7",
@@ -7168,6 +7104,79 @@
     {
      "date": "2026-12-22",
      "price": "2,780万円"
+    }
+   ],
+   "relistedAt": ""
+  },
+  {
+   "id": "sumaiida-2012701004557297711-2",
+   "source": "sumaiida",
+   "name": "クレイドルガーデン益城町安永 第8",
+   "price": "2,280万円～2,680万円",
+   "address": "熊本県上益城郡 益城町大字安永字古川465番2の一部（地番）",
+   "detailUrl": "https://sumaiida.com/ikkodate/kyushu/kumamoto/2012701004557297711-2/",
+   "layout": "4LDK",
+   "stories": "2階建て",
+   "builtAt": "2027年1月",
+   "buildingArea": "95.17m²～103.67m²",
+   "landArea": "137.48m²～162.27m²",
+   "parking": "",
+   "units": "3棟",
+   "elementary": "",
+   "elementaryMin": "",
+   "junior": "",
+   "juniorMin": "",
+   "facilities": [
+    {
+     "name": "熊本市健軍線「健軍町」駅まで徒歩73分",
+     "min": "73",
+     "cat": "station"
+    }
+   ],
+   "photos": [
+    {
+     "id": "p1",
+     "url": "https://sumaiida.com/bukken/image/H00130066896_3.jpg",
+     "main": true,
+     "local": "data/img/c477e10bfdb46b8b1fd4.jpg"
+    },
+    {
+     "id": "p2",
+     "url": "https://sumaiida.com/bukken/image/H00130066896_4.jpg",
+     "main": false,
+     "local": "data/img/653749d70f2f248392f6.jpg"
+    },
+    {
+     "id": "p3",
+     "url": "https://sumaiida.com/bukken/image/H00130066896_5.jpg",
+     "main": false,
+     "local": "data/img/65650c8aa01577da7b58.jpg"
+    },
+    {
+     "id": "p4",
+     "url": "https://sumaiida.com/bukken/image/H00130066896_6.jpg",
+     "main": false,
+     "local": "data/img/0db160287fb24b127529.jpg"
+    },
+    {
+     "id": "p5",
+     "url": "https://sumaiida.com/bukken/image/H00130066896_10.jpg",
+     "main": false,
+     "local": "data/img/9cb7fe874a2588c9a245.jpg"
+    }
+   ],
+   "locText": "32.7859498, 130.8125904",
+   "hpText": "株式会社アーネストワンのクレイドルガーデン益城町安永 第8の物件詳細ページです。飯田グループホールディングスが熊本県上益城郡益城町のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
+   "tags": [],
+   "status": "active",
+   "endedAt": "",
+   "createdAt": "2026-08-08T21:40:16.833Z",
+   "lastSeen": "2026-12-30",
+   "priceChanges": [],
+   "priceSnapshots": [
+    {
+     "date": "2026-08-09",
+     "price": "2,280万円～2,680万円"
     }
    ],
    "relistedAt": ""
@@ -11486,38 +11495,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://sumaiida.com/bukken/image/H00130050255_3.jpg",
-     "main": true,
-     "local": "data/img/c40620dd17e275666d9d.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://sumaiida.com/bukken/image/H00130050255_4.jpg",
-     "main": false,
-     "local": "data/img/2b1d1bc9f869f0e9b596.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://sumaiida.com/bukken/image/H00130050255_5.jpg",
-     "main": false,
-     "local": "data/img/62cdebd6b80f352d156c.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://sumaiida.com/bukken/image/H00130050255_6.jpg",
-     "main": false,
-     "local": "data/img/301140e503dd5cd04a9f.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://sumaiida.com/bukken/image/H00130050255_10.jpg",
-     "main": false,
-     "local": "data/img/f8108cc798e852e1807e.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.78058, 130.67031",
    "hpText": "一建設株式会社のリーブルガーデン西区上代３丁目の物件詳細ページです。飯田グループホールディングスが熊本県熊本市西区のマイホーム探しや住宅購入、お住まいの住み替えを全力でサポートします。【すまいーだ】",
    "tags": [],
@@ -36714,38 +36692,7 @@
      "cat": "park"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133158640_1.jpg",
-     "main": true,
-     "local": "data/img/1fd2fd8fd1f4260e1bcc.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133158640_2.jpg",
-     "main": false,
-     "local": "data/img/bde1315f8aa717686e4f.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133158640_3.jpg",
-     "main": false,
-     "local": "data/img/5e072430a20ba2920265.jpg"
-    },
-    {
-     "id": "p4",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133158640_4.jpg",
-     "main": false,
-     "local": "data/img/ee7d2111b683e3379399.jpg"
-    },
-    {
-     "id": "p5",
-     "url": "https://img.hs.aws.multi-use.net/adm1/daiei/images/sell/H00133158640_5.jpg",
-     "main": false,
-     "local": "data/img/9cf9cd9b951013974a95.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.8435452, 130.7655917",
    "locPrec": "",
    "hpText": "プライスダウンいたしました！\n3,399万円→3,199万円\n旧価格公示日：2026年4月20日\n新価格公示日：2026年9月14日\n毎日のお買物に便利な「ゆめマート 龍田店」は徒歩11分",
@@ -58206,26 +58153,7 @@
      "cat": "station"
     }
    ],
-   "photos": [
-    {
-     "id": "p1",
-     "url": "https://cdn.img-asp.jp/bkn/96562124_1_652_555_3.jpg?t=01790557584",
-     "main": true,
-     "local": "data/img/87ca3a91106c6dd6b500.jpg"
-    },
-    {
-     "id": "p2",
-     "url": "https://cdn.img-asp.jp/bkn/96562124_2_652_555_3.jpg?t=01790557584",
-     "main": false,
-     "local": "data/img/fa80a1289aff7fd9cd0f.jpg"
-    },
-    {
-     "id": "p3",
-     "url": "https://cdn.img-asp.jp/bkn/96562124_3_652_555_3.jpg?t=01790557584",
-     "main": false,
-     "local": "data/img/02c30451751d376a7ee3.jpg"
-    }
-   ],
+   "photos": [],
    "locText": "32.72141600, 130.72071800",
    "locPrec": "",
    "hpText": "こちらは、熊本市南区城南町碇4期4号棟の物件詳細ページとなっております。よかタウンおすすめの熊本市南区城南町碇4期4号棟は、間取りが4LDKタイプの新築一戸建となっております。",
